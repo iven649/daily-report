@@ -42169,3 +42169,105 @@
 2026-11-28 12:43:13 | INFO | Validation passed | date=2026-11-28, consumer=10, channel=10, products=6
 2026-11-28 12:43:13 | INFO | [DONE] validate_outputs
 2026-11-28 12:43:13 | INFO | ========== Daily report generated successfully ==========
+2026-11-29 10:58:02 | INFO | ========== Daily report job started ==========
+2026-11-29 10:58:02 | INFO | [START] fetch_news
+2026-11-29 10:58:02 | INFO | Fetching news bucket=consumer_electronics, sources=7
+2026-11-29 10:58:02 | INFO | Fetched 10 items from The Verge
+2026-11-29 10:58:02 | INFO | Fetched 12 items from TechCrunch
+2026-11-29 10:58:02 | INFO | Fetched 12 items from Engadget
+2026-11-29 10:58:03 | INFO | Fetched 12 items from Android Authority
+2026-11-29 10:58:03 | INFO | Fetched 0 items from PhoneArena
+2026-11-29 10:58:03 | INFO | Fetched 12 items from Google News - Audio Wearable Watch
+2026-11-29 10:58:04 | INFO | Fetched 12 items from Google News - Competitor Watch
+2026-11-29 10:58:04 | INFO | Bucket consumer_electronics raw=70 deduped=70
+2026-11-29 10:58:04 | INFO | Fetching news bucket=channel_news, sources=6
+2026-11-29 10:58:04 | INFO | Fetched 0 items from RetailWire
+2026-11-29 10:58:04 | INFO | Fetched 0 items from Chain Store Age
+2026-11-29 10:58:05 | INFO | Fetched 10 items from Modern Retail
+2026-11-29 10:58:05 | INFO | Fetched 10 items from Retail Dive
+2026-11-29 10:58:05 | INFO | Fetched 12 items from Google News - Retail Platforms
+2026-11-29 10:58:06 | INFO | Fetched 12 items from Google News - US Retail Audio
+2026-11-29 10:58:06 | INFO | Bucket channel_news raw=44 deduped=44
+2026-11-29 10:58:06 | INFO | Saved data/raw/news.json | consumer=70, channel=44, total=114
+2026-11-29 10:58:06 | INFO | [DONE] fetch_news
+2026-11-29 10:58:06 | INFO | [START] fetch_products
+2026-11-29 10:58:06 | INFO | Using config/product_sources.yaml -> sources.consumer_electronics (fallback)
+2026-11-29 10:58:06 | INFO | Fetching product sources: 7
+2026-11-29 10:58:06 | INFO | Fetched 10 product items from The Verge
+2026-11-29 10:58:06 | INFO | Fetched 20 product items from TechCrunch
+2026-11-29 10:58:06 | INFO | Fetched 20 product items from Engadget
+2026-11-29 10:58:07 | INFO | Fetched 24 product items from Android Authority
+2026-11-29 10:58:07 | INFO | Fetched 0 product items from PhoneArena
+2026-11-29 10:58:07 | INFO | Fetched 23 product items from Google News - Audio Wearable Watch
+2026-11-29 10:58:07 | INFO | Fetched 24 product items from Google News - Competitor Watch
+2026-11-29 10:58:07 | INFO | Saved data/raw/products.json | sources=7, raw=121, deduped=120, kept=12
+2026-11-29 10:58:07 | INFO | [DONE] fetch_products
+2026-11-29 10:58:07 | INFO | [START] detect_festivals
+2026-11-29 10:58:07 | INFO | Saved data/processed/festivals.json
+2026-11-29 10:58:07 | INFO | [DONE] detect_festivals
+2026-11-29 10:58:07 | INFO | [START] process_content
+2026-11-29 10:58:07 | INFO | Loaded raw content | consumer=70, channel=44, products=12
+2026-11-29 10:58:07 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:07 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:07 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:07 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:08 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI json parse failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | Takeaways generation failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | AI generate failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | 机会提示 generation failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | WARNING | 风险提示 generation failed: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************kHEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-29 10:58:09 | INFO | Saved data/processed/daily_payload.json | date=2026-11-29, generated_at=2026-11-29 10:58:09 CST, consumer=10, channel=10, products=6, entities=8
+2026-11-29 10:58:09 | INFO | [DONE] process_content
+2026-11-29 10:58:09 | INFO | [START] build_pages
+2026-11-29 10:58:09 | INFO | Saved docs/index.html | md5=0597180f74
+2026-11-29 10:58:09 | INFO | Saved docs/cyber-monday.html | md5=a38ec387e3
+2026-11-29 10:58:09 | INFO | Saved docs/double-12.html | md5=1699383598
+2026-11-29 10:58:09 | INFO | Saved docs/christmas.html | md5=c1814f2d15
+2026-11-29 10:58:09 | INFO | Saved docs/valentines-day.html | md5=f65db194c9
+2026-11-29 10:58:09 | INFO | Saved docs/spring-festival.html | md5=819987c382
+2026-11-29 10:58:09 | INFO | Saved docs/lantern-festival.html | md5=a91a1e3156
+2026-11-29 10:58:09 | INFO | Saved docs/easter.html | md5=64a947f12a
+2026-11-29 10:58:09 | INFO | Saved docs/qingming.html | md5=99675803ea
+2026-11-29 10:58:09 | INFO | Saved docs/labor-day-cn.html | md5=9ea5570ffc
+2026-11-29 10:58:09 | INFO | Saved docs/mothers-day.html | md5=6637016f43
+2026-11-29 10:58:09 | INFO | Saved docs/memorial-day.html | md5=91920fce74
+2026-11-29 10:58:09 | INFO | Saved docs/jd-618.html | md5=e2058f15fb
+2026-11-29 10:58:09 | INFO | Saved docs/dragon-boat.html | md5=0e15aebe03
+2026-11-29 10:58:09 | INFO | Saved docs/fathers-day.html | md5=f99371c222
+2026-11-29 10:58:09 | INFO | Saved docs/independence-day.html | md5=c8ef2f474e
+2026-11-29 10:58:09 | INFO | Saved docs/prime-day.html | md5=f0096bad0b
+2026-11-29 10:58:09 | INFO | Saved docs/back-to-school.html | md5=c3428c5778
+2026-11-29 10:58:09 | INFO | Saved docs/qixi.html | md5=a6417cabff
+2026-11-29 10:58:09 | INFO | Saved docs/labor-day-us.html | md5=51ad6f6e6d
+2026-11-29 10:58:09 | INFO | Saved docs/mid-autumn.html | md5=6f99397b6a
+2026-11-29 10:58:09 | INFO | Page build finished | changed_files=21
+2026-11-29 10:58:09 | INFO | [DONE] build_pages
+2026-11-29 10:58:09 | INFO | [START] validate_outputs
+2026-11-29 10:58:09 | INFO | Validation passed | date=2026-11-29, consumer=10, channel=10, products=6
+2026-11-29 10:58:09 | INFO | [DONE] validate_outputs
+2026-11-29 10:58:09 | INFO | ========== Daily report generated successfully ==========

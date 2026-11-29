@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 10:58:09 CST",
+  "generated_at": "2026-11-29 11:42:55 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -711,7 +711,7 @@
     "published_iso": "2026-11-25T17:09:30+00:00",
     "source": "Google News - Retail Platforms",
     "bucket": "channel_news",
-    "hours_since_published": 81.8,
+    "hours_since_published": 82.6,
     "freshness_label": "近7天",
     "monitor_hits": {
       "brands": [],
@@ -744,7 +744,7 @@
       "published_iso": "2026-11-25T17:09:30+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 81.8,
+      "hours_since_published": 82.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -768,129 +768,168 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Best Black Friday deals launch at Walmart and Target as stores prepare for holiday shoppers - 6abc Philadelphia",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlQ4b0lSS1ZPTV9fMV84NGdRby16WUZMTk1sUlVVd2RRbXpNU1JVS1pWaktfcHFKWDNQRW9aVWM4dXFKOFZkYm4zaVV3NUw2X19TMGVRVmpubHlYbTlFTU5iVXRQTzVzdTVNUUwxcTRudjl4YXZPcWdtbHJ3YjdXcTJvTDRrX20xbl9YNzZGRjg0SHoxeXM1MDlIaHdZeEpnQ2F0OFVYaG1DMlVOeHfSAbMBQVVfeXFMUEExOEk0cmVQTE1QM2Jtd0",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlQ4b0lSS1ZPTV9fMV84NGdRby16WUZMTk1sUlVVd2RRbXpNU1JVS1pWaktfcHFKWDNQRW9aVWM4dXFKOFZkYm4zaVV3NUw2X19TMGVRVmpubHlYbTlFTU5iVXRQTzVzdTVNUUwxcTRudjl4YXZPcWdtbHJ3YjdXcTJvTDRrX20xbl9YNzZGRjg0SHoxeXM1MDlIaHdZeEpnQ2F0OFVYaG1DMlVOeHfSAbMBQVVfeXFMUEExOEk0cmVQTE1QM2Jtd0JKU0wwbDdQalZDRkdXRWxpSHJ3eHlYTTVXeHRta0hZLUJjbkhXVWhvZ1NwbjdiU1k5eml6OWhLVUliamtMaFhkaklDb0VYU0c4MHhxOUh1UV9HaG9STmxNUkRxS3MtUXkxbGdXblZoU0M1UlBGRVM5ZGxUdlR2aFFFaC1WdFA3ZFlCMFItbkw0WC1CRW10ZU01cDdLR003U0FQLUE?oc=5",
-      "published": "Thu, 26 Nov 2026 14:25:43 GMT",
-      "published_iso": "2026-11-26T14:25:43+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 60.5,
-      "freshness_label": "近3天",
+      "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+      "published": "Sat, 28 Nov 2026 04:01:03 GMT",
+      "published_iso": "2026-11-28T04:01:03+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 23.7,
+      "freshness_label": "24h内",
       "monitor_hits": {
-        "brands": [],
+        "brands": [
+          "Shokz"
+        ],
         "channels": [
-          "Walmart",
           "Target"
         ],
-        "categories": []
-      },
-      "_score": 297,
-      "display_title": "Best Black Friday deals launch at...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商",
-        "🚀 新品发布"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "Best Black Friday headphones deals 2026: Sony, Bose, Apple - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5\" target=\"_blank\">Best Black Friday headphones deals 2026: Sony, Bose, Apple</a>&nbsp;&nb",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5",
-      "published": "Fri, 27 Nov 2026 01:05:18 GMT",
-      "published_iso": "2026-11-27T01:05:18+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 49.9,
-      "freshness_label": "近3天",
-      "monitor_hits": {
-        "brands": [
-          "Bose",
-          "Sony"
-        ],
-        "channels": [],
         "categories": [
+          "bone conduction",
           "headphone"
         ]
       },
-      "_score": 294,
-      "display_title": "Best Black Friday headphones deals...",
+      "_score": 345,
+      "display_title": "My favorite Shokz bone conduction...",
       "tags": [
         "🎧 耳机音频",
-        "💰 价格促销"
+        "🏬 平台电商"
       ],
       "impact_area": "电商",
       "importance": "高",
-      "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    }
-  ],
-  "consumer_electronics": [
-    {
-      "title": "Best Black Friday headphones deals 2026: Sony, Bose, Apple - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5\" target=\"_blank\">Best Black Friday headphones deals 2026: Sony, Bose, Apple</a>&nbsp;&nb",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5",
-      "published": "Fri, 27 Nov 2026 01:05:18 GMT",
-      "published_iso": "2026-11-27T01:05:18+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 49.9,
-      "freshness_label": "近3天",
-      "monitor_hits": {
-        "brands": [
-          "Bose",
-          "Sony"
-        ],
-        "channels": [],
-        "categories": [
-          "headphone"
-        ]
-      },
-      "_score": 294,
-      "display_title": "Best Black Friday headphones deals...",
-      "tags": [
-        "🎧 耳机音频",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Bose’s Best Headphones and Earbuds Are Steeply Discounted for Black Friday - Rolling Stone",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5\" target=\"_blank\">Bose’s Best ",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5",
-      "published": "Sat, 28 Nov 2026 01:56:47 GMT",
-      "published_iso": "2026-11-28T01:56:47+00:00",
-      "source": "Google News - Competitor Watch",
+      "title": "Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5\" target=\"_blank\">Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5",
+      "published": "Mon, 23 Nov 2026 22:00:00 GMT",
+      "published_iso": "2026-11-23T22:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 25.0,
-      "freshness_label": "近3天",
+      "hours_since_published": 125.7,
+      "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
+          "Shokz",
           "Bose"
         ],
         "channels": [],
         "categories": [
-          "earbuds",
-          "headphone"
+          "open-ear",
+          "earbuds"
         ]
       },
-      "_score": 290,
-      "display_title": "Bose’s Best Headphones and Earbuds Are...",
+      "_score": 297,
+      "display_title": "Best Open Earbuds for 2026: Top Picks...",
       "tags": [
         "🎧 耳机音频",
-        "💰 价格促销"
+        "🏃 运动穿戴"
       ],
       "impact_area": "品牌营销",
       "importance": "高",
-      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "business_note": "Shokz / Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    }
+  ],
+  "consumer_electronics": [
+    {
+      "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+      "published": "Sat, 28 Nov 2026 04:01:03 GMT",
+      "published_iso": "2026-11-28T04:01:03+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 23.7,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [
+          "Shokz"
+        ],
+        "channels": [
+          "Target"
+        ],
+        "categories": [
+          "bone conduction",
+          "headphone"
+        ]
+      },
+      "_score": 345,
+      "display_title": "My favorite Shokz bone conduction...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏬 平台电商"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
+      "title": "Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5\" target=\"_blank\">Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5",
+      "published": "Mon, 23 Nov 2026 22:00:00 GMT",
+      "published_iso": "2026-11-23T22:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 125.7,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Shokz",
+          "Bose"
+        ],
+        "channels": [],
+        "categories": [
+          "open-ear",
+          "earbuds"
+        ]
+      },
+      "_score": 297,
+      "display_title": "Best Open Earbuds for 2026: Top Picks...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "Shokz / Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "There are loads of Shokz bone conduction headphones deals this Black Friday — here are the best I've seen from $90 - Tom's Guide",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3Zz",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3ZzdoT01PMjlXeW9vTGdFZXZCRXM2dzJnRm9haVh1MldLQnVFTA?oc=5",
+      "published": "Sun, 22 Nov 2026 10:10:56 GMT",
+      "published_iso": "2026-11-22T10:10:56+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 161.5,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Shokz"
+        ],
+        "channels": [],
+        "categories": [
+          "bone conduction",
+          "headphone"
+        ]
+      },
+      "_score": 275,
+      "display_title": "There are loads of Shokz bone...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
       "title": "Best Buy’s Black Friday sale has the biggest Doorbuster Deal on Sony XM5 headphones - NJ.com",
@@ -900,7 +939,7 @@
       "published_iso": "2026-11-25T18:05:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 80.9,
+      "hours_since_published": 81.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -926,91 +965,62 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Hands-on: Sony’s Walkman-revival USB-C headphones are back in stock and worth a look - 9to5Google",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEotRzZEbUdjV0cyRGQ0Um1Ob1RtdzlMb25VMFZQeEtVNVl2Tnd6aFZpblpVdzd0LVRReGlDTy1XZlVLLXhadVVYa2EwVE9jTDJOVmZsbmViY2R4dzE5XzVmWGo2WVVrS2JJWkNUVzVkeXpseFZCS0tMcjFGWjUtUl9Ib2FOVm8?oc=5\" target=\"_blank\">Hands-on: Sony’s Walkman-revival USB-C headphones are back in st",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEotRzZEbUdjV0cyRGQ0Um1Ob1RtdzlMb25VMFZQeEtVNVl2Tnd6aFZpblpVdzd0LVRReGlDTy1XZlVLLXhadVVYa2EwVE9jTDJOVmZsbmViY2R4dzE5XzVmWGo2WVVrS2JJWkNUVzVkeXpseFZCS0tMcjFGWjUtUl9Ib2FOVm8?oc=5",
-      "published": "Tue, 24 Nov 2026 18:41:00 GMT",
-      "published_iso": "2026-11-24T18:41:00+00:00",
-      "source": "Google News - Competitor Watch",
+      "title": "The best running headphones 2026: find your match, from earbuds to bone conduction - TechRadar",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVE5UWndiS3ZEdnNDNklwNUhRcHJDTGlVS2JBMVBMWDdvUnQxQ2tObjB0X3ZuSWZ2aWhwaWRqYnJJRXFsZjgzelZkZTg5b25hcDdUaktTblBibHgzc25KX2d3ODk?oc=5\" target=\"_blank\">The best running headphones 2026: find your match, from earbuds to bone conduction</a>&nbsp;&nbsp;<font color=\"#",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVE5UWndiS3ZEdnNDNklwNUhRcHJDTGlVS2JBMVBMWDdvUnQxQ2tObjB0X3ZuSWZ2aWhwaWRqYnJJRXFsZjgzelZkZTg5b25hcDdUaktTblBibHgzc25KX2d3ODk?oc=5",
+      "published": "Tue, 24 Nov 2026 14:52:15 GMT",
+      "published_iso": "2026-11-24T14:52:15+00:00",
+      "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 104.3,
+      "hours_since_published": 108.8,
       "freshness_label": "近7天",
       "monitor_hits": {
-        "brands": [
-          "Sony"
-        ],
+        "brands": [],
         "channels": [],
         "categories": [
+          "bone conduction",
+          "earbuds",
           "headphone"
         ]
       },
-      "_score": 235,
-      "display_title": "Hands-on: Sony’s Walkman-revival USB-C...",
+      "_score": 259,
+      "display_title": "The best running headphones 2026: find...",
       "tags": [
-        "🎧 耳机音频"
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
       ],
       "impact_area": "品牌营销",
       "importance": "高",
-      "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "business_note": "bone conduction / earbuds相关趋势仍有热度，建议结合北美用户场景判断机会。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "title": "Bose Black Friday Deals 2026: Up to $350 Off Soundbar, Headphones - CNET",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWkxZnlIOHFfbVNvV3puUWE1dVRXR0hxd0FZOHZHeHFKMmlETndWT21MMzdoX2kyRHpXS1hXR2FKX1NFRlRJeThkOV84eThJNk1oTkwwaDlhUV9LSC00cm9FZGpsN0JqZDRRNlNNcXNqRDN5b1VCY0dfZXVwX2IzLW1OdHpldVV3clE?oc=5\" target=\"_blank\">Bose Black Friday Deals 2026: Up to $350 Off Soundbar, Headp",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWkxZnlIOHFfbVNvV3puUWE1dVRXR0hxd0FZOHZHeHFKMmlETndWT21MMzdoX2kyRHpXS1hXR2FKX1NFRlRJeThkOV84eThJNk1oTkwwaDlhUV9LSC00cm9FZGpsN0JqZDRRNlNNcXNqRDN5b1VCY0dfZXVwX2IzLW1OdHpldVV3clE?oc=5",
-      "published": "Wed, 25 Nov 2026 19:02:00 GMT",
-      "published_iso": "2026-11-25T19:02:00+00:00",
-      "source": "Google News - Competitor Watch",
+      "title": "The 8 Absolute Best Bone Conduction Headphones for 2026 - Audiophile ON",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeW96M0RoM0N3dUdkTlhqck5wQ3NzbEFxck9lRTlrWFVWRE9wLTR1aFdyazNQT09qY01KMlNFel9YSVJ0YzlNWC1kV01WUDVYRFN0WUVJRTVDbkJYSmFhY2w3OUFFNFVLekhGbU9nUVFYS3c?oc=5\" target=\"_blank\">The 8 Absolute Best Bone Conduction Headphones for 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeW96M0RoM0N3dUdkTlhqck5wQ3NzbEFxck9lRTlrWFVWRE9wLTR1aFdyazNQT09qY01KMlNFel9YSVJ0YzlNWC1kV01WUDVYRFN0WUVJRTVDbkJYSmFhY2w3OUFFNFVLekhGbU9nUVFYS3c?oc=5",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "published_iso": "2026-11-26T08:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 79.9,
-      "freshness_label": "近7天",
+      "hours_since_published": 67.7,
+      "freshness_label": "近3天",
       "monitor_hits": {
-        "brands": [
-          "Bose"
-        ],
+        "brands": [],
         "channels": [],
         "categories": [
+          "bone conduction",
           "headphone"
         ]
       },
-      "_score": 227,
-      "display_title": "Bose Black Friday Deals 2026: Up to...",
+      "_score": 256,
+      "display_title": "The 8 Absolute Best Bone Conduction...",
       "tags": [
         "🎧 耳机音频",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "Don't buy the Sony MDR-3R; Buy these 3 retro headphones instead - SoundGuys",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNbUZ5Y2s3N1NKa0tRQTJORXBRNEdGcHhHajlFa0JRMDZuMDNWT2dHT2tzdkxLNGFfTmdENl9LeC1aZUZCd1ZFVHRSTEM5UHQ1RTNZVnJkTnpYblI3VVQ5YTB2YUxqaWFEdzJrX2xqR2tfYUpqQmtUbGVBakdOU0UxUzVmYXVoX2hjZ0RBZzY4V3NkYlFMQ3BaZElNQQ?oc=5\" target=\"_blank\">Don't buy the Sony MDR-3R; Buy these ",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbUZ5Y2s3N1NKa0tRQTJORXBRNEdGcHhHajlFa0JRMDZuMDNWT2dHT2tzdkxLNGFfTmdENl9LeC1aZUZCd1ZFVHRSTEM5UHQ1RTNZVnJkTnpYblI3VVQ5YTB2YUxqaWFEdzJrX2xqR2tfYUpqQmtUbGVBakdOU0UxUzVmYXVoX2hjZ0RBZzY4V3NkYlFMQ3BaZElNQQ?oc=5",
-      "published": "Tue, 24 Nov 2026 10:00:00 GMT",
-      "published_iso": "2026-11-24T10:00:00+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 113.0,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [
-          "Sony"
-        ],
-        "channels": [],
-        "categories": [
-          "headphone"
-        ]
-      },
-      "_score": 227,
-      "display_title": "Don't buy the Sony MDR-3R; Buy these 3...",
-      "tags": [
-        "🎧 耳机音频"
+        "🏃 运动穿戴"
       ],
       "impact_area": "品牌营销",
       "importance": "高",
-      "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "business_note": "bone conduction / headphone相关趋势仍有热度，建议结合北美用户场景判断机会。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
@@ -1023,7 +1033,7 @@
       "published_iso": "2026-11-25T17:09:30+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 81.8,
+      "hours_since_published": 82.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1054,7 +1064,7 @@
       "published_iso": "2026-11-26T14:25:43+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 60.5,
+      "hours_since_published": 61.3,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1084,7 +1094,7 @@
       "published_iso": "2026-11-27T15:45:24+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 35.2,
+      "hours_since_published": 36.0,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1114,7 +1124,7 @@
       "published_iso": "2026-11-26T20:00:41+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 55.0,
+      "hours_since_published": 55.7,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1142,7 +1152,7 @@
       "published_iso": "2026-11-25T10:32:53+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 88.4,
+      "hours_since_published": 89.2,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1171,7 +1181,7 @@
       "published_iso": "2026-11-25T21:26:05+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 77.5,
+      "hours_since_published": 78.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1194,15 +1204,15 @@
   ],
   "products": [
     {
-      "name": "SHOKZ OpenRun Pro 2 Mini Bone Conduction Headphones marked down to $119.95 - Technobezz",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDlYNFdrRjZFRTR0ajVudmdCRkVQdG10MmxEVXRjRVBlWEVEMDYzWUwtYk1aMVpOOFZya19PWUotX3hSMFllbkJLNzZ0MHJFM2ktSGItU1JCOWdSbjRXa0s0TExXczUxVGNmVnR6QnRacEtJcTkyalRwd1dWNXBieGJmd1h5NkUwRWZka2p3VEJqVUp4N05xVi0tak",
-      "date": "Fri, 27 Nov 2026 13:43:36",
-      "published_iso": "2026-11-27T13:43:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDlYNFdrRjZFRTR0ajVudmdCRkVQdG10MmxEVXRjRVBlWEVEMDYzWUwtYk1aMVpOOFZya19PWUotX3hSMFllbkJLNzZ0MHJFM2ktSGItU1JCOWdSbjRXa0s0TExXczUxVGNmVnR6QnRacEtJcTkyalRwd1dWNXBieGJmd1h5NkUwRWZka2p3VEJqVUp4N05xVi0takViMkRpQlZROU51X2w?oc=5",
-      "source": "Google News - Audio Wearable Watch",
-      "_score": 90,
-      "hours_since_published": 37.2,
-      "freshness_label": "近3天",
+      "name": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZm",
+      "date": "Sat, 28 Nov 2026 04:01:03",
+      "published_iso": "2026-11-28T04:01:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+      "source": "Google News - Competitor Watch",
+      "_score": 113,
+      "hours_since_published": 23.7,
+      "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
           "Shokz"
@@ -1213,11 +1223,10 @@
           "headphone"
         ]
       },
-      "display_title": "SHOKZ OpenRun Pro 2 Mini Bone...",
+      "display_title": "My favorite Shokz bone conduction...",
       "display_summary": "<a href=\"https://news.google.com/rss/articles/",
       "tags": [
-        "🎧 耳机音频",
-        "🏃 运动穿戴"
+        "🎧 耳机音频"
       ],
       "impact_area": "品牌营销",
       "judgement_label": "竞品观察",
@@ -1227,6 +1236,74 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
+      "name": "Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5\" target=\"_blank\">Best Open Earbuds for 2026: Top Picks Fro",
+      "date": "Mon, 23 Nov 2026 22:00:00",
+      "published_iso": "2026-11-23T22:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5",
+      "source": "Google News - Audio Wearable Watch",
+      "_score": 97,
+      "hours_since_published": 125.7,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Shokz",
+          "Bose"
+        ],
+        "channels": [],
+        "categories": [
+          "open-ear",
+          "earbuds"
+        ]
+      },
+      "display_title": "Best Open Earbuds for 2026: Top Picks...",
+      "display_summary": "<a href=\"https://news.google.com/rss/articles/",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
+      ],
+      "impact_area": "品牌营销",
+      "judgement_label": "竞品观察",
+      "product_intro": "<a。",
+      "importance": "中",
+      "business_note": "Shokz / Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "name": "There are loads of Shokz bone conduction headphones deals this Black Friday — here are the best I've seen from $90 - Tom's Guide",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0",
+      "date": "Sun, 22 Nov 2026 10:10:56",
+      "published_iso": "2026-11-22T10:10:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3ZzdoT01PMjlXeW9vTGdFZXZCRXM2dzJnRm9haVh1MldLQnVFTA?oc=5",
+      "source": "Google News - Audio Wearable Watch",
+      "_score": 75,
+      "hours_since_published": 161.5,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Shokz"
+        ],
+        "channels": [],
+        "categories": [
+          "bone conduction",
+          "headphone"
+        ]
+      },
+      "display_title": "There are loads of Shokz bone...",
+      "display_summary": "<a href=\"https://news.google.com/rss/articles/",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "judgement_label": "价格促销",
+      "product_intro": "<a。",
+      "importance": "中",
+      "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
       "name": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
       "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string ",
       "date": "2026-11-28T16:15:00-05:00",
@@ -1234,7 +1311,7 @@
       "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
       "source": "The Verge",
       "_score": 75,
-      "hours_since_published": 5.7,
+      "hours_since_published": 6.5,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1257,117 +1334,66 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "name": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to ",
-      "date": "2026-11-28T13:15:00-05:00",
-      "published_iso": "2026-11-28T18:15:00+00:00",
-      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "_score": 67,
-      "hours_since_published": 8.7,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon"
-        ],
-        "categories": []
-      },
-      "display_title": "You can save $20 on Nimble’s splittable...",
-      "display_summary": "Thanks to a lingering Black Friday promo, Nimb",
-      "tags": [
-        "🏬 平台电商",
-        "🚀 新品发布",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "judgement_label": "价格促销",
-      "product_intro": "Thanks to a lingering Black Friday。",
-      "importance": "低",
-      "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "name": "Almost every great Black Friday deal is still available",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your ey",
-      "date": "2026-11-28T19:29:18-05:00",
-      "published_iso": "2026-11-29T00:29:18+00:00",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "_score": 43,
-      "hours_since_published": 2.5,
-      "freshness_label": "24h内",
+      "name": "The best running headphones 2026: find your match, from earbuds to bone conduction - TechRadar",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVE5UWndiS3ZEdnNDNklwNUhRcHJDTGlVS2JBMVBMWDdvUnQxQ2tObjB0X3ZuSWZ2aWhwaWRqYnJJRXFsZjgzelZkZTg5b25hcDdUaktTblBibHgzc25KX2d3ODk?oc=5\" target=\"_blank\">The best running headphones 2026: find your match, f",
+      "date": "Tue, 24 Nov 2026 14:52:15",
+      "published_iso": "2026-11-24T14:52:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVE5UWndiS3ZEdnNDNklwNUhRcHJDTGlVS2JBMVBMWDdvUnQxQ2tObjB0X3ZuSWZ2aWhwaWRqYnJJRXFsZjgzelZkZTg5b25hcDdUaktTblBibHgzc25KX2d3ODk?oc=5",
+      "source": "Google News - Audio Wearable Watch",
+      "_score": 59,
+      "hours_since_published": 108.8,
+      "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
         "channels": [],
-        "categories": []
+        "categories": [
+          "bone conduction",
+          "earbuds",
+          "headphone"
+        ]
       },
-      "display_title": "Almost every great Black Friday deal is...",
-      "display_summary": "Black Friday has passed, but that doesn’t mean",
+      "display_title": "The best running headphones 2026: find...",
+      "display_summary": "<a href=\"https://news.google.com/rss/articles/",
       "tags": [
-        "🛒 渠道零售",
-        "🚀 新品发布",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "judgement_label": "价格促销",
-      "product_intro": "Black Friday has passed, but that。",
-      "importance": "低",
-      "business_note": "该条内容与电商相关，建议作为北美业务观察样本继续跟踪。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "name": "A tech girlie’s Black Friday guide to fabulous nails",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Bl",
-      "date": "2026-11-28T15:15:00-05:00",
-      "published_iso": "2026-11-28T20:15:00+00:00",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "source": "The Verge",
-      "_score": 43,
-      "hours_since_published": 6.7,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [],
-        "categories": []
-      },
-      "display_title": "A tech girlie’s Black Friday guide to...",
-      "display_summary": "You may have noticed some chic press-on nails ",
-      "tags": [
-        "🚀 新品"
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
       ],
       "impact_area": "品牌营销",
-      "judgement_label": "业务观察",
-      "product_intro": "You may have noticed some chic。",
+      "judgement_label": "行业趋势",
+      "product_intro": "<a。",
       "importance": "低",
-      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "business_note": "bone conduction / earbuds相关趋势仍有热度，建议结合北美用户场景判断机会。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "name": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users wou",
-      "date": "2026-11-28T13:54:58-05:00",
-      "published_iso": "2026-11-28T18:54:58+00:00",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
-      "_score": 43,
-      "hours_since_published": 8.1,
-      "freshness_label": "24h内",
+      "name": "The 8 Absolute Best Bone Conduction Headphones for 2026 - Audiophile ON",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeW96M0RoM0N3dUdkTlhqck5wQ3NzbEFxck9lRTlrWFVWRE9wLTR1aFdyazNQT09qY01KMlNFel9YSVJ0YzlNWC1kV01WUDVYRFN0WUVJRTVDbkJYSmFhY2w3OUFFNFVLekhGbU9nUVFYS3c?oc=5\" target=\"_blank\">The 8 Absolute Best Bone Conduct",
+      "date": "Thu, 26 Nov 2026 08:00:00",
+      "published_iso": "2026-11-26T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeW96M0RoM0N3dUdkTlhqck5wQ3NzbEFxck9lRTlrWFVWRE9wLTR1aFdyazNQT09qY01KMlNFel9YSVJ0YzlNWC1kV01WUDVYRFN0WUVJRTVDbkJYSmFhY2w3OUFFNFVLekhGbU9nUVFYS3c?oc=5",
+      "source": "Google News - Audio Wearable Watch",
+      "_score": 56,
+      "hours_since_published": 67.7,
+      "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
         "channels": [],
-        "categories": []
+        "categories": [
+          "bone conduction",
+          "headphone"
+        ]
       },
-      "display_title": "Samsung is testing a feature that...",
-      "display_summary": "Android Authority found code in the beta for O",
+      "display_title": "The 8 Absolute Best Bone Conduction...",
+      "display_summary": "<a href=\"https://news.google.com/rss/articles/",
       "tags": [
-        "🚀 新品"
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
       ],
       "impact_area": "品牌营销",
-      "judgement_label": "业务观察",
-      "product_intro": "Android Authority found code in the。",
+      "judgement_label": "行业趋势",
+      "product_intro": "<a。",
       "importance": "低",
-      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "business_note": "bone conduction / headphone相关趋势仍有热度，建议结合北美用户场景判断机会。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
@@ -1375,68 +1401,212 @@
     {
       "name": "headphone",
       "type": "品类",
-      "count": 8,
+      "count": 12,
       "items": [
         {
-          "title": "Best Black Friday headphones deals 2026: Sony, Bose, Apple - Mashable",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5\" target=\"_blank\">Best Black Friday headphones deals 2026: Sony, Bose, Apple</a>&nbsp;&nb",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5",
-          "published": "Fri, 27 Nov 2026 01:05:18 GMT",
-          "published_iso": "2026-11-27T01:05:18+00:00",
+          "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+          "published": "Sat, 28 Nov 2026 04:01:03 GMT",
+          "published_iso": "2026-11-28T04:01:03+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 49.9,
-          "freshness_label": "近3天",
+          "hours_since_published": 23.7,
+          "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
-              "Bose",
-              "Sony"
+              "Shokz"
             ],
-            "channels": [],
+            "channels": [
+              "Target"
+            ],
             "categories": [
+              "bone conduction",
               "headphone"
             ]
           },
-          "_score": 294,
-          "display_title": "Best Black Friday headphones deals...",
+          "_score": 345,
+          "display_title": "My favorite Shokz bone conduction...",
           "tags": [
             "🎧 耳机音频",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "There are loads of Shokz bone conduction headphones deals this Black Friday — here are the best I've seen from $90 - Tom's Guide",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3Zz",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3ZzdoT01PMjlXeW9vTGdFZXZCRXM2dzJnRm9haVh1MldLQnVFTA?oc=5",
+          "published": "Sun, 22 Nov 2026 10:10:56 GMT",
+          "published_iso": "2026-11-22T10:10:56+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 161.5,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Shokz"
+            ],
+            "channels": [],
+            "categories": [
+              "bone conduction",
+              "headphone"
+            ]
+          },
+          "_score": 275,
+          "display_title": "There are loads of Shokz bone...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
             "💰 价格促销"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "bone conduction",
+      "type": "品类",
+      "count": 8,
+      "items": [
+        {
+          "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+          "published": "Sat, 28 Nov 2026 04:01:03 GMT",
+          "published_iso": "2026-11-28T04:01:03+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 23.7,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "Shokz"
+            ],
+            "channels": [
+              "Target"
+            ],
+            "categories": [
+              "bone conduction",
+              "headphone"
+            ]
+          },
+          "_score": 345,
+          "display_title": "My favorite Shokz bone conduction...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Bose’s Best Headphones and Earbuds Are Steeply Discounted for Black Friday - Rolling Stone",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5\" target=\"_blank\">Bose’s Best ",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5",
-          "published": "Sat, 28 Nov 2026 01:56:47 GMT",
-          "published_iso": "2026-11-28T01:56:47+00:00",
-          "source": "Google News - Competitor Watch",
+          "title": "There are loads of Shokz bone conduction headphones deals this Black Friday — here are the best I've seen from $90 - Tom's Guide",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3Zz",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWm1mdkQ3UzRIT2EtOV82WlpsTExOeFdhMDl5bVRqVW5RZTVDanRfQW9tdlEwanY3anVnWXY0SWhsVFhuNW9BU0NERGhMWjZvN19QUGpMUjBpV2dQaXhlaEV5X3gwZjRfQS14eXVDekRkTk5NY09Zckozek5lMWlkSmwzQ3VwSmF5ajdBcUxIcVd5ZDYwaGJkUkx1S0htTHd0ZC10M2xEbWFfN2owZmo4c1dMeVlBcUlMamE0T01jR0t2TWNKLUw3ZzdoT01PMjlXeW9vTGdFZXZCRXM2dzJnRm9haVh1MldLQnVFTA?oc=5",
+          "published": "Sun, 22 Nov 2026 10:10:56 GMT",
+          "published_iso": "2026-11-22T10:10:56+00:00",
+          "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 25.0,
-          "freshness_label": "近3天",
+          "hours_since_published": 161.5,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
+              "Shokz"
+            ],
+            "channels": [],
+            "categories": [
+              "bone conduction",
+              "headphone"
+            ]
+          },
+          "_score": 275,
+          "display_title": "There are loads of Shokz bone...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "earbuds",
+      "type": "品类",
+      "count": 8,
+      "items": [
+        {
+          "title": "Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple - CNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5\" target=\"_blank\">Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5",
+          "published": "Mon, 23 Nov 2026 22:00:00 GMT",
+          "published_iso": "2026-11-23T22:00:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 125.7,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Shokz",
               "Bose"
             ],
             "channels": [],
             "categories": [
+              "open-ear",
+              "earbuds"
+            ]
+          },
+          "_score": 297,
+          "display_title": "Best Open Earbuds for 2026: Top Picks...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "Shokz / Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
+          "title": "The best running headphones 2026: find your match, from earbuds to bone conduction - TechRadar",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVE5UWndiS3ZEdnNDNklwNUhRcHJDTGlVS2JBMVBMWDdvUnQxQ2tObjB0X3ZuSWZ2aWhwaWRqYnJJRXFsZjgzelZkZTg5b25hcDdUaktTblBibHgzc25KX2d3ODk?oc=5\" target=\"_blank\">The best running headphones 2026: find your match, from earbuds to bone conduction</a>&nbsp;&nbsp;<font color=\"#",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZVE5UWndiS3ZEdnNDNklwNUhRcHJDTGlVS2JBMVBMWDdvUnQxQ2tObjB0X3ZuSWZ2aWhwaWRqYnJJRXFsZjgzelZkZTg5b25hcDdUaktTblBibHgzc25KX2d3ODk?oc=5",
+          "published": "Tue, 24 Nov 2026 14:52:15 GMT",
+          "published_iso": "2026-11-24T14:52:15+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 108.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [],
+            "categories": [
+              "bone conduction",
               "earbuds",
               "headphone"
             ]
           },
-          "_score": 290,
-          "display_title": "Bose’s Best Headphones and Earbuds Are...",
+          "_score": 259,
+          "display_title": "The best running headphones 2026: find...",
           "tags": [
             "🎧 耳机音频",
-            "💰 价格促销"
+            "🏃 运动穿戴"
           ],
           "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "business_note": "bone conduction / earbuds相关趋势仍有热度，建议结合北美用户场景判断机会。",
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         }
       ]
@@ -1454,7 +1624,7 @@
           "published_iso": "2026-11-25T17:09:30+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 81.8,
+          "hours_since_published": 82.6,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1485,7 +1655,7 @@
           "published_iso": "2026-11-25T18:05:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 80.9,
+          "hours_since_published": 81.6,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1513,9 +1683,81 @@
       ]
     },
     {
+      "name": "Shokz",
+      "type": "品牌",
+      "count": 6,
+      "items": [
+        {
+          "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+          "published": "Sat, 28 Nov 2026 04:01:03 GMT",
+          "published_iso": "2026-11-28T04:01:03+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 23.7,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "Shokz"
+            ],
+            "channels": [
+              "Target"
+            ],
+            "categories": [
+              "bone conduction",
+              "headphone"
+            ]
+          },
+          "_score": 345,
+          "display_title": "My favorite Shokz bone conduction...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple - CNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5\" target=\"_blank\">Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5",
+          "published": "Mon, 23 Nov 2026 22:00:00 GMT",
+          "published_iso": "2026-11-23T22:00:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 125.7,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Shokz",
+              "Bose"
+            ],
+            "channels": [],
+            "categories": [
+              "open-ear",
+              "earbuds"
+            ]
+          },
+          "_score": 297,
+          "display_title": "Best Open Earbuds for 2026: Top Picks...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "Shokz / Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        }
+      ]
+    },
+    {
       "name": "Walmart",
       "type": "渠道",
-      "count": 6,
+      "count": 5,
       "items": [
         {
           "title": "Black Friday store hours 2026: What time do Walmart, Target, Kohl's, Macy's, Best Buy, Costco open? - Yahoo",
@@ -1525,7 +1767,7 @@
           "published_iso": "2026-11-25T17:09:30+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 81.8,
+          "hours_since_published": 82.6,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1556,7 +1798,7 @@
           "published_iso": "2026-11-26T14:25:43+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 60.5,
+          "hours_since_published": 61.3,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [],
@@ -1581,136 +1823,72 @@
       ]
     },
     {
-      "name": "Amazon",
+      "name": "Target",
       "type": "渠道",
-      "count": 5,
+      "count": 3,
       "items": [
         {
-          "title": "These Walmart Black Friday Deals are actually cheaper than Amazon — prices start at just $6 - Yahoo",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1BheU1NZkxMMmEzdWRsbWNFT2NFRGF3WGlNZGU5S2VNSl9LVmJlUkJqQXF1cHEyeEJPUjUyUHVFWi1uN0lsVjYxaHlaUE8wM0g4SDAwSzVqYzYzWkdwLXpIS0lqa2tuZGZHWVlJLWQwdFZNOHozMjZrVzhqTURKbW1Oa19qWVVFTl9WN0lSeUFINGxJMlU4NE9EYTNIa2NxZ291X2JFRElNSjRHRHRrV3BqWFNrNm5DclhRcGN6VmNEYmpUb0pzZk",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1BheU1NZkxMMmEzdWRsbWNFT2NFRGF3WGlNZGU5S2VNSl9LVmJlUkJqQXF1cHEyeEJPUjUyUHVFWi1uN0lsVjYxaHlaUE8wM0g4SDAwSzVqYzYzWkdwLXpIS0lqa2tuZGZHWVlJLWQwdFZNOHozMjZrVzhqTURKbW1Oa19qWVVFTl9WN0lSeUFINGxJMlU4NE9EYTNIa2NxZ291X2JFRElNSjRHRHRrV3BqWFNrNm5DclhRcGN6VmNEYmpUb0pzZk5LT2FZcnhCSVZYTjU0MTM1aDVWS3hpWFM3OFBQODVhcm9sSVJ5RHI?oc=5",
-          "published": "Fri, 27 Nov 2026 15:45:24 GMT",
-          "published_iso": "2026-11-27T15:45:24+00:00",
+          "title": "Black Friday store hours 2026: What time do Walmart, Target, Kohl's, Macy's, Best Buy, Costco open? - Yahoo",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcjk2YTJndFlYMjdSTTVta1Y1N0xvVUZIQkRobGNoVFJhejdNbGtTN2VHR0p6c1Q3WmljZ2luRmRnZFVDZDRNelFGRUlkQk1xVnhfc0ZsSVJ3THRmUjJsUHphempSTUlEbV9RU010NkJjaFhHeFZaOHliUm1NYnduVWFKdGdQVWV0YlVLRi1ZaDBqZ2syNHlsRDJLZWIzR05LSGlFanpvYWlUczBMczFCLW9UaGxzWkhmTkVRMmt3VnVSV2hoMDZQaH",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcjk2YTJndFlYMjdSTTVta1Y1N0xvVUZIQkRobGNoVFJhejdNbGtTN2VHR0p6c1Q3WmljZ2luRmRnZFVDZDRNelFGRUlkQk1xVnhfc0ZsSVJ3THRmUjJsUHphempSTUlEbV9RU010NkJjaFhHeFZaOHliUm1NYnduVWFKdGdQVWV0YlVLRi1ZaDBqZ2syNHlsRDJLZWIzR05LSGlFanpvYWlUczBMczFCLW9UaGxzWkhmTkVRMmt3VnVSV2hoMDZQaHdkN0R4MUZOeVVYSFROdy1lVmlzcEQxVnN0dHJvZm5lcmh2bHdpTUs0QQ?oc=5",
+          "published": "Wed, 25 Nov 2026 17:09:30 GMT",
+          "published_iso": "2026-11-25T17:09:30+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 35.2,
-          "freshness_label": "近3天",
+          "hours_since_published": 82.6,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
             "channels": [
-              "Amazon",
-              "Walmart"
+              "Best Buy",
+              "Walmart",
+              "Target",
+              "Costco"
             ],
             "categories": []
           },
-          "_score": 267,
-          "display_title": "These Walmart Black Friday Deals are...",
+          "_score": 406,
+          "display_title": "Black Friday store hours 2026: What...",
           "tags": [
             "🛒 渠道零售",
-            "🏬 平台电商",
-            "💰 价格促销"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Save $800 on Sony’s BRAVIA Theater Trio home theater system at an all-time low",
-          "summary": "Sony's three-piece BRAVIA Theater Trio is 36% off on Amazon, marking its lowest price, with Dolby Atmos and DTS:X.",
-          "url": "https://www.androidauthority.com/sony-bravia-theater-trio-deal-3740575/",
-          "published": "Sat, 28 Nov 2026 12:32:42 +0000",
-          "published_iso": "2026-11-28T12:32:42+00:00",
-          "source": "Android Authority",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 14.4,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [
-              "Sony"
-            ],
-            "channels": [
-              "Amazon"
-            ],
-            "categories": []
-          },
-          "_score": 211,
-          "display_title": "Save $800 on Sony’s BRAVIA Theater Trio...",
-          "tags": [
-            "🏬 平台电商",
-            "💰 价格促销"
-          ],
-          "impact_area": "电商"
-        }
-      ]
-    },
-    {
-      "name": "Sony",
-      "type": "品牌",
-      "count": 5,
-      "items": [
-        {
-          "title": "Best Black Friday headphones deals 2026: Sony, Bose, Apple - Mashable",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5\" target=\"_blank\">Best Black Friday headphones deals 2026: Sony, Bose, Apple</a>&nbsp;&nb",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5",
-          "published": "Fri, 27 Nov 2026 01:05:18 GMT",
-          "published_iso": "2026-11-27T01:05:18+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 49.9,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [
-              "Bose",
-              "Sony"
-            ],
-            "channels": [],
-            "categories": [
-              "headphone"
-            ]
-          },
-          "_score": 294,
-          "display_title": "Best Black Friday headphones deals...",
-          "tags": [
-            "🎧 耳机音频",
-            "💰 价格促销"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Best Buy’s Black Friday sale has the biggest Doorbuster Deal on Sony XM5 headphones - NJ.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOF9UQnowcVNUWHVjUkZITUhkX3J3WUlmWnVpVjJhMFk3QXk5a2daQS1XVnlXcGhfSjZsbzRHRXpDcnc5SV9BM1ptd2EwalFvWDJjLVVuMWNiaWFDQkVjNmFQalp0N3NkOE9OSXFWUEVVRnF2bGd3ZDlBZUJkZnBWZ0I2QmZVTUF2eVhKdVF1X3VFTzhKNFRYS3dIS2V4c0tRMU0tZmdmVllqM0lRdGJaS3dOcEtEMVNNbF9NUmhLQ2d0MzM1VEloTd",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOF9UQnowcVNUWHVjUkZITUhkX3J3WUlmWnVpVjJhMFk3QXk5a2daQS1XVnlXcGhfSjZsbzRHRXpDcnc5SV9BM1ptd2EwalFvWDJjLVVuMWNiaWFDQkVjNmFQalp0N3NkOE9OSXFWUEVVRnF2bGd3ZDlBZUJkZnBWZ0I2QmZVTUF2eVhKdVF1X3VFTzhKNFRYS3dIS2V4c0tRMU0tZmdmVllqM0lRdGJaS3dOcEtEMVNNbF9NUmhLQ2d0MzM1VEloTdIB3AFBVV95cUxPdlF1VUJfMWhBMGxDS2lpM1dmREJFbFpucFdIRlhBTmhJZHBPTXFDVk54QTY0M1lNS2dIeHJRaVNxblQzaUlCNHBQcDFYQnBIcU9pbDMxMXozdFRNRzNuUXdFWlhZb0xaUndkTnM5M2pQNG5vYnUwQnM4NWp1aXQxVnF2cEZQR1VwbDE2S1pMdnNrRzVxY3ZCWF9RR1Nla0JfN0tjdTlGb1N2NU5VRUV2OW9VeTA5Q3ViUXFWZkhGaWZRT1FhMGwyNW9zLWp4UmlmcXV5RnpmV3FlZGl4?oc=5",
-          "published": "Wed, 25 Nov 2026 18:05:00 GMT",
-          "published_iso": "2026-11-25T18:05:00+00:00",
-          "source": "Google News - Audio Wearable Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 80.9,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [
-              "Sony"
-            ],
-            "channels": [
-              "Best Buy"
-            ],
-            "categories": [
-              "headphone"
-            ]
-          },
-          "_score": 267,
-          "display_title": "Best Buy’s Black Friday sale has the...",
-          "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴",
             "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+          "published": "Sat, 28 Nov 2026 04:01:03 GMT",
+          "published_iso": "2026-11-28T04:01:03+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 23.7,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "Shokz"
+            ],
+            "channels": [
+              "Target"
+            ],
+            "categories": [
+              "bone conduction",
+              "headphone"
+            ]
+          },
+          "_score": 345,
+          "display_title": "My favorite Shokz bone conduction...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
@@ -1721,200 +1899,62 @@
       "count": 3,
       "items": [
         {
-          "title": "Best Black Friday headphones deals 2026: Sony, Bose, Apple - Mashable",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5\" target=\"_blank\">Best Black Friday headphones deals 2026: Sony, Bose, Apple</a>&nbsp;&nb",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnk4Q29CdW5DNlJVZVV4MzU1Y3VvYTVRSmM4emRDZjlHUFlZLVFZNTlWajBvcUpiSlVxVXUybjAzeVdnZlo3RzctTFVyMzItNTFOZmJIRjlSNDAyajg5a003Z2xvVnl1RnVhNE1GNlZTWmpmUHkwNG5fSFlyWEg4bFRn?oc=5",
-          "published": "Fri, 27 Nov 2026 01:05:18 GMT",
-          "published_iso": "2026-11-27T01:05:18+00:00",
-          "source": "Google News - Competitor Watch",
+          "title": "Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple - CNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5\" target=\"_blank\">Best Open Earbuds for 2026: Top Picks From Bose, Shokz and Apple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PdllISnRoUnhBZXB4MWl4cmQtSm5yS0h6Q3ltQWxhVzlGY0dZcEZKYU04S3d6VjVld0ZCTmZXSUZ3VXY0M3pXZEhCX1hfSXRvLVFXeEZsVktRV29DTlV6ak1fdENuMWtkVWoxOA?oc=5",
+          "published": "Mon, 23 Nov 2026 22:00:00 GMT",
+          "published_iso": "2026-11-23T22:00:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 49.9,
-          "freshness_label": "近3天",
+          "hours_since_published": 125.7,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
-              "Bose",
-              "Sony"
+              "Shokz",
+              "Bose"
             ],
             "channels": [],
             "categories": [
-              "headphone"
+              "open-ear",
+              "earbuds"
             ]
           },
-          "_score": 294,
-          "display_title": "Best Black Friday headphones deals...",
+          "_score": 297,
+          "display_title": "Best Open Earbuds for 2026: Top Picks...",
           "tags": [
             "🎧 耳机音频",
-            "💰 价格促销"
+            "🏃 运动穿戴"
           ],
-          "impact_area": "电商",
+          "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "business_note": "Shokz / Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         },
         {
-          "title": "Bose’s Best Headphones and Earbuds Are Steeply Discounted for Black Friday - Rolling Stone",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5\" target=\"_blank\">Bose’s Best ",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5",
-          "published": "Sat, 28 Nov 2026 01:56:47 GMT",
-          "published_iso": "2026-11-28T01:56:47+00:00",
+          "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss - TechRadar",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxNd1BrNXZONmVsOUxVX3ZGeHZUeXFVV29OT201ZW5FeTVmRjhHUnI1ZzQ2ZXZjVnF4YzFhQWJUSkJ5YlgtUFVVRVFBSkp3RWJEeG9Mdi1yMTh3NEJYNlVkY0s4TDB5WEYwUzR2ZERVV2w2NURMMmVNaFZlZW1DaU55RkZrbUUwRWlVcUNPa2FRb2pobzV4Q1lpQXRlUUhET1FPSTd6dEhnTDVkenFGNU9zRFJvWkNzOHJjYW5ZZ1RVVG5VVzJ2b3d1d0",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNd1BrNXZONmVsOUxVX3ZGeHZUeXFVV29OT201ZW5FeTVmRjhHUnI1ZzQ2ZXZjVnF4YzFhQWJUSkJ5YlgtUFVVRVFBSkp3RWJEeG9Mdi1yMTh3NEJYNlVkY0s4TDB5WEYwUzR2ZERVV2w2NURMMmVNaFZlZW1DaU55RkZrbUUwRWlVcUNPa2FRb2pobzV4Q1lpQXRlUUhET1FPSTd6dEhnTDVkenFGNU9zRFJvWkNzOHJjYW5ZZ1RVVG5VVzJ2b3d1d0ktZ3VweHNqT3JvZDBzeC1ta0Z5TUYtOTZXWkpxYXd4MGZTNHBYbWxsYXlLa1otM29MTkh4R1VFalhQUlRrNkpUcy1aWlV3WGoxbno?oc=5",
+          "published": "Wed, 25 Nov 2026 14:00:00 GMT",
+          "published_iso": "2026-11-25T14:00:00+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 25.0,
-          "freshness_label": "近3天",
+          "hours_since_published": 85.7,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
               "Bose"
             ],
             "channels": [],
-            "categories": [
-              "earbuds",
-              "headphone"
-            ]
-          },
-          "_score": 290,
-          "display_title": "Bose’s Best Headphones and Earbuds Are...",
-          "tags": [
-            "🎧 耳机音频",
-            "💰 价格促销"
-          ],
-          "impact_area": "品牌营销",
-          "importance": "高",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        }
-      ]
-    },
-    {
-      "name": "earbuds",
-      "type": "品类",
-      "count": 3,
-      "items": [
-        {
-          "title": "Bose’s Best Headphones and Earbuds Are Steeply Discounted for Black Friday - Rolling Stone",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5\" target=\"_blank\">Bose’s Best ",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5",
-          "published": "Sat, 28 Nov 2026 01:56:47 GMT",
-          "published_iso": "2026-11-28T01:56:47+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 25.0,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [
-              "Bose"
-            ],
-            "channels": [],
-            "categories": [
-              "earbuds",
-              "headphone"
-            ]
-          },
-          "_score": 290,
-          "display_title": "Bose’s Best Headphones and Earbuds Are...",
-          "tags": [
-            "🎧 耳机音频",
-            "💰 价格促销"
-          ],
-          "impact_area": "品牌营销",
-          "importance": "高",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        },
-        {
-          "title": "Best Buy’s Black Friday Weekend Deals on Earbuds, Smartwatches, and More Will Save You Hundreds - PCMag",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5qTHF4Z0l2WHBtSkRJLXU2Zmc2U2JxZUU0Zk14NTNzS2F6QVh4OG1rSnJwRHhEa0ZwUzc2NGJmSUJmaUtQcVVaTUNhenJPZ0FyQUhDUDFTYVJKVWlNaTF1c0l6eV83VERibjVEMkl0SWZScHlI?oc=5\" target=\"_blank\">Best Buy’s Black Friday Weekend Deals on Earbuds, Smartwatches, and More Will Save You Hund",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qTHF4Z0l2WHBtSkRJLXU2Zmc2U2JxZUU0Zk14NTNzS2F6QVh4OG1rSnJwRHhEa0ZwUzc2NGJmSUJmaUtQcVVaTUNhenJPZ0FyQUhDUDFTYVJKVWlNaTF1c0l6eV83VERibjVEMkl0SWZScHlI?oc=5",
-          "published": "Sat, 28 Nov 2026 22:01:03 GMT",
-          "published_iso": "2026-11-28T22:01:03+00:00",
-          "source": "Google News - US Retail Audio",
-          "bucket": "channel_news",
-          "hours_since_published": 5.0,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy"
-            ],
             "categories": [
               "earbuds"
             ]
           },
-          "_score": 250,
-          "display_title": "Best Buy’s Black Friday Weekend Deals...",
+          "_score": 215,
+          "display_title": "Forget Bluetooth: Bose's cheap Noise...",
           "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴",
-            "🛒 渠道零售"
+            "🎧 耳机音频"
           ],
-          "impact_area": "电商"
-        }
-      ]
-    },
-    {
-      "name": "Target",
-      "type": "渠道",
-      "count": 2,
-      "items": [
-        {
-          "title": "Black Friday store hours 2026: What time do Walmart, Target, Kohl's, Macy's, Best Buy, Costco open? - Yahoo",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcjk2YTJndFlYMjdSTTVta1Y1N0xvVUZIQkRobGNoVFJhejdNbGtTN2VHR0p6c1Q3WmljZ2luRmRnZFVDZDRNelFGRUlkQk1xVnhfc0ZsSVJ3THRmUjJsUHphempSTUlEbV9RU010NkJjaFhHeFZaOHliUm1NYnduVWFKdGdQVWV0YlVLRi1ZaDBqZ2syNHlsRDJLZWIzR05LSGlFanpvYWlUczBMczFCLW9UaGxzWkhmTkVRMmt3VnVSV2hoMDZQaH",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcjk2YTJndFlYMjdSTTVta1Y1N0xvVUZIQkRobGNoVFJhejdNbGtTN2VHR0p6c1Q3WmljZ2luRmRnZFVDZDRNelFGRUlkQk1xVnhfc0ZsSVJ3THRmUjJsUHphempSTUlEbV9RU010NkJjaFhHeFZaOHliUm1NYnduVWFKdGdQVWV0YlVLRi1ZaDBqZ2syNHlsRDJLZWIzR05LSGlFanpvYWlUczBMczFCLW9UaGxzWkhmTkVRMmt3VnVSV2hoMDZQaHdkN0R4MUZOeVVYSFROdy1lVmlzcEQxVnN0dHJvZm5lcmh2bHdpTUs0QQ?oc=5",
-          "published": "Wed, 25 Nov 2026 17:09:30 GMT",
-          "published_iso": "2026-11-25T17:09:30+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 81.8,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy",
-              "Walmart",
-              "Target",
-              "Costco"
-            ],
-            "categories": []
-          },
-          "_score": 406,
-          "display_title": "Black Friday store hours 2026: What...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Best Black Friday deals launch at Walmart and Target as stores prepare for holiday shoppers - 6abc Philadelphia",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlQ4b0lSS1ZPTV9fMV84NGdRby16WUZMTk1sUlVVd2RRbXpNU1JVS1pWaktfcHFKWDNQRW9aVWM4dXFKOFZkYm4zaVV3NUw2X19TMGVRVmpubHlYbTlFTU5iVXRQTzVzdTVNUUwxcTRudjl4YXZPcWdtbHJ3YjdXcTJvTDRrX20xbl9YNzZGRjg0SHoxeXM1MDlIaHdZeEpnQ2F0OFVYaG1DMlVOeHfSAbMBQVVfeXFMUEExOEk0cmVQTE1QM2Jtd0",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlQ4b0lSS1ZPTV9fMV84NGdRby16WUZMTk1sUlVVd2RRbXpNU1JVS1pWaktfcHFKWDNQRW9aVWM4dXFKOFZkYm4zaVV3NUw2X19TMGVRVmpubHlYbTlFTU5iVXRQTzVzdTVNUUwxcTRudjl4YXZPcWdtbHJ3YjdXcTJvTDRrX20xbl9YNzZGRjg0SHoxeXM1MDlIaHdZeEpnQ2F0OFVYaG1DMlVOeHfSAbMBQVVfeXFMUEExOEk0cmVQTE1QM2Jtd0JKU0wwbDdQalZDRkdXRWxpSHJ3eHlYTTVXeHRta0hZLUJjbkhXVWhvZ1NwbjdiU1k5eml6OWhLVUliamtMaFhkaklDb0VYU0c4MHhxOUh1UV9HaG9STmxNUkRxS3MtUXkxbGdXblZoU0M1UlBGRVM5ZGxUdlR2aFFFaC1WdFA3ZFlCMFItbkw0WC1CRW10ZU01cDdLR003U0FQLUE?oc=5",
-          "published": "Thu, 26 Nov 2026 14:25:43 GMT",
-          "published_iso": "2026-11-26T14:25:43+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 60.5,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 297,
-          "display_title": "Best Black Friday deals launch at...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商",
-            "🚀 新品发布"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "impact_area": "品牌营销"
         }
       ]
     }
@@ -1926,7 +1966,7 @@
   ],
   "opportunity_signals": [
     "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
-    "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。"
+    "北美渠道侧出现与Target相关信号，优先评估对电商的影响。"
   ],
   "risk_signals": [
     "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。",

@@ -1,6 +1,33 @@
 {
   "consumer_electronics": [
     {
+      "title": "Want to do your own peptide research? There’s a data problem",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim. [&",
+      "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+      "published": "2026-12-02T13:00:00-05:00",
+      "published_iso": "2026-12-02T18:00:00+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Twitch’s CEO is stepping down",
+      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]",
+      "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+      "published": "2026-12-02T12:47:21-05:00",
+      "published_iso": "2026-12-02T17:47:21+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 upda",
+      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+      "published": "2026-12-02T12:42:27-05:00",
+      "published_iso": "2026-12-02T17:42:27+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
       "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
       "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to app",
       "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
@@ -60,33 +87,6 @@
       "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
       "published": "2026-12-02T09:00:00-05:00",
       "published_iso": "2026-12-02T14:00:00+00:00",
-      "source": "The Verge",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
-      "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. You can check your Wrapped [&",
-      "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-      "published": "2026-12-02T08:00:00-05:00",
-      "published_iso": "2026-12-02T13:00:00+00:00",
-      "source": "The Verge",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Lego will soon let you buy a single Smart Brick for $30",
-      "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pok&#233;mon partnerships. Spare Smart Bricks will cost $29.99 [",
-      "url": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
-      "published": "2026-12-02T07:44:16-05:00",
-      "published_iso": "2026-12-02T12:44:16+00:00",
-      "source": "The Verge",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, an",
-      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "published": "2026-12-02T07:27:57-05:00",
-      "published_iso": "2026-12-02T12:27:57+00:00",
       "source": "The Verge",
       "bucket": "consumer_electronics"
     },
@@ -199,6 +199,15 @@
       "bucket": "consumer_electronics"
     },
     {
+      "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+      "summary": "AISI expected its test to hold \"for a lot longer.\"",
+      "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+      "published": "Wed, 02 Dec 2026 17:28:50 +0000",
+      "published_iso": "2026-12-02T17:28:50+00:00",
+      "source": "Engadget",
+      "bucket": "consumer_electronics"
+    },
+    {
       "title": "We just crossed an ominous global warming threshold",
       "summary": "The average world temperature was 2 degrees Celsius above the preindustrial era this past month.",
       "url": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
@@ -298,12 +307,21 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Here's what you should look for before buying a used Anker power station",
-      "summary": "Thinking about buying a used Anker power station? Check these important details before you hand over your cash so you don't end up with a dud.",
-      "url": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
-      "published": "Wed, 02 Dec 2026 00:30:00 +0000",
-      "published_iso": "2026-12-02T00:30:00+00:00",
-      "source": "Engadget",
+      "title": "ASUS ROG Harpe II Ace drops $55 to a record low",
+      "summary": "The white ASUS ROG Harpe II Ace is down to $114.99 on Amazon, the lowest price we've seen for this 48g gaming mouse.",
+      "url": "https://www.androidauthority.com/asus-rog-harpe-ii-ace-deal-3742283/",
+      "published": "Wed, 02 Dec 2026 18:05:55 +0000",
+      "published_iso": "2026-12-02T18:05:55+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Google Wallet order tracking may soon let you manually mark packages as delivered",
+      "summary": "You could fix package tracking yourself when carriers get it wrong.",
+      "url": "https://www.androidauthority.com/google-wallet-order-tracking-manual-3742248/",
+      "published": "Wed, 02 Dec 2026 17:46:24 +0000",
+      "published_iso": "2026-12-02T17:46:24+00:00",
+      "source": "Android Authority",
       "bucket": "consumer_electronics"
     },
     {
@@ -397,21 +415,57 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Fire HD 8 tablet hits a record low at 42% off on Amazon",
-      "summary": "The 64GB Fire HD 8 with 4GB of RAM is $55 off on Amazon, a cheap way into Prime Video, Kindle books, and casual games.",
-      "url": "https://www.androidauthority.com/fire-hd-8-tablet-deal-3742210/",
-      "published": "Wed, 02 Dec 2026 14:57:10 +0000",
-      "published_iso": "2026-12-02T14:57:10+00:00",
-      "source": "Android Authority",
+      "title": "The 8 Absolute Best Bone Conduction Headphones for 2026 - Audiophile ON",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeW96M0RoM0N3dUdkTlhqck5wQ3NzbEFxck9lRTlrWFVWRE9wLTR1aFdyazNQT09qY01KMlNFel9YSVJ0YzlNWC1kV01WUDVYRFN0WUVJRTVDbkJYSmFhY2w3OUFFNFVLekhGbU9nUVFYS3c?oc=5\" target=\"_blank\">The 8 Absolute Best Bone Conduction Headphones for 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeW96M0RoM0N3dUdkTlhqck5wQ3NzbEFxck9lRTlrWFVWRE9wLTR1aFdyazNQT09qY01KMlNFel9YSVJ0YzlNWC1kV01WUDVYRFN0WUVJRTVDbkJYSmFhY2w3OUFFNFVLekhGbU9nUVFYS3c?oc=5",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "published_iso": "2026-11-26T08:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Oura is making fertility tracking more accurate and Readiness Scores more actionable",
-      "summary": "Oura is betting that your body's signals can tell you more than a calendar can.",
-      "url": "https://www.androidauthority.com/oura-fertility-tracking-readiness-score-update-3741037/",
-      "published": "Wed, 02 Dec 2026 13:00:56 +0000",
-      "published_iso": "2026-12-02T13:00:56+00:00",
-      "source": "Android Authority",
+      "title": "The 13 best wireless headphones for runners, with unmissable Cyber Monday deals - Runner's World",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNczhrY0k1dFk3OVdjelMxWWdPU1dxUm5DV2wtOTBwMUNhVlBBSnNvVGRWMVBfWFlQM19mdXp4bXpEa0I4b3pFM2w3TTg2Y1N3dnJZTTg0LW5JQUlkV0NxZjhad0JybnRlbFNGbko5Ujl4Q3hXTy1FOTBjNDhJYmNhdWln?oc=5\" target=\"_blank\">The 13 best wireless headphones for runners, with unmissable Cyber Mond",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNczhrY0k1dFk3OVdjelMxWWdPU1dxUm5DV2wtOTBwMUNhVlBBSnNvVGRWMVBfWFlQM19mdXp4bXpEa0I4b3pFM2w3TTg2Y1N3dnJZTTg0LW5JQUlkV0NxZjhad0JybnRlbFNGbko5Ujl4Q3hXTy1FOTBjNDhJYmNhdWln?oc=5",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "published_iso": "2026-11-30T08:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "My Favorite Bone-Conduction Headphones Are $55 Off for Cyber Monday - Lifehacker",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQbE5mcHNuQ2dVdTFkYVhleDF2V0RjWjg2dE1Ga1BpUnBham5hZGN2am4xaU9acTBnTXVKY1N0V1NQMm1ER0txTjY0cVNtUDBOSlM4WkpRQ0llTkFjbEFZM2dxYjBfQlNFRF9rWjEtNVpDamQ3blNvZ0t5Z3VWWXdRV200ZXZ0QQ?oc=5\" target=\"_blank\">My Favorite Bone-Conduction Headphones Are $55 Off for Cyber Mond",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbE5mcHNuQ2dVdTFkYVhleDF2V0RjWjg2dE1Ga1BpUnBham5hZGN2am4xaU9acTBnTXVKY1N0V1NQMm1ER0txTjY0cVNtUDBOSlM4WkpRQ0llTkFjbEFZM2dxYjBfQlNFRF9rWjEtNVpDamQ3blNvZ0t5Z3VWWXdRV200ZXZ0QQ?oc=5",
+      "published": "Mon, 30 Nov 2026 21:00:00 GMT",
+      "published_iso": "2026-11-30T21:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Score Black Friday deals on our award-winning headphones and earbuds — save up to 50% - New York Post",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1CZ25JSlZTb1hQckliRVhNblBXQkRncjRRM0h5ZkVzTDBwUURRTGFFdk1jcExWeVhFWWxvWXpVcWpUWWI0SFRwZ2tBRUYtUDdLa05MLUpJNkJDUFMydW1fd0VZQW1mV0xvdFF5V3NUSEc?oc=5\" target=\"_blank\">Score Black Friday deals on our award-winning headphones and earbuds — save up to 50%</a>&nbsp;&",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CZ25JSlZTb1hQckliRVhNblBXQkRncjRRM0h5ZkVzTDBwUURRTGFFdk1jcExWeVhFWWxvWXpVcWpUWWI0SFRwZ2tBRUYtUDdLa05MLUpJNkJDUFMydW1fd0VZQW1mV0xvdFF5V3NUSEc?oc=5",
+      "published": "Sat, 28 Nov 2026 02:38:00 GMT",
+      "published_iso": "2026-11-28T02:38:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Best Headsets and Headphones for Working From Home in 2026 - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9WclR2blVvbUdyTWctekJlLXlIcGJ4eXpEcjdpRXZmM3VDVDlPdTFfejZyU2Y2MV95d21ocmFTcU1FOFV2UEMxSkdIWDVvckVMNV9CTmRCenVxaDZPMkxzRkRaQU5QQ05iQXVabmtuVGoxdjN1?oc=5\" target=\"_blank\">Best Headsets and Headphones for Working From Home in 2026</a>&nbsp;&nbsp;<font color=\"#6f6",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WclR2blVvbUdyTWctekJlLXlIcGJ4eXpEcjdpRXZmM3VDVDlPdTFfejZyU2Y2MV95d21ocmFTcU1FOFV2UEMxSkdIWDVvckVMNV9CTmRCenVxaDZPMkxzRkRaQU5QQ05iQXVabmtuVGoxdjN1?oc=5",
+      "published": "Wed, 25 Nov 2026 21:35:00 GMT",
+      "published_iso": "2026-11-25T21:35:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday - The Verge",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1hwWmRpcFRIX2tCNTJTYk1iTGdFNk5hVFpuN0Rud2Rud29NMGJiSEN0QjF0OFhtYkhIblBLUmtDT1hKNV94RXZVWnRDTFk5VlNlUnlfRXUzZ19oaTBxRGpHVnY3enVHX0xxMXduUk5PZ0JEOFUzdmZ4THJVa0t6NDRwZDlpME9LanUyeWVfbWV3aFZGN1VFdFdrSnQ?oc=5\" target=\"_blank\">The Shokz OpenRun Pro 2 are nearly $",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1hwWmRpcFRIX2tCNTJTYk1iTGdFNk5hVFpuN0Rud2Rud29NMGJiSEN0QjF0OFhtYkhIblBLUmtDT1hKNV94RXZVWnRDTFk5VlNlUnlfRXUzZ19oaTBxRGpHVnY3enVHX0xxMXduUk5PZ0JEOFUzdmZ4THJVa0t6NDRwZDlpME9LanUyeWVfbWV3aFZGN1VFdFdrSnQ?oc=5",
+      "published": "Sun, 29 Nov 2026 16:30:00 GMT",
+      "published_iso": "2026-11-29T16:30:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics"
     },
     {
@@ -420,15 +474,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU0I0Q19CU2pSQk5CWjc1cnotRnNKSTVvRngtU1lwRXg5dmUzcGtVMXpuMDhLMWwycmtuVGYydmdBd01saS1hLXdBdzNoYmNzMmYzcklhc0x0c1NDOEVVcDBnc1A3Zk4zUDhISlYweXRDTUEwNE5NcHB3QTM0UTE1b0xxUm5XZWJKQjNscWNzRlJIcFZhUGtkTmtfTi1sWlJ4RDFNVHdUanF0ZDJfRVMwWlVmTW4wNk5vbWRPak9ReFFTSTRrVjFrZDFISGUyUEVtWUZ5RDdqUDUybGxhOEI5YWx2Zw?oc=5",
       "published": "Sat, 28 Nov 2026 14:10:48 GMT",
       "published_iso": "2026-11-28T14:10:48+00:00",
-      "source": "Google News - Audio Wearable Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "These Cyber Monday headphone deals are almost gone — Our award winners up to 53% off - New York Post",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBmYnBiTnBHWG1pSTV1UWlweUJ1alphOUJ4VFROQnhqa01GYkhiSENkd0tzc2NBZ1NqVWJIUEJfQW5YbUVGbzVLaDlmNUlYZ1lyMkZxU2JyOUxYNlRaRkI3ZlAwajRTbi01Sl9SOUgwZDc?oc=5\" target=\"_blank\">These Cyber Monday headphone deals are almost gone — Our award winners up to 53% off</a>&nbsp;&n",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmYnBiTnBHWG1pSTV1UWlweUJ1alphOUJ4VFROQnhqa01GYkhiSENkd0tzc2NBZ1NqVWJIUEJfQW5YbUVGbzVLaDlmNUlYZ1lyMkZxU2JyOUxYNlRaRkI3ZlAwajRTbi01Sl9SOUgwZDc?oc=5",
-      "published": "Tue, 01 Dec 2026 03:28:00 GMT",
-      "published_iso": "2026-12-01T03:28:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics"
     },
@@ -469,33 +514,6 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "TOP-21 Best Headphones for Tablet — iPad and Android - MyChooz.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE8yT3JLUTVtQUFMcV9lMm1RQm12U2kwOFo4TVZxX3k2SjJuU1VuNmEwYUdMd2pQRWVSM0pMcTQ1NURnNkFVcG5FVlR5R2NSQ1liUGVRYkFtYVBnYW16OGVMNG9LZnltbi1aVlR3QTRlUVRjNHRqd2pKa3lB?oc=5\" target=\"_blank\">TOP-21 Best Headphones for Tablet — iPad and Android</a>&nbsp;&nbsp;<font color=\"#6",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yT3JLUTVtQUFMcV9lMm1RQm12U2kwOFo4TVZxX3k2SjJuU1VuNmEwYUdMd2pQRWVSM0pMcTQ1NURnNkFVcG5FVlR5R2NSQ1liUGVRYkFtYVBnYW16OGVMNG9LZnltbi1aVlR3QTRlUVRjNHRqd2pKa3lB?oc=5",
-      "published": "Tue, 01 Dec 2026 09:36:28 GMT",
-      "published_iso": "2026-12-01T09:36:28+00:00",
-      "source": "Google News - Audio Wearable Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated) - Gear Patrol",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEhocEZFR0d2a000R0h4NTh1dl9jSjBndVZQeHpnVEY1b04xZUd3bFVwblFoYlNoZEpQUHo0WHMzU0hZcFJ1U0RCdXhSaVFjamNzd0E5TGhBZnd2eVdCMm1pMjczaXpRTi0wQnBVMk9LNGVzREhINFhNQnVLZHNKWXdicEE2YmJESjlzMHFB?oc=5\" target=\"_blank\">The Best New Gadgets and Hi-Fi Releases of 2026 (Update",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEhocEZFR0d2a000R0h4NTh1dl9jSjBndVZQeHpnVEY1b04xZUd3bFVwblFoYlNoZEpQUHo0WHMzU0hZcFJ1U0RCdXhSaVFjamNzd0E5TGhBZnd2eVdCMm1pMjczaXpRTi0wQnBVMk9LNGVzREhINFhNQnVLZHNKWXdicEE2YmJESjlzMHFB?oc=5",
-      "published": "Fri, 27 Nov 2026 14:42:19 GMT",
-      "published_iso": "2026-11-27T14:42:19+00:00",
-      "source": "Google News - Audio Wearable Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "The New York Times. . Play in the morning. - Facebook",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTdsUGNwRnJWWGx3YzRyRWlsRWRkYmhTLVRqbHdjTGE2QzBKdjlwOXJGNC1hZ05FVGZreDFtWEdkRHpabmtCVEQ5NTU2YnZmZ0VUbUd1Q0dlUEo0b1Z6VTZYcy1kNUdJVGdHd2lRUDVvMUVjWEV5WnFkdVBoTXE5WEplVlVvbnprdUE?oc=5\" target=\"_blank\">The New York Times. . Play in the morning.</a>&nbsp;&nbsp;<f",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTdsUGNwRnJWWGx3YzRyRWlsRWRkYmhTLVRqbHdjTGE2QzBKdjlwOXJGNC1hZ05FVGZreDFtWEdkRHpabmtCVEQ5NTU2YnZmZ0VUbUd1Q0dlUEo0b1Z6VTZYcy1kNUdJVGdHd2lRUDVvMUVjWEV5WnFkdVBoTXE5WEplVlVvbnprdUE?oc=5",
-      "published": "Mon, 30 Nov 2026 12:54:49 GMT",
-      "published_iso": "2026-11-30T12:54:49+00:00",
-      "source": "Google News - Audio Wearable Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
       "title": "From Foldable Phones to Laptops, Amazon’s Cyber Monday Sale Offers Up to 53% Off Top Tech Online - Rolling Stone",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFJFY3VoU3BoaHIwbHdVRDhkYmdJajktU3h5OUNDV3hmMDhLTGF2b3N4ai1DNUV6M1NyeXE2M0FYZ052WXUxSG9Qb3hxWEtMbHBjMzEzdmxqOWFtaktZdFViMXAwMFNldElmeDhmRkRONVJIZ19UNzZlLVdUaE5vdlg5S3J1bGpmNlZWQ0JSWnlrbkxXb1FMWmxMMFVCYVp4WHRwQV9PaUtUSGdzV2wzcXZJdGFKUXk2czBjb3JTc250WFBMUlE?oc",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFJFY3VoU3BoaHIwbHdVRDhkYmdJajktU3h5OUNDV3hmMDhLTGF2b3N4ai1DNUV6M1NyeXE2M0FYZ052WXUxSG9Qb3hxWEtMbHBjMzEzdmxqOWFtaktZdFViMXAwMFNldElmeDhmRkRONVJIZ19UNzZlLVdUaE5vdlg5S3J1bGpmNlZWQ0JSWnlrbkxXb1FMWmxMMFVCYVp4WHRwQV9PaUtUSGdzV2wzcXZJdGFKUXk2czBjb3JTc250WFBMUlE?oc=5",
@@ -505,21 +523,111 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Cyber Monday Bike Deals: Up to 36% Off Wahoo, $1,000 Off a Diverge and More - Outside Magazine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkUtS0JzQ1BLMFJLaC1iMnlZRFJvSkg1a1dCYkVCZFlrT3pUUHViaGFEZE1nQTdGWjF6YV9ULS1TTEJlU2tPNWkzck02aF82WWlFbndlVFNnZndaN0o0QmprX3JXUGFxMWtlVV9TdHRGMXJRU3BQLVpaclJiUGFQMm5oNEU?oc=5\" target=\"_blank\">Cyber Monday Bike Deals: Up to 36% Off Wahoo, $1,000 Off a Diverge a",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkUtS0JzQ1BLMFJLaC1iMnlZRFJvSkg1a1dCYkVCZFlrT3pUUHViaGFEZE1nQTdGWjF6YV9ULS1TTEJlU2tPNWkzck02aF82WWlFbndlVFNnZndaN0o0QmprX3JXUGFxMWtlVV9TdHRGMXJRU3BQLVpaclJiUGFQMm5oNEU?oc=5",
-      "published": "Mon, 30 Nov 2026 19:01:11 GMT",
-      "published_iso": "2026-11-30T19:01:11+00:00",
-      "source": "Google News - Audio Wearable Watch",
+      "title": "Early Cyber Monday Deal on Sony's XM6 Headphones - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTMzMnlDSTFReVhGUl9qb0JYcjViRU45MndIRHh4Z3RiSFduMEhMNEJLSUlSbDJmNDdXYk53NkU1T2MxQV9OTDNNenBKQlA2T28xM0VnZGUxWDZ1b05jRkU4cC1RXy1kV0t2dVF6OGpueUNjSnM5cnlOS3RVX05fUGtpU1E?oc=5\" target=\"_blank\">Early Cyber Monday Deal on Sony's XM6 Headphones</a>&nbsp;&nbsp;<fon",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTMzMnlDSTFReVhGUl9qb0JYcjViRU45MndIRHh4Z3RiSFduMEhMNEJLSUlSbDJmNDdXYk53NkU1T2MxQV9OTDNNenBKQlA2T28xM0VnZGUxWDZ1b05jRkU4cC1RXy1kV0t2dVF6OGpueUNjSnM5cnlOS3RVX05fUGtpU1E?oc=5",
+      "published": "Mon, 30 Nov 2026 15:06:00 GMT",
+      "published_iso": "2026-11-30T15:06:00+00:00",
+      "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "The New York Times. . Play on the weekends. - Facebook",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOaS10VE9JaFFxQ1lFODVuUi1MbG5yQmZjTUpLN3ZfbVFZcnlfZE41VERmNHhTRm9XX0hTQjdQTDlFYXhtNDNUY0NHNlhOd1hiUEdOa3hLWTRsNldhR3BaSG00NjdSNl9rVHNUTkwyc0tTVHphMTBLdWtkcG5hOXJXWWZWazE?oc=5\" target=\"_blank\">The New York Times. . Play on the weekends.</a>&nbsp;&nbsp;<font col",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaS10VE9JaFFxQ1lFODVuUi1MbG5yQmZjTUpLN3ZfbVFZcnlfZE41VERmNHhTRm9XX0hTQjdQTDlFYXhtNDNUY0NHNlhOd1hiUEdOa3hLWTRsNldhR3BaSG00NjdSNl9rVHNUTkwyc0tTVHphMTBLdWtkcG5hOXJXWWZWazE?oc=5",
-      "published": "Sat, 28 Nov 2026 08:54:47 GMT",
-      "published_iso": "2026-11-28T08:54:47+00:00",
-      "source": "Google News - Audio Wearable Watch",
+      "title": "Bose’s Best Headphones and Earbuds Are Steeply Discounted for Black Friday - Rolling Stone",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5\" target=\"_blank\">Bose’s Best ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25YcDRCN0RLUXMwRkpkMXBEWE44djBua256blpoVnJ1eXpCU00xdVdpeDhrWWY4WlVwNzVlQU8wWmY2aWgxRDdWOVNMZWpENndGY0pzbTJ2Q1Vsb2ttX2xSR2dQeEEyUFJEV2tKamU2Mk11RW05YURQbVRHMjRib1JNUTBldzJPQnNEOU56RVVQcEpfMkVYU2NNb3FqZEx4cXdRR0dCR1hnQTFNY0E?oc=5",
+      "published": "Sat, 28 Nov 2026 01:56:47 GMT",
+      "published_iso": "2026-11-28T01:56:47+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "The Pros And Cons Of Using Bose Headphones - Engadget",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5jb2VDYjVKdUZrblA5RUpfZDFFNThvRFNxWUVDYWF6R25FNEpnQkwzblc3Qzd1Tmw3TDRSZVVkM3U4NDFjbVdyd1pmZ2hlNmRTcG96VzhKZng4bWZRcXdsVmVuc1UxYkFsMURjLWpZX0lkRDg?oc=5\" target=\"_blank\">The Pros And Cons Of Using Bose Headphones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Engadget</fo",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jb2VDYjVKdUZrblA5RUpfZDFFNThvRFNxWUVDYWF6R25FNEpnQkwzblc3Qzd1Tmw3TDRSZVVkM3U4NDFjbVdyd1pmZ2hlNmRTcG96VzhKZng4bWZRcXdsVmVuc1UxYkFsMURjLWpZX0lkRDg?oc=5",
+      "published": "Sun, 29 Nov 2026 23:30:00 GMT",
+      "published_iso": "2026-11-29T23:30:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday - The Verge",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlF3LWxIbXpoejFfbEF2bmdiMVRXU054WWZOVkpXMU1OMkxDTFlrUnppV2lZZmxWTXdIRUlDaDlrR0YyM0FKcDJCUlNFLTNKanpDQmR4WDhzRER6UDNFUEpOUWpWeW1DamhLWTVScGhWOTltaVhRbnpVR2hQOFRBZzY3d1dCNGRmTVdBMkh6V2lwVXdDNll2NERUWW1IZ2paODlEdFJR?oc=5\" target=\"_blank\">Bose’s latest QuietComf",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlF3LWxIbXpoejFfbEF2bmdiMVRXU054WWZOVkpXMU1OMkxDTFlrUnppV2lZZmxWTXdIRUlDaDlrR0YyM0FKcDJCUlNFLTNKanpDQmR4WDhzRER6UDNFUEpOUWpWeW1DamhLWTVScGhWOTltaVhRbnpVR2hQOFRBZzY3d1dCNGRmTVdBMkh6V2lwVXdDNll2NERUWW1IZ2paODlEdFJR?oc=5",
+      "published": "Tue, 01 Dec 2026 03:12:56 GMT",
+      "published_iso": "2026-12-01T03:12:56+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Apple Releases Firmware Update for Beats 360 - MacRumors",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5KbDZFSThPOFVSb1dybmJ6d19nWTByd011Y2V6VDZRRk5zTkdKaEowUmJKbGU0U0hyREhJYndLekFnN0hUcXVndVdpWU56bTAtdVVzcE1SbjFoRFlpVHFGSnU0dk9XQWc2dVlHWmpn?oc=5\" target=\"_blank\">Apple Releases Firmware Update for Beats 360</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MacRumors</font>",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KbDZFSThPOFVSb1dybmJ6d19nWTByd011Y2V6VDZRRk5zTkdKaEowUmJKbGU0U0hyREhJYndLekFnN0hUcXVndVdpWU56bTAtdVVzcE1SbjFoRFlpVHFGSnU0dk9XQWc2dVlHWmpn?oc=5",
+      "published": "Tue, 01 Dec 2026 19:31:54 GMT",
+      "published_iso": "2026-12-01T19:31:54+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit - Fierce Pharma",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdHJzdENWVWR0NDZvd0ZqSEJOdWpidDc0b2h4VVpZWmg3RVNIXzhRaVU3TTF3SWV1VGNKNVRJQmFrYXZmSXF1bUdQaUdZWmgzTzN2UjRtLTA0azdlR2xrZFozd2R3UkxDRFhrbFc5aW5yNm5kLURwS01SYWNqVlBRLXlVXzZEWFY0elFPbzU5WTZJREdVbXhYd2dJcmRUWE12TkFEci1EaTZfdThiUkVWNFdrN2dXc21NLTRYdUx4Y2hCUQ?oc=5\" t",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdHJzdENWVWR0NDZvd0ZqSEJOdWpidDc0b2h4VVpZWmg3RVNIXzhRaVU3TTF3SWV1VGNKNVRJQmFrYXZmSXF1bUdQaUdZWmgzTzN2UjRtLTA0azdlR2xrZFozd2R3UkxDRFhrbFc5aW5yNm5kLURwS01SYWNqVlBRLXlVXzZEWFY0elFPbzU5WTZJREdVbXhYd2dJcmRUWE12TkFEci1EaTZfdThiUkVWNFdrN2dXc21NLTRYdUx4Y2hCUQ?oc=5",
+      "published": "Mon, 30 Nov 2026 15:15:14 GMT",
+      "published_iso": "2026-11-30T15:15:14+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "You can still get these excellent Beats Solo 4 headphones for under $100 - Macworld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3BfTlkwN1ZyY3F0ZVpqOHZLdDVoSHJ6eXlfcDZCQmJiTHUtMlFPZ0l3TjQ5OG1XZmlmT3huTU42czNVeU5KWklkUnp3ZzVFMFVfT0tfejc2YXNIUjhCVU1nZnEyUDhtMDdZaGh5SUxZRlBFQlRHdnJIZndYS0Rsc3BiSkV0Zkl1VWhELV9iR0M3Z3VNUm9kaDNtaEUtelNNSUdWaURMTnpEVEFSaEhfWWJtZTl0Q09B?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3BfTlkwN1ZyY3F0ZVpqOHZLdDVoSHJ6eXlfcDZCQmJiTHUtMlFPZ0l3TjQ5OG1XZmlmT3huTU42czNVeU5KWklkUnp3ZzVFMFVfT0tfejc2YXNIUjhCVU1nZnEyUDhtMDdZaGh5SUxZRlBFQlRHdnJIZndYS0Rsc3BiSkV0Zkl1VWhELV9iR0M3Z3VNUm9kaDNtaEUtelNNSUdWaURMTnpEVEFSaEhfWWJtZTl0Q09B?oc=5",
+      "published": "Tue, 01 Dec 2026 16:44:49 GMT",
+      "published_iso": "2026-12-01T16:44:49+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday - Space",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOblAzRUEzdERwQUFTWXlpTGN2VkNYcnlFS1FZcmU5cUpuSmlWdXRVZ2ZxUE1scFhqS256QWpuUzVzUUt6anUtMjRxd1hla2RVcFQ0VW5FODBBcVFLd21tdU9XcHhWV1F5aWlZQXJhS1FpcG9GcUtyS2paMnNrZ3BQUFI0VFBRaWlEWjhLYU9uT3Z6WjQ0THNiMDVkUlVkMUpqUEtNM01hMHdld3pPQWZYUjlidnFIZkE?oc=5\" target=\"_blank\">",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblAzRUEzdERwQUFTWXlpTGN2VkNYcnlFS1FZcmU5cUpuSmlWdXRVZ2ZxUE1scFhqS256QWpuUzVzUUt6anUtMjRxd1hla2RVcFQ0VW5FODBBcVFLd21tdU9XcHhWV1F5aWlZQXJhS1FpcG9GcUtyS2paMnNrZ3BQUFI0VFBRaWlEWjhLYU9uT3Z6WjQ0THNiMDVkUlVkMUpqUEtNM01hMHdld3pPQWZYUjlidnFIZkE?oc=5",
+      "published": "Mon, 30 Nov 2026 15:30:00 GMT",
+      "published_iso": "2026-11-30T15:30:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Best Black Friday Garmin Watch deals 2026: Save on the Fenix 8 Pro, Forerunner 165, Epix Pro, and more - ZDNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUNmXzhUa3FiZWRiVnlKMFZDUFdjU05lcFFRbHIwSE4xcmdhb1ZwRllUR3V0OHFkUkd1T3Jyekw2WkRqQVUyNFVHMEJiQVN1bHd5czFJM0hLSW9OU0xFUXBxS29PUDY3Yml0MndmdExVRXkzUTJpRmxabnAzTXIwbFg2ZFliczdsSTFKVzdjelk?oc=5\" target=\"_blank\">Best Black Friday Garmin Watch deals 2026: Save on t",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUNmXzhUa3FiZWRiVnlKMFZDUFdjU05lcFFRbHIwSE4xcmdhb1ZwRllUR3V0OHFkUkd1T3Jyekw2WkRqQVUyNFVHMEJiQVN1bHd5czFJM0hLSW9OU0xFUXBxS29PUDY3Yml0MndmdExVRXkzUTJpRmxabnAzTXIwbFg2ZFliczdsSTFKVzdjelk?oc=5",
+      "published": "Sat, 28 Nov 2026 15:53:00 GMT",
+      "published_iso": "2026-11-28T15:53:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Sony launches its new Walkman series, with a price tag of up to ¥655,000 - The Japan Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjNUMkxmTldsN2xUZVZiendTUXdCRmRfQk5ra1NITWY1T3VCaWtYZklRclVBUG54cjFVWGRCUzYyQ2h2RjdUbFNoWUpGWjRLOXl4ajFqM2thV19WZmdfQVlkQW1vMTVybkJPZ2c2THpPUmE2ci1Lb3RUWHBGVzBrTUV3?oc=5\" target=\"_blank\">Sony launches its new Walkman series, with a price tag of up to ¥655,00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjNUMkxmTldsN2xUZVZiendTUXdCRmRfQk5ra1NITWY1T3VCaWtYZklRclVBUG54cjFVWGRCUzYyQ2h2RjdUbFNoWUpGWjRLOXl4ajFqM2thV19WZmdfQVlkQW1vMTVybkJPZ2c2THpPUmE2ci1Lb3RUWHBGVzBrTUV3?oc=5",
+      "published": "Fri, 27 Nov 2026 07:01:00 GMT",
+      "published_iso": "2026-11-27T07:01:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "My favorite Shokz bone conduction headphones are $80 off for Black Friday - PCWorld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0h1ckFZVFNwdGxCUXN3Vk93V1E3M1BmR2pzSHpHMnJRZUFpU0lQd1ZudFhPQkRTeGRGSVB0ZjRFN1lRS1lUcTh4NjFsaFdUU0FQcUluaENHYnpZX055cWl3anJNMW1jaWhDS2d2VUVNdUVobjJSVS16QUsydWxxMHkwTFdjejRSWERIRE50NS1kXzh4VzV5WVRDZmc1LUtKTG95bmF1MzdlZkxDZTBTXy1ZMjM3ZldX?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "published_iso": "2026-11-27T08:00:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Best Black Friday headphones deals 2026: Sony, Bose, Apple - Mashable",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ReFUyaGY1aXpPR3FWZWp2Ui1wb3Mxb09NMjdtOWZRX1VpeG9XSUNhTHBkNFRCcmRkbDhZRmkydmVrS1JaM3ByN3hlTG9MdTNzaVhNbHdDaGM3NTlRVVI4YXBzSjA5bW9XZ3pvRXRVeFI1cFpmTWpaX3lR?oc=5\" target=\"_blank\">Best Black Friday headphones deals 2026: Sony, Bose, Apple</a>&nbsp;&nbsp;<font col",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ReFUyaGY1aXpPR3FWZWp2Ui1wb3Mxb09NMjdtOWZRX1VpeG9XSUNhTHBkNFRCcmRkbDhZRmkydmVrS1JaM3ByN3hlTG9MdTNzaVhNbHdDaGM3NTlRVVI4YXBzSjA5bW9XZ3pvRXRVeFI1cFpmTWpaX3lR?oc=5",
+      "published": "Mon, 30 Nov 2026 08:18:48 GMT",
+      "published_iso": "2026-11-30T08:18:48+00:00",
+      "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics"
     }
   ],
@@ -615,6 +723,15 @@
       "bucket": "channel_news"
     },
     {
+      "title": "Former RadioShack owners ordered to pay SEC over $6.6M",
+      "summary": "<p>Three leaders of the now-defunct Retail Ecommerce Ventures company settled a year after the agency alleged it ran a Ponzi scheme business.</p>",
+      "url": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148/",
+      "published": "Wed, 02 Dec 2026 12:35:00 -0500",
+      "published_iso": "2026-12-02T17:35:00+00:00",
+      "source": "Retail Dive",
+      "bucket": "channel_news"
+    },
+    {
       "title": "Macy’s hits its stride",
       "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/aaB7RNcRVvAB1jbR2GP11YataKkcwE0yIovzf-PJx3o/g:nowe:0:13/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp\" /></div></figure><p>Tepid Q3 growth belies the department store&rsquo;s progress in improving v",
       "url": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122/",
@@ -696,15 +813,6 @@
       "bucket": "channel_news"
     },
     {
-      "title": "As Petsense shutters some stores, Pet Supplies Plus takes over",
-      "summary": "<p>The retailer is converting nine former Petsense stores into its own brand and eyeing more opportunities as its rival closes 75 locations.</p>",
-      "url": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/",
-      "published": "Mon, 30 Nov 2026 13:02:00 -0500",
-      "published_iso": "2026-11-30T18:02:00+00:00",
-      "source": "Retail Dive",
-      "bucket": "channel_news"
-    },
-    {
       "title": "‘The Odyssey’ Was Not a One-Off; Best Buy Putting 4K UHD Discs Back on Store Shelves - Media Play News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFdSTDg0Vl9Cb2poU3g5WkJwSXMwOVczQ3FsTjA1cnhGYkVtSlVUUFVveGdaUDFGeDktMkNIdEhIbUVRdGotd0ZFMzFITV9BWFlJTzZQMUpzMncwNXhhWWJGbzFsNTgzQkd5eW5KLXVsRmJxWUZTTzAxeVEwZy1kY1RORndLVXFPZkl1Y3BEYUJ0WXBEdnRiZUd4bHNHa294UUsxeXQ4ZnppN3dRaGFtaVh3?oc=5\" target=\"_blank\">‘The Od",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFdSTDg0Vl9Cb2poU3g5WkJwSXMwOVczQ3FsTjA1cnhGYkVtSlVUUFVveGdaUDFGeDktMkNIdEhIbUVRdGotd0ZFMzFITV9BWFlJTzZQMUpzMncwNXhhWWJGbzFsNTgzQkd5eW5KLXVsRmJxWUZTTzAxeVEwZy1kY1RORndLVXFPZkl1Y3BEYUJ0WXBEdnRiZUd4bHNHa294UUsxeXQ4ZnppN3dRaGFtaVh3?oc=5",
@@ -759,11 +867,11 @@
       "bucket": "channel_news"
     },
     {
-      "title": "Best Buy puts 4K UHD discs back on some store shelves - WCNC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU9sSU1rZkVRZkM4X0YyaU5lMU04Tmh5MVoyaFYzRUdJMGhsdmc5Ui1xM2pOOGRTZHVkR1FpNzdrS2REcHRnVWR4eW1HWVp3YjMxQjR5aUJBLVRka3p4M3I2TE81WFliTUV5dHotbkVSU3VWZU5QWWVoNm83anRSekZuN0NCdkx1dEFydnB3TkUyYWlWcENWREdtc3diQWlfRTB1aXpEcnJERS1TbENSeVpISE9pYV8zSzJCbHB3MXpGR3M?oc=5\" ",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU9sSU1rZkVRZkM4X0YyaU5lMU04Tmh5MVoyaFYzRUdJMGhsdmc5Ui1xM2pOOGRTZHVkR1FpNzdrS2REcHRnVWR4eW1HWVp3YjMxQjR5aUJBLVRka3p4M3I2TE81WFliTUV5dHotbkVSU3VWZU5QWWVoNm83anRSekZuN0NCdkx1dEFydnB3TkUyYWlWcENWREdtc3diQWlfRTB1aXpEcnJERS1TbENSeVpISE9pYV8zSzJCbHB3MXpGR3M?oc=5",
-      "published": "Tue, 01 Dec 2026 01:35:00 GMT",
-      "published_iso": "2026-12-01T01:35:00+00:00",
+      "title": "Best Buy puts 4K UHD discs back on some store shelves - KHOU",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxORktndlJHb1RrdXdtMnA2S3VESlhaV0NIUHdJUGdZMVJNTXJIb2Fmdll0TmhVelpka2JiaVVrYlhPOE9Wc3ByekVmNE9sUzBTZlV3X1ctRWdfQlBEZ1htTmVCTy1mM1ZpZTNIT0daVDk5a1dqbUpzaGRyQUZjQWlLcUQyd1M4djFKNGhwQTZxbGpVSDU0Si1Hd3BOR2hva0NOUGZ1b0ZpMnRmNG5yM0dlWUtqajhXS2g5UlZmNFVRVm9PQmM?oc=5\" ",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORktndlJHb1RrdXdtMnA2S3VESlhaV0NIUHdJUGdZMVJNTXJIb2Fmdll0TmhVelpka2JiaVVrYlhPOE9Wc3ByekVmNE9sUzBTZlV3X1ctRWdfQlBEZ1htTmVCTy1mM1ZpZTNIT0daVDk5a1dqbUpzaGRyQUZjQWlLcUQyd1M4djFKNGhwQTZxbGpVSDU0Si1Hd3BOR2hva0NOUGZ1b0ZpMnRmNG5yM0dlWUtqajhXS2g5UlZmNFVRVm9PQmM?oc=5",
+      "published": "Tue, 01 Dec 2026 01:41:45 GMT",
+      "published_iso": "2026-12-01T01:41:45+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -804,11 +912,11 @@
       "bucket": "channel_news"
     },
     {
-      "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today? - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHNEd2x2VFU2cGotdDJ2SlU4Wk9VVlBCcTNQaGNLdGpxZ0RiZE5OTElVU3ZOalFaU2NNZEN3LUh3dTZMQXV5N1F6WFFBTGV6Y0ZwdEhVZFdRWm5xTEdFSzhtaHhuaGNSUHhtSEljRk1zN1hLUGJlMGRLVFlTV0R2OWNVdzlPd3hFYmRyRUZEOVdydmJPMXlHS1dPY3FiTl95cW8zcWthTHNya3JT?oc=5\" target=\"_blank\">Amazon vs. Walm",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHNEd2x2VFU2cGotdDJ2SlU4Wk9VVlBCcTNQaGNLdGpxZ0RiZE5OTElVU3ZOalFaU2NNZEN3LUh3dTZMQXV5N1F6WFFBTGV6Y0ZwdEhVZFdRWm5xTEdFSzhtaHhuaGNSUHhtSEljRk1zN1hLUGJlMGRLVFlTV0R2OWNVdzlPd3hFYmRyRUZEOVdydmJPMXlHS1dPY3FiTl95cW8zcWthTHNya3JT?oc=5",
-      "published": "Mon, 30 Nov 2026 00:22:00 GMT",
-      "published_iso": "2026-11-30T00:22:00+00:00",
+      "title": "Best Buy Stock Is Up 89% From Its Low. Time to Take Profits? - 24/7 Wall St.",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkxuN3E0aWRiYWhOMDhFaTkxR2NkNm4tbTMwM1FUQ1AyS3dhR1pFYVItUkU5ZDNET2g1ZzJPOWlXem9kaHh1V1hRSld1b1g2X0xVV2I2R2JURmZ3TUNhWVR1RE1DUzVJWWxEb3F0ckRvY1A4andVOU56bEtkUVZLSWRqUVNuVHlJZlZkWXJEd2FOSzdvc1hCM3h2QjFWNmZodi1v?oc=5\" target=\"_blank\">Best Buy Stock Is Up 89% Fr",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkxuN3E0aWRiYWhOMDhFaTkxR2NkNm4tbTMwM1FUQ1AyS3dhR1pFYVItUkU5ZDNET2g1ZzJPOWlXem9kaHh1V1hRSld1b1g2X0xVV2I2R2JURmZ3TUNhWVR1RE1DUzVJWWxEb3F0ckRvY1A4andVOU56bEtkUVZLSWRqUVNuVHlJZlZkWXJEd2FOSzdvc1hCM3h2QjFWNmZodi1v?oc=5",
+      "published": "Mon, 30 Nov 2026 17:22:00 GMT",
+      "published_iso": "2026-11-30T17:22:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -867,15 +975,6 @@
       "bucket": "channel_news"
     },
     {
-      "title": "Best 28 Black Friday noise-cancelling headphones deals, expert sourced - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTVJazFuX0FmRF82MElHSEYyN3dnenRONm9OZU5taFh2YWxhWU54WDRiY0VEd1hlVnFxYldoWlQwZ1RmYWV1NXpRTm1PNXNBRFpQVFNBOUtYNTNXSC1mVFUzVFBHNWRUOVJsR0ExbFFnb0FjNG9FbUdZOHJXNk9vVl81QWVPclQ5WG5ReGU1WWI?oc=5\" target=\"_blank\">Best 28 Black Friday noise-cancelling headphones dea",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTVJazFuX0FmRF82MElHSEYyN3dnenRONm9OZU5taFh2YWxhWU54WDRiY0VEd1hlVnFxYldoWlQwZ1RmYWV1NXpRTm1PNXNBRFpQVFNBOUtYNTNXSC1mVFUzVFBHNWRUOVJsR0ExbFFnb0FjNG9FbUdZOHJXNk9vVl81QWVPclQ5WG5ReGU1WWI?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "published_iso": "2026-11-30T08:00:00+00:00",
-      "source": "Google News - US Retail Audio",
-      "bucket": "channel_news"
-    },
-    {
       "title": "We tested the best iPhone earbuds – These are the ones we'd actually buy - Macworld",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9FSGxQbDZVUzVXNUlQelR5VFRqZnlHTGR4THA1NEZSbUtySXRxQ2lhQ204WEo2eGVtYmlfdllsNlcyRXRRRTNmc0R0UXJVZ2t5dmE2X1M4cWxucmZuTkFuR3BpU3A5S0FCY0ZuTVNZWkJrdDA5UEdr?oc=5\" target=\"_blank\">We tested the best iPhone earbuds – These are the ones we'd actually buy</a>&nbsp;&nbsp",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FSGxQbDZVUzVXNUlQelR5VFRqZnlHTGR4THA1NEZSbUtySXRxQ2lhQ204WEo2eGVtYmlfdllsNlcyRXRRRTNmc0R0UXJVZ2t5dmE2X1M4cWxucmZuTkFuR3BpU3A5S0FCY0ZuTVNZWkJrdDA5UEdr?oc=5",
@@ -912,14 +1011,23 @@
       "bucket": "channel_news"
     },
     {
-      "title": "These Are the Best Cyber Monday Deals at Best Buy - The New York Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9sQV9ydDdQS3A1OGdtaUx1OGNHQzBuTnR2VVJPNXhfUmRObnlFay1sdzBTVXlWYjFCdW5veTZTMi1GTGhBV2NPd0J6SDQ1N193NzRCaG5zc0QzeEZRZWJlLWdsc2hwZ1JiSmZ0X09saTF5VENUNTZqWks4UWVjamc?oc=5\" target=\"_blank\">These Are the Best Cyber Monday Deals at Best Buy</a>&nbsp;&nbsp;<font color",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sQV9ydDdQS3A1OGdtaUx1OGNHQzBuTnR2VVJPNXhfUmRObnlFay1sdzBTVXlWYjFCdW5veTZTMi1GTGhBV2NPd0J6SDQ1N193NzRCaG5zc0QzeEZRZWJlLWdsc2hwZ1JiSmZ0X09saTF5VENUNTZqWks4UWVjamc?oc=5",
-      "published": "Mon, 30 Nov 2026 10:40:21 GMT",
-      "published_iso": "2026-11-30T10:40:21+00:00",
+      "title": "Some Cyber Monday deals are still live at Best Buy. Here’s the tech we recommend - CNN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTg0UXZoOWhjMWY5dUtpVU5oc3ZnQ0FDTmlBXzVPc1Nxcnk1VGkzRURqZElDV2kzb2l4dFZMSzhkaVNNVGZEODBBUXBhWFNZR0E2d0p0MlQ3NkREZzNhUzdnMDg1dlJCSExsUXNrQ0tGUE5GOUJoajR2MEd0UWdMbHZKNElNems?oc=5\" target=\"_blank\">Some Cyber Monday deals are still live at Best Buy. Here’s the t",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTg0UXZoOWhjMWY5dUtpVU5oc3ZnQ0FDTmlBXzVPc1Nxcnk1VGkzRURqZElDV2kzb2l4dFZMSzhkaVNNVGZEODBBUXBhWFNZR0E2d0p0MlQ3NkREZzNhUzdnMDg1dlJCSExsUXNrQ0tGUE5GOUJoajR2MEd0UWdMbHZKNElNems?oc=5",
+      "published": "Tue, 01 Dec 2026 16:20:00 GMT",
+      "published_iso": "2026-12-01T16:20:00+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "Last Chance to Save Up to 57% on the Best Cyber Monday Headphone Deals - WIRED",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5\" target=\"_blank\">Last Chance to Save Up to 57% on the Best Cyber Monday Headphone Deals</a>&nbsp;&nbsp;<font",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5",
+      "published": "Mon, 30 Nov 2026 14:16:00 GMT",
+      "published_iso": "2026-11-30T14:16:00+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news"
     }
   ],
-  "fetched_at": 1796232110
+  "fetched_at": 1796235096
 }

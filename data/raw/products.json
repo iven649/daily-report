@@ -28,6 +28,24 @@
       "_score": 24
     },
     {
+      "name": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog po",
+      "date": "2026-12-03T16:33:10-05:00",
+      "published_iso": "2026-12-03T21:33:10+00:00",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "source": "The Verge",
+      "_score": 20
+    },
+    {
+      "name": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the",
+      "date": "2026-12-03T16:28:07-05:00",
+      "published_iso": "2026-12-03T21:28:07+00:00",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "source": "The Verge",
+      "_score": 20
+    },
+    {
       "name": "OpenAI slapped with a human rights complaint over its climate pollution",
       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to ",
       "date": "2026-12-03T15:22:46-05:00",
@@ -37,7 +55,7 @@
       "_score": 20
     },
     {
-      "name": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
+      "name": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
       "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while",
       "date": "2026-12-03T15:13:23-05:00",
       "published_iso": "2026-12-03T20:13:23+00:00",
@@ -89,31 +107,13 @@
       "url": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale",
       "source": "The Verge",
       "_score": 20
-    },
-    {
-      "name": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-      "summary": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to build multiplayer action-adventure gam",
-      "date": "2026-12-03T12:05:00-05:00",
-      "published_iso": "2026-12-03T17:05:00+00:00",
-      "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
-      "source": "The Verge",
-      "_score": 20
-    },
-    {
-      "name": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-      "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports. \"We're updating the price of our most comprehensive YouTube TV plan to support the ris",
-      "date": "2026-12-03T11:45:45-05:00",
-      "published_iso": "2026-12-03T16:45:45+00:00",
-      "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-      "source": "The Verge",
-      "_score": 20
     }
   ],
-  "fetched_at": 1796333230,
+  "fetched_at": 1796335478,
   "stats": {
     "source_count": 7,
     "raw_count": 122,
-    "deduped_count": 121,
+    "deduped_count": 122,
     "kept_count": 12
   }
 }

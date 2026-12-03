@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 05:27:13 CST",
+  "generated_at": "2026-12-04 06:04:41 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -711,7 +711,7 @@
     "published_iso": "2026-11-27T13:31:10+00:00",
     "source": "Google News - Retail Platforms",
     "bucket": "channel_news",
-    "hours_since_published": 151.9,
+    "hours_since_published": 152.6,
     "freshness_label": "近7天",
     "monitor_hits": {
       "brands": [],
@@ -744,7 +744,7 @@
       "published_iso": "2026-11-27T13:31:10+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 151.9,
+      "hours_since_published": 152.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -768,101 +768,32 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing - CBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5\" target=\"_blank\">Air Canada, Amazon, Ticke",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5",
-      "published": "Mon, 30 Nov 2026 21:52:34 GMT",
-      "published_iso": "2026-11-30T21:52:34+00:00",
+      "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5\" target=\"_blank\">Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
+      "published": "Mon, 30 Nov 2026 18:39:00 GMT",
+      "published_iso": "2026-11-30T18:39:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 71.6,
-      "freshness_label": "近3天",
+      "hours_since_published": 75.4,
+      "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
         "channels": [
           "Amazon",
-          "Walmart"
+          "Best Buy"
         ],
         "categories": []
       },
-      "_score": 327,
-      "display_title": "Air Canada, Amazon, Ticketmaster and...",
+      "_score": 312,
+      "display_title": "Best Buy, Amazon and Other Retail...",
       "tags": [
         "🛒 渠道零售",
-        "🏬 平台电商",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "Run with the Shokz OpenFit 2 for $40 less on Amazon",
-      "summary": "Shokz's open-ear OpenFit 2 earbuds are down to $139.95 on Amazon, with 11 hours of battery per charge.",
-      "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
-      "published": "Thu, 03 Dec 2026 16:29:58 +0000",
-      "published_iso": "2026-12-03T16:29:58+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 5.0,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [
-          "Shokz"
-        ],
-        "channels": [
-          "Amazon"
-        ],
-        "categories": [
-          "open-ear",
-          "earbuds"
-        ]
-      },
-      "_score": 317,
-      "display_title": "Run with the Shokz OpenFit 2 for $40...",
-      "tags": [
-        "🎧 耳机音频",
         "🏬 平台电商"
       ],
       "impact_area": "电商",
       "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    }
-  ],
-  "consumer_electronics": [
-    {
-      "title": "Run with the Shokz OpenFit 2 for $40 less on Amazon",
-      "summary": "Shokz's open-ear OpenFit 2 earbuds are down to $139.95 on Amazon, with 11 hours of battery per charge.",
-      "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
-      "published": "Thu, 03 Dec 2026 16:29:58 +0000",
-      "published_iso": "2026-12-03T16:29:58+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 5.0,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [
-          "Shokz"
-        ],
-        "channels": [
-          "Amazon"
-        ],
-        "categories": [
-          "open-ear",
-          "earbuds"
-        ]
-      },
-      "_score": 317,
-      "display_title": "Run with the Shokz OpenFit 2 for $40...",
-      "tags": [
-        "🎧 耳机音频",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
+      "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
@@ -873,7 +804,40 @@
       "published_iso": "2026-11-27T11:35:15+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 153.9,
+      "hours_since_published": 154.5,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Bose"
+        ],
+        "channels": [],
+        "categories": [
+          "earbuds",
+          "headphone"
+        ]
+      },
+      "_score": 305,
+      "display_title": "The best Black Friday Bose deals:...",
+      "tags": [
+        "🎧 耳机音频",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    }
+  ],
+  "consumer_electronics": [
+    {
+      "title": "The best Black Friday Bose deals: QuietComfort Headphones, earbuds, speakers and more — all picked by our audio expert - TechRadar",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5BeTZieVhPVXNzek9fX3gwa2JtTTB6SFJEc3dTUkNNTkZiaHcxZnR6QUxWajRidUhEZHVNTDdraHRwR0tidF9tNkNzaTZOemdHN3lOT2dwamp0YW5vV01GMzU5UHh2M0dIdDJtYm1ZcmhNdHRwVnEyVHJKaDRxclRB?oc=5\" target=\"_blank\">The best Black Friday Bose deals: QuietComfort Headphones, earbuds, spe",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5BeTZieVhPVXNzek9fX3gwa2JtTTB6SFJEc3dTUkNNTkZiaHcxZnR6QUxWajRidUhEZHVNTDdraHRwR0tidF9tNkNzaTZOemdHN3lOT2dwamp0YW5vV01GMzU5UHh2M0dIdDJtYm1ZcmhNdHRwVnEyVHJKaDRxclRB?oc=5",
+      "published": "Fri, 27 Nov 2026 11:35:15 GMT",
+      "published_iso": "2026-11-27T11:35:15+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 154.5,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -904,7 +868,7 @@
       "published_iso": "2026-11-28T14:10:48+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 127.3,
+      "hours_since_published": 127.9,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -936,7 +900,7 @@
       "published_iso": "2026-12-03T18:42:42+00:00",
       "source": "The Verge",
       "bucket": "consumer_electronics",
-      "hours_since_published": 2.7,
+      "hours_since_published": 3.4,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -968,7 +932,7 @@
       "published_iso": "2026-11-30T13:50:06+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 79.6,
+      "hours_since_published": 80.2,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -999,7 +963,7 @@
       "published_iso": "2026-11-30T19:36:51+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 73.8,
+      "hours_since_published": 74.5,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1021,6 +985,36 @@
       "importance": "高",
       "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
+      "title": "Bose Cyber Deals 2026: Up to $350 Off Soundbar, Headphones - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDB4dnczOTE2WVVEaUZtNm1wdm9kSGxGM2hOcjVZRlhsYnJjVlAxcDYxMEhhSGloT2U2eFFocFRFblNJV0VQSTdKYW1MOW84VzJEWWh5YmJmRWVpazJkX3lmeWtLSGVJTDUtem5VaVRzS29xMEsyNmIyTGdwaGdZcndnZ0RNTFBIeXc?oc=5\" target=\"_blank\">Bose Cyber Deals 2026: Up to $350 Off Soundbar, Headphones</",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDB4dnczOTE2WVVEaUZtNm1wdm9kSGxGM2hOcjVZRlhsYnJjVlAxcDYxMEhhSGloT2U2eFFocFRFblNJV0VQSTdKYW1MOW84VzJEWWh5YmJmRWVpazJkX3lmeWtLSGVJTDUtem5VaVRzS29xMEsyNmIyTGdwaGdZcndnZ0RNTFBIeXc?oc=5",
+      "published": "Tue, 01 Dec 2026 13:17:00 GMT",
+      "published_iso": "2026-12-01T13:17:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 56.8,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [
+          "Bose"
+        ],
+        "channels": [],
+        "categories": [
+          "headphone"
+        ]
+      },
+      "_score": 242,
+      "display_title": "Bose Cyber Deals 2026: Up to $350 Off...",
+      "tags": [
+        "🎧 耳机音频",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     }
   ],
   "channel_news": [
@@ -1032,7 +1026,7 @@
       "published_iso": "2026-11-27T13:31:10+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 151.9,
+      "hours_since_published": 152.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1056,33 +1050,32 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing - CBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5\" target=\"_blank\">Air Canada, Amazon, Ticke",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5",
-      "published": "Mon, 30 Nov 2026 21:52:34 GMT",
-      "published_iso": "2026-11-30T21:52:34+00:00",
+      "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5\" target=\"_blank\">Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
+      "published": "Mon, 30 Nov 2026 18:39:00 GMT",
+      "published_iso": "2026-11-30T18:39:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 71.6,
-      "freshness_label": "近3天",
+      "hours_since_published": 75.4,
+      "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
         "channels": [
           "Amazon",
-          "Walmart"
+          "Best Buy"
         ],
         "categories": []
       },
-      "_score": 327,
-      "display_title": "Air Canada, Amazon, Ticketmaster and...",
+      "_score": 312,
+      "display_title": "Best Buy, Amazon and Other Retail...",
       "tags": [
         "🛒 渠道零售",
-        "🏬 平台电商",
-        "💰 价格促销"
+        "🏬 平台电商"
       ],
       "impact_area": "电商",
       "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+      "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
@@ -1093,7 +1086,7 @@
       "published_iso": "2026-11-30T20:16:17+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 73.2,
+      "hours_since_published": 73.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1116,15 +1109,15 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today? - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHNEd2x2VFU2cGotdDJ2SlU4Wk9VVlBCcTNQaGNLdGpxZ0RiZE5OTElVU3ZOalFaU2NNZEN3LUh3dTZMQXV5N1F6WFFBTGV6Y0ZwdEhVZFdRWm5xTEdFSzhtaHhuaGNSUHhtSEljRk1zN1hLUGJlMGRLVFlTV0R2OWNVdzlPd3hFYmRyRUZEOVdydmJPMXlHS1dPY3FiTl95cW8zcWthTHNya3JT?oc=5\" target=\"_blank\">Amazon vs. Walm",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHNEd2x2VFU2cGotdDJ2SlU4Wk9VVlBCcTNQaGNLdGpxZ0RiZE5OTElVU3ZOalFaU2NNZEN3LUh3dTZMQXV5N1F6WFFBTGV6Y0ZwdEhVZFdRWm5xTEdFSzhtaHhuaGNSUHhtSEljRk1zN1hLUGJlMGRLVFlTV0R2OWNVdzlPd3hFYmRyRUZEOVdydmJPMXlHS1dPY3FiTl95cW8zcWthTHNya3JT?oc=5",
-      "published": "Mon, 30 Nov 2026 00:22:00 GMT",
-      "published_iso": "2026-11-30T00:22:00+00:00",
+      "title": "Black Friday Shoppers Hit Amazon and Walmart, Then Kept Shopping - PYMNTS.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BIeUVVRTdBalNrSEtXVEV2WVFIdVp2bUduWFFtbC1sWFlXVmxudURpVk1MbXVuRFBabGIxVjVrRlhuem41M1RIT1J2YW9ZVlVpNTJUbk5rNW5KcmxSd1duVmhnU3Q1WlppYVo5VXI2Q2VIenJTTEU1MElNRG5QbXNiemk2TG1rYXdYYk1WdkFCODNpUUFLQ3FtYmpJRTRabjYtb2J1eGV6WXlGZXA1ODhR?oc=5\" target=\"_blank\">Black F",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BIeUVVRTdBalNrSEtXVEV2WVFIdVp2bUduWFFtbC1sWFlXVmxudURpVk1MbXVuRFBabGIxVjVrRlhuem41M1RIT1J2YW9ZVlVpNTJUbk5rNW5KcmxSd1duVmhnU3Q1WlppYVo5VXI2Q2VIenJTTEU1MElNRG5QbXNiemk2TG1rYXdYYk1WdkFCODNpUUFLQ3FtYmpJRTRabjYtb2J1eGV6WXlGZXA1ODhR?oc=5",
+      "published": "Tue, 01 Dec 2026 00:47:42 GMT",
+      "published_iso": "2026-12-01T00:47:42+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 93.1,
-      "freshness_label": "近7天",
+      "hours_since_published": 69.3,
+      "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
         "channels": [
@@ -1133,8 +1126,8 @@
         ],
         "categories": []
       },
-      "_score": 274,
-      "display_title": "Amazon vs. Walmart: Where Would You...",
+      "_score": 289,
+      "display_title": "Black Friday Shoppers Hit Amazon and...",
       "tags": [
         "🛒 渠道零售",
         "🏬 平台电商"
@@ -1145,57 +1138,60 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores - Ars Technica",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB6S3VoREZDaV9OMTB4MG80MHpQcU8yVkJZc21jYUtONUx0V1U3a2FvZTlwakhwelJiT2tqQUVNdm5EX3RMWFhndDdVUDlaVXBTako5MVZPcGtNR3d6d3FJcnpZN0lPdWZmWlE0X2E0eldFbnZaMjZCMkltSVdVSzdwUC1mQlJaOTRHRTQ5b2ZZZTIwNFZycEpyYndtS2R2WmxVaWpFY25NMzMyelpxQmdxWQ?oc=5\" target=\"_blank\">Best ",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB6S3VoREZDaV9OMTB4MG80MHpQcU8yVkJZc21jYUtONUx0V1U3a2FvZTlwakhwelJiT2tqQUVNdm5EX3RMWFhndDdVUDlaVXBTako5MVZPcGtNR3d6d3FJcnpZN0lPdWZmWlE0X2E0eldFbnZaMjZCMkltSVdVSzdwUC1mQlJaOTRHRTQ5b2ZZZTIwNFZycEpyYndtS2R2WmxVaWpFY25NMzMyelpxQmdxWQ?oc=5",
-      "published": "Tue, 01 Dec 2026 18:30:04 GMT",
-      "published_iso": "2026-12-01T18:30:04+00:00",
+      "title": "Black Friday 2026 deals: The best store freebies from Kohl’s, Target, Best Buy, Lowe’s, and more - Mashable",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBYenROLUpMQ1dMQW9zMlRLMXlialhGSGpQMzUxZ19PYmw5R2s5amc0OHdiU3F5eU9xVFc4djYzWk5SVTY5WG9qOXVpd2NiSDczc3F1eEpzc1ZLOTRoaWhDM1VsblpQOUxtNGc?oc=5\" target=\"_blank\">Black Friday 2026 deals: The best store freebies from Kohl’s, Target, Best Buy, Lowe’s, and more</a>&nbs",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYenROLUpMQ1dMQW9zMlRLMXlialhGSGpQMzUxZ19PYmw5R2s5amc0OHdiU3F5eU9xVFc4djYzWk5SVTY5WG9qOXVpd2NiSDczc3F1eEpzc1ZLOTRoaWhDM1VsblpQOUxtNGc?oc=5",
+      "published": "Fri, 27 Nov 2026 08:09:05 GMT",
+      "published_iso": "2026-11-27T08:09:05+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 51.0,
-      "freshness_label": "近3天",
+      "hours_since_published": 157.9,
+      "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
         "channels": [
-          "Best Buy"
+          "Best Buy",
+          "Target"
         ],
         "categories": []
       },
-      "_score": 265,
-      "display_title": "Best Buy confirms Blu-ray discs are...",
+      "_score": 282,
+      "display_title": "Black Friday 2026 deals: The best store...",
       "tags": [
         "🛒 渠道零售",
-        "🏬 平台电商"
+        "🏬 平台电商",
+        "💰 价格促销"
       ],
       "impact_area": "电商",
       "importance": "高",
-      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+      "business_note": "北美渠道侧出现与Best Buy / Target相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Best Buy puts 4K UHD discs back on some store shelves - WCNC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU9sSU1rZkVRZkM4X0YyaU5lMU04Tmh5MVoyaFYzRUdJMGhsdmc5Ui1xM2pOOGRTZHVkR1FpNzdrS2REcHRnVWR4eW1HWVp3YjMxQjR5aUJBLVRka3p4M3I2TE81WFliTUV5dHotbkVSU3VWZU5QWWVoNm83anRSekZuN0NCdkx1dEFydnB3TkUyYWlWcENWREdtc3diQWlfRTB1aXpEcnJERS1TbENSeVpISE9pYV8zSzJCbHB3MXpGR3M?oc=5\" ",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU9sSU1rZkVRZkM4X0YyaU5lMU04Tmh5MVoyaFYzRUdJMGhsdmc5Ui1xM2pOOGRTZHVkR1FpNzdrS2REcHRnVWR4eW1HWVp3YjMxQjR5aUJBLVRka3p4M3I2TE81WFliTUV5dHotbkVSU3VWZU5QWWVoNm83anRSekZuN0NCdkx1dEFydnB3TkUyYWlWcENWREdtc3diQWlfRTB1aXpEcnJERS1TbENSeVpISE9pYV8zSzJCbHB3MXpGR3M?oc=5",
-      "published": "Tue, 01 Dec 2026 01:35:00 GMT",
-      "published_iso": "2026-12-01T01:35:00+00:00",
+      "title": "Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5\" target=\"_blank\">Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales</a>&nbsp;&nbsp;<font color=\"#",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5",
+      "published": "Tue, 01 Dec 2026 18:35:00 GMT",
+      "published_iso": "2026-12-01T18:35:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 67.9,
+      "hours_since_published": 51.5,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
-          "JBL"
+          "Sony"
         ],
         "channels": [
           "Best Buy"
         ],
         "categories": []
       },
-      "_score": 257,
-      "display_title": "Best Buy puts 4K UHD discs back on some...",
+      "_score": 279,
+      "display_title": "Best Buy Cyber Week Deals 2026: TVs...",
       "tags": [
         "🛒 渠道零售",
-        "🏬 平台电商"
+        "🏬 平台电商",
+        "💰 价格促销"
       ],
       "impact_area": "电商",
       "importance": "高",
@@ -1212,7 +1208,7 @@
       "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
       "source": "Android Authority",
       "_score": 137,
-      "hours_since_published": 5.0,
+      "hours_since_published": 5.6,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1247,7 +1243,7 @@
       "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
       "source": "The Verge",
       "_score": 133,
-      "hours_since_published": 2.7,
+      "hours_since_published": 3.4,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1281,7 +1277,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU0I0Q19CU2pSQk5CWjc1cnotRnNKSTVvRngtU1lwRXg5dmUzcGtVMXpuMDhLMWwycmtuVGYydmdBd01saS1hLXdBdzNoYmNzMmYzcklhc0x0c1NDOEVVcDBnc1A3Zk4zUDhISlYweXRDTUEwNE5NcHB3QTM0UTE1b0xxUm5XZWJKQjNscWNzRlJIcFZhUGtkTmtfTi1sWlJ4RDFNVHdUanF0ZDJfRVMwWlVmTW4wNk5vbWRPak9ReFFTSTRrVjFrZDFISGUyUEVtWUZ5RDdqUDUybGxhOEI5YWx2Zw?oc=5",
       "source": "Google News - Audio Wearable Watch",
       "_score": 83,
-      "hours_since_published": 127.3,
+      "hours_since_published": 127.9,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1308,14 +1304,14 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "name": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
+      "name": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
       "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while",
       "date": "2026-12-03T15:13:23-05:00",
       "published_iso": "2026-12-03T20:13:23+00:00",
       "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
       "source": "The Verge",
       "_score": 77,
-      "hours_since_published": 1.2,
+      "hours_since_published": 1.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1324,7 +1320,7 @@
         "channels": [],
         "categories": []
       },
-      "display_title": "Sony is selling preorders for...",
+      "display_title": "Sony is offering preorders for...",
       "display_summary": "If you’ve been scrambling to buy a PlayStation",
       "tags": [
         "💰 价格促销"
@@ -1337,6 +1333,36 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
+      "name": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the",
+      "date": "2026-12-03T16:28:07-05:00",
+      "published_iso": "2026-12-03T21:28:07+00:00",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "source": "The Verge",
+      "_score": 75,
+      "hours_since_published": 0.6,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [
+          "Best Buy"
+        ],
+        "categories": []
+      },
+      "display_title": "Google’s easy-to-use mesh router is on...",
+      "display_summary": "When it comes to home Wi-Fi, I’m firmly in the",
+      "tags": [
+        "🏬 平台电商",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "judgement_label": "价格促销",
+      "product_intro": "When it comes to home Wi-Fi, I’m。",
+      "importance": "中",
+      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
       "name": "Our Guide To The Best Open-Ear Headphones In Canada In 2026 (And Where To Get Them) - CTV News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOdzJoSlE3b1pRSXhUa3ljSUxpb21wV1VKNXEtVjRYWVViMzRUSlVUa2ZqbGZRcG9CQ3daT29FZUswYjMtYTlVcUVNRmRWYUwyU3JxTmJQV2xGaldfQjJoSDhGV3FHbXpqcXBmbFhGc0FaQ3QtUlVyVHh3WDYtelI0UWt5NA?oc=5\" target=\"_blank\">Our Guide",
       "date": "Tue, 01 Dec 2026 16:35:00",
@@ -1344,7 +1370,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdzJoSlE3b1pRSXhUa3ljSUxpb21wV1VKNXEtVjRYWVViMzRUSlVUa2ZqbGZRcG9CQ3daT29FZUswYjMtYTlVcUVNRmRWYUwyU3JxTmJQV2xGaldfQjJoSDhGV3FHbXpqcXBmbFhGc0FaQ3QtUlVyVHh3WDYtelI0UWt5NA?oc=5",
       "source": "Google News - Audio Wearable Watch",
       "_score": 56,
-      "hours_since_published": 52.9,
+      "hours_since_published": 53.5,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1366,40 +1392,13 @@
       "importance": "低",
       "business_note": "open-ear / headphone相关趋势仍有热度，建议结合北美用户场景判断机会。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
-      "name": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to ",
-      "date": "2026-12-03T15:22:46-05:00",
-      "published_iso": "2026-12-03T20:22:46+00:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "_score": 35,
-      "hours_since_published": 1.1,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [],
-        "categories": []
-      },
-      "display_title": "OpenAI slapped with a human rights...",
-      "display_summary": "OpenAI is failing to prevent \"human rights har",
-      "tags": [
-        "🚀 新品"
-      ],
-      "impact_area": "品牌营销",
-      "judgement_label": "业务观察",
-      "product_intro": "OpenAI is failing to prevent \"human。",
-      "importance": "低",
-      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
   "monitored_entities": [
     {
       "name": "headphone",
       "type": "品类",
-      "count": 10,
+      "count": 11,
       "items": [
         {
           "title": "The best Black Friday Bose deals: QuietComfort Headphones, earbuds, speakers and more — all picked by our audio expert - TechRadar",
@@ -1409,7 +1408,7 @@
           "published_iso": "2026-11-27T11:35:15+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 153.9,
+          "hours_since_published": 154.5,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1440,7 +1439,7 @@
           "published_iso": "2026-11-28T14:10:48+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 127.3,
+          "hours_since_published": 127.9,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1467,79 +1466,9 @@
       ]
     },
     {
-      "name": "Amazon",
-      "type": "渠道",
-      "count": 7,
-      "items": [
-        {
-          "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing - CBC",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5\" target=\"_blank\">Air Canada, Amazon, Ticke",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5",
-          "published": "Mon, 30 Nov 2026 21:52:34 GMT",
-          "published_iso": "2026-11-30T21:52:34+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 71.6,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart"
-            ],
-            "categories": []
-          },
-          "_score": 327,
-          "display_title": "Air Canada, Amazon, Ticketmaster and...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商",
-            "💰 价格促销"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Run with the Shokz OpenFit 2 for $40 less on Amazon",
-          "summary": "Shokz's open-ear OpenFit 2 earbuds are down to $139.95 on Amazon, with 11 hours of battery per charge.",
-          "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
-          "published": "Thu, 03 Dec 2026 16:29:58 +0000",
-          "published_iso": "2026-12-03T16:29:58+00:00",
-          "source": "Android Authority",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 5.0,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [
-              "Shokz"
-            ],
-            "channels": [
-              "Amazon"
-            ],
-            "categories": [
-              "open-ear",
-              "earbuds"
-            ]
-          },
-          "_score": 317,
-          "display_title": "Run with the Shokz OpenFit 2 for $40...",
-          "tags": [
-            "🎧 耳机音频",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
       "name": "Best Buy",
       "type": "渠道",
-      "count": 7,
+      "count": 10,
       "items": [
         {
           "title": "Black Friday store hours 2026: Doors open at Target, Walmart, Kohl's, Macy's, Best Buy, Costco and more - Yahoo",
@@ -1549,7 +1478,7 @@
           "published_iso": "2026-11-27T13:31:10+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 151.9,
+          "hours_since_published": 152.6,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1573,31 +1502,32 @@
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Best Buy confirms Blu-ray discs are returning to most of its stores - Ars Technica",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB6S3VoREZDaV9OMTB4MG80MHpQcU8yVkJZc21jYUtONUx0V1U3a2FvZTlwakhwelJiT2tqQUVNdm5EX3RMWFhndDdVUDlaVXBTako5MVZPcGtNR3d6d3FJcnpZN0lPdWZmWlE0X2E0eldFbnZaMjZCMkltSVdVSzdwUC1mQlJaOTRHRTQ5b2ZZZTIwNFZycEpyYndtS2R2WmxVaWpFY25NMzMyelpxQmdxWQ?oc=5\" target=\"_blank\">Best ",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB6S3VoREZDaV9OMTB4MG80MHpQcU8yVkJZc21jYUtONUx0V1U3a2FvZTlwakhwelJiT2tqQUVNdm5EX3RMWFhndDdVUDlaVXBTako5MVZPcGtNR3d6d3FJcnpZN0lPdWZmWlE0X2E0eldFbnZaMjZCMkltSVdVSzdwUC1mQlJaOTRHRTQ5b2ZZZTIwNFZycEpyYndtS2R2WmxVaWpFY25NMzMyelpxQmdxWQ?oc=5",
-          "published": "Tue, 01 Dec 2026 18:30:04 GMT",
-          "published_iso": "2026-12-01T18:30:04+00:00",
+          "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5\" target=\"_blank\">Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
+          "published": "Mon, 30 Nov 2026 18:39:00 GMT",
+          "published_iso": "2026-11-30T18:39:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 51.0,
-          "freshness_label": "近3天",
+          "hours_since_published": 75.4,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
             "channels": [
+              "Amazon",
               "Best Buy"
             ],
             "categories": []
           },
-          "_score": 265,
-          "display_title": "Best Buy confirms Blu-ray discs are...",
+          "_score": 312,
+          "display_title": "Best Buy, Amazon and Other Retail...",
           "tags": [
             "🛒 渠道零售",
             "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
@@ -1615,7 +1545,7 @@
           "published_iso": "2026-11-27T11:35:15+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 153.9,
+          "hours_since_published": 154.5,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1646,7 +1576,7 @@
           "published_iso": "2026-11-30T13:50:06+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 79.6,
+          "hours_since_published": 80.2,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1674,8 +1604,39 @@
     {
       "name": "Sony",
       "type": "品牌",
-      "count": 6,
+      "count": 7,
       "items": [
+        {
+          "title": "Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales - CNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5\" target=\"_blank\">Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales</a>&nbsp;&nbsp;<font color=\"#",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5",
+          "published": "Tue, 01 Dec 2026 18:35:00 GMT",
+          "published_iso": "2026-12-01T18:35:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 51.5,
+          "freshness_label": "近3天",
+          "monitor_hits": {
+            "brands": [
+              "Sony"
+            ],
+            "channels": [
+              "Best Buy"
+            ],
+            "categories": []
+          },
+          "_score": 279,
+          "display_title": "Best Buy Cyber Week Deals 2026: TVs...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
         {
           "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
           "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#8230;]",
@@ -1684,7 +1645,7 @@
           "published_iso": "2026-12-03T18:42:42+00:00",
           "source": "The Verge",
           "bucket": "consumer_electronics",
-          "hours_since_published": 2.7,
+          "hours_since_published": 3.4,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1707,44 +1668,148 @@
           "importance": "高",
           "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "Amazon",
+      "type": "渠道",
+      "count": 6,
+      "items": [
+        {
+          "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5\" target=\"_blank\">Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
+          "published": "Mon, 30 Nov 2026 18:39:00 GMT",
+          "published_iso": "2026-11-30T18:39:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 75.4,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Best Buy"
+            ],
+            "categories": []
+          },
+          "_score": 312,
+          "display_title": "Best Buy, Amazon and Other Retail...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
-          "published": "Mon, 30 Nov 2026 13:50:06 GMT",
-          "published_iso": "2026-11-30T13:50:06+00:00",
+          "title": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing - Bloomberg.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5\" target=\"_blank\">Air C",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5",
+          "published": "Mon, 30 Nov 2026 20:16:17 GMT",
+          "published_iso": "2026-11-30T20:16:17+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 73.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Walmart"
+            ],
+            "categories": []
+          },
+          "_score": 304,
+          "display_title": "Air Canada, Amazon, Walmart Say They...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "earbuds",
+      "type": "品类",
+      "count": 4,
+      "items": [
+        {
+          "title": "The best Black Friday Bose deals: QuietComfort Headphones, earbuds, speakers and more — all picked by our audio expert - TechRadar",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5BeTZieVhPVXNzek9fX3gwa2JtTTB6SFJEc3dTUkNNTkZiaHcxZnR6QUxWajRidUhEZHVNTDdraHRwR0tidF9tNkNzaTZOemdHN3lOT2dwamp0YW5vV01GMzU5UHh2M0dIdDJtYm1ZcmhNdHRwVnEyVHJKaDRxclRB?oc=5\" target=\"_blank\">The best Black Friday Bose deals: QuietComfort Headphones, earbuds, spe",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5BeTZieVhPVXNzek9fX3gwa2JtTTB6SFJEc3dTUkNNTkZiaHcxZnR6QUxWajRidUhEZHVNTDdraHRwR0tidF9tNkNzaTZOemdHN3lOT2dwamp0YW5vV01GMzU5UHh2M0dIdDJtYm1ZcmhNdHRwVnEyVHJKaDRxclRB?oc=5",
+          "published": "Fri, 27 Nov 2026 11:35:15 GMT",
+          "published_iso": "2026-11-27T11:35:15+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 79.6,
+          "hours_since_published": 154.5,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
-              "Bose",
-              "Sony"
+              "Bose"
             ],
             "channels": [],
             "categories": [
+              "earbuds",
               "headphone"
             ]
           },
-          "_score": 249,
-          "display_title": "The Best Cyber Monday Headphone Deals:...",
+          "_score": 305,
+          "display_title": "The best Black Friday Bose deals:...",
           "tags": [
             "🎧 耳机音频",
             "💰 价格促销"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "The best Cyber Monday headphones and earbuds deals include up to 50% off Sony, Bose, and Beats - Business Insider",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNiTWgzVU94SXpST1phZGs2T3Bvb0ZnbFF2czhCaGQ0VDR5b2I4bmNwZThIRFJHZzZIak1KaDBtSW5IMk9wZUlvV0JXVzNuQVVwaTFqQTFkODY5UFBKS3M1Q1JHNTdjOUFIYnJMMEJyMXZxVEVKUDJpdjdrU3lOVVZLMTM2Q2MyZkJqUGNqR3NNdmNs?oc=5\" target=\"_blank\">The best Cyber Monday headphones and earbuds de",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNiTWgzVU94SXpST1phZGs2T3Bvb0ZnbFF2czhCaGQ0VDR5b2I4bmNwZThIRFJHZzZIak1KaDBtSW5IMk9wZUlvV0JXVzNuQVVwaTFqQTFkODY5UFBKS3M1Q1JHNTdjOUFIYnJMMEJyMXZxVEVKUDJpdjdrU3lOVVZLMTM2Q2MyZkJqUGNqR3NNdmNs?oc=5",
+          "published": "Mon, 30 Nov 2026 12:46:00 GMT",
+          "published_iso": "2026-11-30T12:46:00+00:00",
+          "source": "Google News - US Retail Audio",
+          "bucket": "channel_news",
+          "hours_since_published": 81.3,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Bose",
+              "Sony",
+              "Beats"
+            ],
+            "channels": [],
+            "categories": [
+              "earbuds",
+              "headphone"
+            ]
+          },
+          "_score": 235,
+          "display_title": "The best Cyber Monday headphones and...",
+          "tags": [
+            "🎧 耳机音频",
+            "🛒 渠道零售",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商"
         }
       ]
     },
     {
       "name": "Walmart",
       "type": "渠道",
-      "count": 5,
+      "count": 3,
       "items": [
         {
           "title": "Black Friday store hours 2026: Doors open at Target, Walmart, Kohl's, Macy's, Best Buy, Costco and more - Yahoo",
@@ -1754,7 +1819,7 @@
           "published_iso": "2026-11-27T13:31:10+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 151.9,
+          "hours_since_published": 152.6,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1778,15 +1843,15 @@
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing - CBC",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5\" target=\"_blank\">Air Canada, Amazon, Ticke",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5",
-          "published": "Mon, 30 Nov 2026 21:52:34 GMT",
-          "published_iso": "2026-11-30T21:52:34+00:00",
+          "title": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing - Bloomberg.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5\" target=\"_blank\">Air C",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5",
+          "published": "Mon, 30 Nov 2026 20:16:17 GMT",
+          "published_iso": "2026-11-30T20:16:17+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 71.6,
-          "freshness_label": "近3天",
+          "hours_since_published": 73.8,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
             "channels": [
@@ -1795,8 +1860,8 @@
             ],
             "categories": []
           },
-          "_score": 327,
-          "display_title": "Air Canada, Amazon, Ticketmaster and...",
+          "_score": 304,
+          "display_title": "Air Canada, Amazon, Walmart Say They...",
           "tags": [
             "🛒 渠道零售",
             "🏬 平台电商",
@@ -1810,114 +1875,10 @@
       ]
     },
     {
-      "name": "earbuds",
-      "type": "品类",
-      "count": 5,
-      "items": [
-        {
-          "title": "Run with the Shokz OpenFit 2 for $40 less on Amazon",
-          "summary": "Shokz's open-ear OpenFit 2 earbuds are down to $139.95 on Amazon, with 11 hours of battery per charge.",
-          "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
-          "published": "Thu, 03 Dec 2026 16:29:58 +0000",
-          "published_iso": "2026-12-03T16:29:58+00:00",
-          "source": "Android Authority",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 5.0,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [
-              "Shokz"
-            ],
-            "channels": [
-              "Amazon"
-            ],
-            "categories": [
-              "open-ear",
-              "earbuds"
-            ]
-          },
-          "_score": 317,
-          "display_title": "Run with the Shokz OpenFit 2 for $40...",
-          "tags": [
-            "🎧 耳机音频",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "The best Black Friday Bose deals: QuietComfort Headphones, earbuds, speakers and more — all picked by our audio expert - TechRadar",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5BeTZieVhPVXNzek9fX3gwa2JtTTB6SFJEc3dTUkNNTkZiaHcxZnR6QUxWajRidUhEZHVNTDdraHRwR0tidF9tNkNzaTZOemdHN3lOT2dwamp0YW5vV01GMzU5UHh2M0dIdDJtYm1ZcmhNdHRwVnEyVHJKaDRxclRB?oc=5\" target=\"_blank\">The best Black Friday Bose deals: QuietComfort Headphones, earbuds, spe",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU5BeTZieVhPVXNzek9fX3gwa2JtTTB6SFJEc3dTUkNNTkZiaHcxZnR6QUxWajRidUhEZHVNTDdraHRwR0tidF9tNkNzaTZOemdHN3lOT2dwamp0YW5vV01GMzU5UHh2M0dIdDJtYm1ZcmhNdHRwVnEyVHJKaDRxclRB?oc=5",
-          "published": "Fri, 27 Nov 2026 11:35:15 GMT",
-          "published_iso": "2026-11-27T11:35:15+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 153.9,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [
-              "Bose"
-            ],
-            "channels": [],
-            "categories": [
-              "earbuds",
-              "headphone"
-            ]
-          },
-          "_score": 305,
-          "display_title": "The best Black Friday Bose deals:...",
-          "tags": [
-            "🎧 耳机音频",
-            "💰 价格促销"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
       "name": "Shokz",
       "type": "品牌",
-      "count": 4,
+      "count": 3,
       "items": [
-        {
-          "title": "Run with the Shokz OpenFit 2 for $40 less on Amazon",
-          "summary": "Shokz's open-ear OpenFit 2 earbuds are down to $139.95 on Amazon, with 11 hours of battery per charge.",
-          "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
-          "published": "Thu, 03 Dec 2026 16:29:58 +0000",
-          "published_iso": "2026-12-03T16:29:58+00:00",
-          "source": "Android Authority",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 5.0,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [
-              "Shokz"
-            ],
-            "channels": [
-              "Amazon"
-            ],
-            "categories": [
-              "open-ear",
-              "earbuds"
-            ]
-          },
-          "_score": 317,
-          "display_title": "Run with the Shokz OpenFit 2 for $40...",
-          "tags": [
-            "🎧 耳机音频",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
         {
           "title": "Shokz Drops Its Newly Released OpenRun Air 2 Bone Conduction Headphones to a Record Low for One Last Black Friday Push - Gizmodo",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU0I0Q19CU2pSQk5CWjc1cnotRnNKSTVvRngtU1lwRXg5dmUzcGtVMXpuMDhLMWwycmtuVGYydmdBd01saS1hLXdBdzNoYmNzMmYzcklhc0x0c1NDOEVVcDBnc1A3Zk4zUDhISlYweXRDTUEwNE5NcHB3QTM0UTE1b0xxUm5XZWJKQjNscWNzRlJIcFZhUGtkTmtfTi1sWlJ4RDFNVHdUanF0ZDJfRVMwWlVmTW4wNk5vbWRPak9ReFFTSTRrVjFrZD",
@@ -1926,7 +1887,7 @@
           "published_iso": "2026-11-28T14:10:48+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 127.3,
+          "hours_since_published": 127.9,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1949,6 +1910,41 @@
           "importance": "高",
           "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
+          "name": "Run with the Shokz OpenFit 2 for $40 less on Amazon",
+          "summary": "Shokz's open-ear OpenFit 2 earbuds are down to $139.95 on Amazon, with 11 hours of battery per charge.",
+          "date": "Thu, 03 Dec 2026 16:29:58",
+          "published_iso": "2026-12-03T16:29:58+00:00",
+          "url": "https://www.androidauthority.com/shokz-openfit-2-amazon-deal-3742717/",
+          "source": "Android Authority",
+          "_score": 137,
+          "hours_since_published": 5.6,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "Shokz"
+            ],
+            "channels": [
+              "Amazon"
+            ],
+            "categories": [
+              "open-ear",
+              "earbuds"
+            ]
+          },
+          "display_title": "Run with the Shokz OpenFit 2 for $40...",
+          "display_summary": "Shokz's open-ear OpenFit 2 earbuds are down to",
+          "tags": [
+            "🎧 耳机音频",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "judgement_label": "渠道动态",
+          "product_intro": "Shokz's open-ear OpenFit 2 earbuds。",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
     }
@@ -1960,7 +1956,7 @@
   ],
   "opportunity_signals": [
     "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
-    "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。"
+    "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。"
   ],
   "risk_signals": [
     "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。",

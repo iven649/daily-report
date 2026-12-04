@@ -1,22 +1,13 @@
 {
   "products": [
     {
-      "name": "Shokz OpenRun Air 2 Review: I Love This Lightweight Option for Open-Ear Bone Conduction Headphones - Lifehacker",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4VGI4c1oxMkVCOE0wQ3lEU2pwWmhBTTNxTVQwemhvNnNzZldlZkNwWG5ZZ3BPNERnQzF3S2FKRkpreVdqSDNRR2U1dk9qQ1c2amJOeWstNGdpS0RhNUxFUFBtcjhjbjQ?oc=5\" target=\"_blank\">Shokz OpenRun Air 2 Review: I Love This Lightwei",
-      "date": "Wed, 02 Dec 2026 21:30:00",
-      "published_iso": "2026-12-02T21:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4VGI4c1oxMkVCOE0wQ3lEU2pwWmhBTTNxTVQwemhvNnNzZldlZkNwWG5ZZ3BPNERnQzF3S2FKRkpreVdqSDNRR2U1dk9qQ1c2amJOeWstNGdpS0RhNUxFUFBtcjhjbjQ?oc=5",
-      "source": "Google News - Audio Wearable Watch",
-      "_score": 48
-    },
-    {
-      "name": "Our Guide To The Best Open-Ear Headphones In Canada In 2026 (And Where To Get Them) - CTV News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOdzJoSlE3b1pRSXhUa3ljSUxpb21wV1VKNXEtVjRYWVViMzRUSlVUa2ZqbGZRcG9CQ3daT29FZUswYjMtYTlVcUVNRmRWYUwyU3JxTmJQV2xGaldfQjJoSDhGV3FHbXpqcXBmbFhGc0FaQ3QtUlVyVHh3WDYtelI0UWt5NA?oc=5\" target=\"_blank\">Our Guide",
-      "date": "Tue, 01 Dec 2026 16:35:00",
-      "published_iso": "2026-12-01T16:35:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdzJoSlE3b1pRSXhUa3ljSUxpb21wV1VKNXEtVjRYWVViMzRUSlVUa2ZqbGZRcG9CQ3daT29FZUswYjMtYTlVcUVNRmRWYUwyU3JxTmJQV2xGaldfQjJoSDhGV3FHbXpqcXBmbFhGc0FaQ3QtUlVyVHh3WDYtelI0UWt5NA?oc=5",
-      "source": "Google News - Audio Wearable Watch",
-      "_score": 24
+      "name": "Googlebooks now let you remap Caps Lock",
+      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced th",
+      "date": "2026-12-04T06:02:49-05:00",
+      "published_iso": "2026-12-04T11:02:49+00:00",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+      "source": "The Verge",
+      "_score": 20
     },
     {
       "name": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -100,20 +91,29 @@
       "_score": 20
     },
     {
-      "name": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one availabl",
-      "date": "2026-12-03T13:42:42-05:00",
-      "published_iso": "2026-12-03T18:42:42+00:00",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "source": "The Verge",
-      "_score": 20
+      "name": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "date": "Fri, 04 Dec 2026 08:50:43",
+      "published_iso": "2026-12-04T08:50:43+00:00",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "_score": 10
+    },
+    {
+      "name": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "date": "Fri, 04 Dec 2026 00:38:56",
+      "published_iso": "2026-12-04T00:38:56+00:00",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch",
+      "_score": 10
     }
   ],
-  "fetched_at": 1796381968,
+  "fetched_at": 1796383850,
   "stats": {
     "source_count": 7,
     "raw_count": 122,
-    "deduped_count": 122,
+    "deduped_count": 121,
     "kept_count": 12
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 11:08:47 CST",
+  "generated_at": "2026-12-06 11:54:30 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -711,7 +711,7 @@
     "published_iso": "2026-12-05T14:00:00+00:00",
     "source": "Google News - Retail Platforms",
     "bucket": "channel_news",
-    "hours_since_published": 13.1,
+    "hours_since_published": 13.9,
     "freshness_label": "24h内",
     "monitor_hits": {
       "brands": [],
@@ -743,7 +743,7 @@
       "published_iso": "2026-12-05T14:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 13.1,
+      "hours_since_published": 13.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -773,7 +773,7 @@
       "published_iso": "2026-12-05T17:12:35+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 9.9,
+      "hours_since_published": 10.7,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -803,7 +803,7 @@
       "published_iso": "2026-11-30T18:39:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 128.5,
+      "hours_since_published": 129.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -834,7 +834,7 @@
       "published_iso": "2026-12-05T17:12:35+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 9.9,
+      "hours_since_published": 10.7,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -857,37 +857,6 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
-      "published": "Mon, 30 Nov 2026 13:50:06 GMT",
-      "published_iso": "2026-11-30T13:50:06+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 133.3,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [
-          "Bose",
-          "Sony"
-        ],
-        "channels": [],
-        "categories": [
-          "headphone"
-        ]
-      },
-      "_score": 249,
-      "display_title": "The Best Cyber Monday Headphone Deals:...",
-      "tags": [
-        "🎧 耳机音频",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "The Best Cyber Monday Headphone Deals — Last-Minute Discounts on Apple, Sony, and Bose - Rolling Stone",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2VqSEhVN2hKaEF2WVBmUGZVT0xKZ2NielB4NC11MGE2aksyWUJzdVd2V2Q2TVZvZl8tTmN0eVp5dUtwNndJSHJYby1QWFFPcHNXc1o3TjNsbXhGRHpMVzNTWFpLTjd0UWhLbHpWeW9senFnSk9QMG9sNmJ5Uk5PeDBpR2tWSzI0OFFWR3ZkaDgtX0xxUjg3MEZTSmJuNTZDNUFNeFIyd05xcnQzRjNzeFJGMnRpUXdQUkdJeG93U3NwZVVUTmpN?o",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2VqSEhVN2hKaEF2WVBmUGZVT0xKZ2NielB4NC11MGE2aksyWUJzdVd2V2Q2TVZvZl8tTmN0eVp5dUtwNndJSHJYby1QWFFPcHNXc1o3TjNsbXhGRHpMVzNTWFpLTjd0UWhLbHpWeW9senFnSk9QMG9sNmJ5Uk5PeDBpR2tWSzI0OFFWR3ZkaDgtX0xxUjg3MEZTSmJuNTZDNUFNeFIyd05xcnQzRjNzeFJGMnRpUXdQUkdJeG93U3NwZVVUTmpN?oc=5",
@@ -895,7 +864,7 @@
       "published_iso": "2026-11-30T19:36:51+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 127.5,
+      "hours_since_published": 128.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -919,6 +888,37 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
+      "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
+      "published": "Mon, 30 Nov 2026 13:50:06 GMT",
+      "published_iso": "2026-11-30T13:50:06+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 134.1,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Bose",
+          "Sony"
+        ],
+        "channels": [],
+        "categories": [
+          "headphone"
+        ]
+      },
+      "_score": 249,
+      "display_title": "The Best Cyber Monday Headphone Deals:...",
+      "tags": [
+        "🎧 耳机音频",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
       "title": "Sony's retro MDR-3R headphones are back in stock after selling out twice - Mashable",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE01T0YteUtsVWctc2sxU25ZRDdONVBqdFd1dzNxb2tNMjFxbGs1VmxzYmtSSTI5cDh1R2VwM3NMamlHRFpOV0ZIRlhxZW4zMmR6NmVNdTJHZ3RDMi00MG1CcnQ0UGpBb1JVVGxyZUtn?oc=5\" target=\"_blank\">Sony's retro MDR-3R headphones are back in stock after selling out twice</a>&nbsp;&nbsp;<font color",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01T0YteUtsVWctc2sxU25ZRDdONVBqdFd1dzNxb2tNMjFxbGs1VmxzYmtSSTI5cDh1R2VwM3NMamlHRFpOV0ZIRlhxZW4zMmR6NmVNdTJHZ3RDMi00MG1CcnQ0UGpBb1JVVGxyZUtn?oc=5",
@@ -926,7 +926,7 @@
       "published_iso": "2026-12-04T21:00:45+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 30.1,
+      "hours_since_published": 30.9,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
@@ -955,7 +955,7 @@
       "published_iso": "2026-11-29T23:30:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 147.6,
+      "hours_since_published": 148.4,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -984,7 +984,7 @@
       "published_iso": "2026-12-01T13:17:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 109.9,
+      "hours_since_published": 110.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1016,7 +1016,7 @@
       "published_iso": "2026-12-05T14:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 13.1,
+      "hours_since_published": 13.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1046,7 +1046,7 @@
       "published_iso": "2026-11-30T18:39:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 128.5,
+      "hours_since_published": 129.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1068,36 +1068,6 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing - CBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5\" target=\"_blank\">Air Canada, Amazon, Ticke",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5",
-      "published": "Mon, 30 Nov 2026 21:52:34 GMT",
-      "published_iso": "2026-11-30T21:52:34+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 125.3,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon",
-          "Walmart"
-        ],
-        "categories": []
-      },
-      "_score": 312,
-      "display_title": "Air Canada, Amazon, Ticketmaster and...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing - Bloomberg.com",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5\" target=\"_blank\">Air C",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5",
@@ -1105,7 +1075,7 @@
       "published_iso": "2026-11-30T20:16:17+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 126.9,
+      "hours_since_published": 127.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1135,7 +1105,7 @@
       "published_iso": "2026-11-30T16:50:32+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 130.3,
+      "hours_since_published": 131.1,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1158,6 +1128,37 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
+      "title": "Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales - CNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5\" target=\"_blank\">Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales</a>&nbsp;&nbsp;<font color=\"#",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5",
+      "published": "Tue, 01 Dec 2026 18:35:00 GMT",
+      "published_iso": "2026-12-01T18:35:00+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news",
+      "hours_since_published": 105.3,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Sony"
+        ],
+        "channels": [
+          "Best Buy"
+        ],
+        "categories": []
+      },
+      "_score": 264,
+      "display_title": "Best Buy Cyber Week Deals 2026: TVs...",
+      "tags": [
+        "🛒 渠道零售",
+        "🏬 平台电商",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
       "title": "‘The Odyssey’ Was Not a One-Off; Best Buy Putting 4K UHD Discs Back on Store Shelves - Media Play News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFdSTDg0Vl9Cb2poU3g5WkJwSXMwOVczQ3FsTjA1cnhGYkVtSlVUUFVveGdaUDFGeDktMkNIdEhIbUVRdGotd0ZFMzFITV9BWFlJTzZQMUpzMncwNXhhWWJGbzFsNTgzQkd5eW5KLXVsRmJxWUZTTzAxeVEwZy1kY1RORndLVXFPZkl1Y3BEYUJ0WXBEdnRiZUd4bHNHa294UUsxeXQ4ZnppN3dRaGFtaVh3?oc=5\" target=\"_blank\">‘The Od",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFdSTDg0Vl9Cb2poU3g5WkJwSXMwOVczQ3FsTjA1cnhGYkVtSlVUUFVveGdaUDFGeDktMkNIdEhIbUVRdGotd0ZFMzFITV9BWFlJTzZQMUpzMncwNXhhWWJGbzFsNTgzQkd5eW5KLXVsRmJxWUZTTzAxeVEwZy1kY1RORndLVXFPZkl1Y3BEYUJ0WXBEdnRiZUd4bHNHa294UUsxeXQ4ZnppN3dRaGFtaVh3?oc=5",
@@ -1165,7 +1166,7 @@
       "published_iso": "2026-11-30T16:38:25+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 130.5,
+      "hours_since_published": 131.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1195,7 +1196,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRlkxNXB3alA1c1VIUGkwN3BWc21LNkNnS01HNEhLQ2xMWjhUNjhvSkJPWWFaSWhyYkRROURLT2Q5ZHUwSTM0c0VORWg4VGpzbkFvWGZ4SWc4QXRSN1ZQamI1aTlzaUd6N29YX2pGMEMwYWJtNFVYN0pLT2RMdlU4NmgwWm5fN1dIWjdISno4Y0JnYWxoVjdnYzZ2VGRwMzlUMzRPZjA4a0NPZnVXUHdtSFhNeUM1MFo1RU5RdGZLbFFFMjBaSlRNNWwxbTJTYmc?oc=5",
       "source": "Google News - Competitor Watch",
       "_score": 105,
-      "hours_since_published": 9.9,
+      "hours_since_published": 10.7,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1227,7 +1228,7 @@
       "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
       "source": "The Verge",
       "_score": 85,
-      "hours_since_published": 11.2,
+      "hours_since_published": 11.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1256,7 +1257,7 @@
       "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 6.2,
+      "hours_since_published": 7.0,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1283,7 +1284,7 @@
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 6.6,
+      "hours_since_published": 7.4,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1310,7 +1311,7 @@
       "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 14.1,
+      "hours_since_published": 14.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1337,7 +1338,7 @@
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch",
       "_score": 43,
-      "hours_since_published": 6.8,
+      "hours_since_published": 7.5,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1371,7 +1372,7 @@
           "published_iso": "2026-12-05T17:12:35+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 9.9,
+          "hours_since_published": 10.7,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1394,14 +1395,14 @@
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         },
         {
-          "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
-          "published": "Mon, 30 Nov 2026 13:50:06 GMT",
-          "published_iso": "2026-11-30T13:50:06+00:00",
+          "title": "The Best Cyber Monday Headphone Deals — Last-Minute Discounts on Apple, Sony, and Bose - Rolling Stone",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2VqSEhVN2hKaEF2WVBmUGZVT0xKZ2NielB4NC11MGE2aksyWUJzdVd2V2Q2TVZvZl8tTmN0eVp5dUtwNndJSHJYby1QWFFPcHNXc1o3TjNsbXhGRHpMVzNTWFpLTjd0UWhLbHpWeW9senFnSk9QMG9sNmJ5Uk5PeDBpR2tWSzI0OFFWR3ZkaDgtX0xxUjg3MEZTSmJuNTZDNUFNeFIyd05xcnQzRjNzeFJGMnRpUXdQUkdJeG93U3NwZVVUTmpN?o",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2VqSEhVN2hKaEF2WVBmUGZVT0xKZ2NielB4NC11MGE2aksyWUJzdVd2V2Q2TVZvZl8tTmN0eVp5dUtwNndJSHJYby1QWFFPcHNXc1o3TjNsbXhGRHpMVzNTWFpLTjd0UWhLbHpWeW9senFnSk9QMG9sNmJ5Uk5PeDBpR2tWSzI0OFFWR3ZkaDgtX0xxUjg3MEZTSmJuNTZDNUFNeFIyd05xcnQzRjNzeFJGMnRpUXdQUkdJeG93U3NwZVVUTmpN?oc=5",
+          "published": "Mon, 30 Nov 2026 19:36:51 GMT",
+          "published_iso": "2026-11-30T19:36:51+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 133.3,
+          "hours_since_published": 128.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1414,7 +1415,7 @@
             ]
           },
           "_score": 249,
-          "display_title": "The Best Cyber Monday Headphone Deals:...",
+          "display_title": "The Best Cyber Monday Headphone Deals —...",
           "tags": [
             "🎧 耳机音频",
             "💰 价格促销"
@@ -1429,37 +1430,37 @@
     {
       "name": "Sony",
       "type": "品牌",
-      "count": 7,
+      "count": 8,
       "items": [
         {
-          "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
-          "published": "Mon, 30 Nov 2026 13:50:06 GMT",
-          "published_iso": "2026-11-30T13:50:06+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 133.3,
+          "title": "Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales - CNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5\" target=\"_blank\">Best Buy Cyber Week Deals 2026: TVs, Dyson V15, Sony XM5 Sales</a>&nbsp;&nbsp;<font color=\"#",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQVlISzJkQkNWQjNydU1FR1V5OWRlUm00S0Rnd29scFYzTHJ4RzkxR05ybUhTdUNVVlk2bGM5Q290YmFyZHBueTg2ZEFObFlHb1JTT3I3THlBdWFfUEJKNUpwdTd6cjJqeUVNUksxbnZWUWs?oc=5",
+          "published": "Tue, 01 Dec 2026 18:35:00 GMT",
+          "published_iso": "2026-12-01T18:35:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 105.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
-              "Bose",
               "Sony"
             ],
-            "channels": [],
-            "categories": [
-              "headphone"
-            ]
+            "channels": [
+              "Best Buy"
+            ],
+            "categories": []
           },
-          "_score": 249,
-          "display_title": "The Best Cyber Monday Headphone Deals:...",
+          "_score": 264,
+          "display_title": "Best Buy Cyber Week Deals 2026: TVs...",
           "tags": [
-            "🎧 耳机音频",
+            "🛒 渠道零售",
+            "🏬 平台电商",
             "💰 价格促销"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
@@ -1470,7 +1471,7 @@
           "published_iso": "2026-11-30T19:36:51+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 127.5,
+          "hours_since_published": 128.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1501,37 +1502,6 @@
       "count": 7,
       "items": [
         {
-          "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
-          "published": "Mon, 30 Nov 2026 13:50:06 GMT",
-          "published_iso": "2026-11-30T13:50:06+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 133.3,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [
-              "Bose",
-              "Sony"
-            ],
-            "channels": [],
-            "categories": [
-              "headphone"
-            ]
-          },
-          "_score": 249,
-          "display_title": "The Best Cyber Monday Headphone Deals:...",
-          "tags": [
-            "🎧 耳机音频",
-            "💰 价格促销"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
           "title": "The Best Cyber Monday Headphone Deals — Last-Minute Discounts on Apple, Sony, and Bose - Rolling Stone",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2VqSEhVN2hKaEF2WVBmUGZVT0xKZ2NielB4NC11MGE2aksyWUJzdVd2V2Q2TVZvZl8tTmN0eVp5dUtwNndJSHJYby1QWFFPcHNXc1o3TjNsbXhGRHpMVzNTWFpLTjd0UWhLbHpWeW9senFnSk9QMG9sNmJ5Uk5PeDBpR2tWSzI0OFFWR3ZkaDgtX0xxUjg3MEZTSmJuNTZDNUFNeFIyd05xcnQzRjNzeFJGMnRpUXdQUkdJeG93U3NwZVVUTmpN?o",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2VqSEhVN2hKaEF2WVBmUGZVT0xKZ2NielB4NC11MGE2aksyWUJzdVd2V2Q2TVZvZl8tTmN0eVp5dUtwNndJSHJYby1QWFFPcHNXc1o3TjNsbXhGRHpMVzNTWFpLTjd0UWhLbHpWeW9senFnSk9QMG9sNmJ5Uk5PeDBpR2tWSzI0OFFWR3ZkaDgtX0xxUjg3MEZTSmJuNTZDNUFNeFIyd05xcnQzRjNzeFJGMnRpUXdQUkdJeG93U3NwZVVUTmpN?oc=5",
@@ -1539,7 +1509,7 @@
           "published_iso": "2026-11-30T19:36:51+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 127.5,
+          "hours_since_published": 128.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1561,71 +1531,36 @@
           "importance": "高",
           "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "Amazon",
-      "type": "渠道",
-      "count": 5,
-      "items": [
+        },
         {
-          "title": "Walmart, Amazon, Air Canada and Ticketmaster deny surveillance pricing as Canada's rules lag behind - Yahoo! Finance Canada",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTRybWZHWm0teTBxeFJtUFBLNkVBZ0J0YjZFYmpDLXRPamI0M0t6eHNQMllYQ3FpcFV4XzlzSHJPeDI1aW1wWThndGhKaG5RTnRBdUJaR1R3ZGxDTWhLRjI3YkhveENVUGd2Zmh5LU1PVi1aTzY5UGNGRDN0NzdKQWdjc0hOVzBFT3RVb19ZcU4?oc=5\" target=\"_blank\">Walmart, Amazon, Air Canada and Ticketmaster deny su",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTRybWZHWm0teTBxeFJtUFBLNkVBZ0J0YjZFYmpDLXRPamI0M0t6eHNQMllYQ3FpcFV4XzlzSHJPeDI1aW1wWThndGhKaG5RTnRBdUJaR1R3ZGxDTWhLRjI3YkhveENVUGd2Zmh5LU1PVi1aTzY5UGNGRDN0NzdKQWdjc0hOVzBFT3RVb19ZcU4?oc=5",
-          "published": "Sat, 05 Dec 2026 14:00:00 GMT",
-          "published_iso": "2026-12-05T14:00:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 13.1,
-          "freshness_label": "24h内",
+          "title": "The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple - Lifehacker",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5\" target=\"_blank\">The Best Cyber Monday Headphone Deals: Save up to $160 From Bose, Sony, and Apple</a>&nbsp;&",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxMHBqdlZLYkJCN1lYcTVEbEtGaTdKMWVPNzR3NUlNRVg0dUd4QWN0T0VicElWVXNpOWdmcjZrZlh0RGVHREhYeWRiQ2pzQTEwcEQxSG5FaFZPLUZ4MTg1ZWNnNlhxNEVzeFZyRjM3bVlVa1E?oc=5",
+          "published": "Mon, 30 Nov 2026 13:50:06 GMT",
+          "published_iso": "2026-11-30T13:50:06+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 134.1,
+          "freshness_label": "近7天",
           "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart"
+            "brands": [
+              "Bose",
+              "Sony"
             ],
-            "categories": []
+            "channels": [],
+            "categories": [
+              "headphone"
+            ]
           },
-          "_score": 334,
-          "display_title": "Walmart, Amazon, Air Canada and...",
+          "_score": 249,
+          "display_title": "The Best Cyber Monday Headphone Deals:...",
           "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商",
+            "🎧 耳机音频",
             "💰 价格促销"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5\" target=\"_blank\">Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday ",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
-          "published": "Mon, 30 Nov 2026 18:39:00 GMT",
-          "published_iso": "2026-11-30T18:39:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 128.5,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Best Buy"
-            ],
-            "categories": []
-          },
-          "_score": 312,
-          "display_title": "Best Buy, Amazon and Other Retail...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
+          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
@@ -1633,7 +1568,7 @@
     {
       "name": "Best Buy",
       "type": "渠道",
-      "count": 5,
+      "count": 6,
       "items": [
         {
           "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
@@ -1643,7 +1578,7 @@
           "published_iso": "2026-11-30T18:39:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 128.5,
+          "hours_since_published": 129.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1672,7 +1607,7 @@
           "published_iso": "2026-11-30T16:50:32+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 130.3,
+          "hours_since_published": 131.1,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1697,9 +1632,9 @@
       ]
     },
     {
-      "name": "Walmart",
+      "name": "Amazon",
       "type": "渠道",
-      "count": 3,
+      "count": 4,
       "items": [
         {
           "title": "Walmart, Amazon, Air Canada and Ticketmaster deny surveillance pricing as Canada's rules lag behind - Yahoo! Finance Canada",
@@ -1709,7 +1644,7 @@
           "published_iso": "2026-12-05T14:00:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 13.1,
+          "hours_since_published": 13.9,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [],
@@ -1732,33 +1667,32 @@
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing - CBC",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5\" target=\"_blank\">Air Canada, Amazon, Ticke",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUN4Z0JyVU9nM3luV3I1RzF6WWlrWWdNWHRDTHg0Q1hIdDE0U0lVaTZ4b2IwV1hvUFRFWGd6U3ZHSjlCMkRVaUp5VU1haW94azBaTF9WbXJVZlpXd1FsX2ROdnhoY2RkQUFRcDRIRmdWRUtST05KYmpERmZyUHptakY0Zjl5RmJMeE1BR3laN3pBbkU0V1JVekZ4XzMwZWFjbHRmbw?oc=5",
-          "published": "Mon, 30 Nov 2026 21:52:34 GMT",
-          "published_iso": "2026-11-30T21:52:34+00:00",
+          "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5\" target=\"_blank\">Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
+          "published": "Mon, 30 Nov 2026 18:39:00 GMT",
+          "published_iso": "2026-11-30T18:39:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 125.3,
+          "hours_since_published": 129.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
             "channels": [
               "Amazon",
-              "Walmart"
+              "Best Buy"
             ],
             "categories": []
           },
           "_score": 312,
-          "display_title": "Air Canada, Amazon, Ticketmaster and...",
+          "display_title": "Best Buy, Amazon and Other Retail...",
           "tags": [
             "🛒 渠道零售",
-            "🏬 平台电商",
-            "💰 价格促销"
+            "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
@@ -1776,7 +1710,7 @@
           "published_iso": "2026-12-05T17:12:35+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 9.9,
+          "hours_since_published": 10.7,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1806,7 +1740,7 @@
           "published_iso": "2026-11-30T12:46:00+00:00",
           "source": "Google News - US Retail Audio",
           "bucket": "channel_news",
-          "hours_since_published": 134.4,
+          "hours_since_published": 135.1,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1832,6 +1766,73 @@
       ]
     },
     {
+      "name": "Walmart",
+      "type": "渠道",
+      "count": 2,
+      "items": [
+        {
+          "title": "Walmart, Amazon, Air Canada and Ticketmaster deny surveillance pricing as Canada's rules lag behind - Yahoo! Finance Canada",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTRybWZHWm0teTBxeFJtUFBLNkVBZ0J0YjZFYmpDLXRPamI0M0t6eHNQMllYQ3FpcFV4XzlzSHJPeDI1aW1wWThndGhKaG5RTnRBdUJaR1R3ZGxDTWhLRjI3YkhveENVUGd2Zmh5LU1PVi1aTzY5UGNGRDN0NzdKQWdjc0hOVzBFT3RVb19ZcU4?oc=5\" target=\"_blank\">Walmart, Amazon, Air Canada and Ticketmaster deny su",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTRybWZHWm0teTBxeFJtUFBLNkVBZ0J0YjZFYmpDLXRPamI0M0t6eHNQMllYQ3FpcFV4XzlzSHJPeDI1aW1wWThndGhKaG5RTnRBdUJaR1R3ZGxDTWhLRjI3YkhveENVUGd2Zmh5LU1PVi1aTzY5UGNGRDN0NzdKQWdjc0hOVzBFT3RVb19ZcU4?oc=5",
+          "published": "Sat, 05 Dec 2026 14:00:00 GMT",
+          "published_iso": "2026-12-05T14:00:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 13.9,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Walmart"
+            ],
+            "categories": []
+          },
+          "_score": 334,
+          "display_title": "Walmart, Amazon, Air Canada and...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing - Bloomberg.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5\" target=\"_blank\">Air C",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5",
+          "published": "Mon, 30 Nov 2026 20:16:17 GMT",
+          "published_iso": "2026-11-30T20:16:17+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 127.6,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Walmart"
+            ],
+            "categories": []
+          },
+          "_score": 304,
+          "display_title": "Air Canada, Amazon, Walmart Say They...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
       "name": "open-ear",
       "type": "品类",
       "count": 2,
@@ -1844,7 +1845,7 @@
           "published_iso": "2026-12-05T17:12:35+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 9.9,
+          "hours_since_published": 10.7,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1874,7 +1875,7 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRlkxNXB3alA1c1VIUGkwN3BWc21LNkNnS01HNEhLQ2xMWjhUNjhvSkJPWWFaSWhyYkRROURLT2Q5ZHUwSTM0c0VORWg4VGpzbkFvWGZ4SWc4QXRSN1ZQamI1aTlzaUd6N29YX2pGMEMwYWJtNFVYN0pLT2RMdlU4NmgwWm5fN1dIWjdISno4Y0JnYWxoVjdnYzZ2VGRwMzlUMzRPZjA4a0NPZnVXUHdtSFhNeUM1MFo1RU5RdGZLbFFFMjBaSlRNNWwxbTJTYmc?oc=5",
           "source": "Google News - Competitor Watch",
           "_score": 105,
-          "hours_since_published": 9.9,
+          "hours_since_published": 10.7,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [

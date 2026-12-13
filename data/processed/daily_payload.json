@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12 20:17:40 CST",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 17:34:24 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -15,7 +15,7 @@
       "day": 25,
       "icon": "🎄",
       "date": "2026-12-25",
-      "countdown": 13,
+      "countdown": 12,
       "year": 2026,
       "origin": "圣诞节是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -44,148 +44,7 @@
       "day": 14,
       "icon": "❤️",
       "date": "2027-02-14",
-      "countdown": 64,
-      "year": 2027,
-      "origin": "情人节是美国市场的重要节日或零售节点。",
-      "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
-      "customs": [
-        "家庭消费",
-        "礼品采购",
-        "平台促销",
-        "线下零售活动"
-      ],
-      "consumption": [
-        "礼赠类消费",
-        "平台大促",
-        "家庭出行与户外",
-        "零售门店活动"
-      ],
-      "holiday": "具体活动强度以当年零售商、平台和品牌节奏为准。"
-    },
-    {
-      "slug": "double-12",
-      "name": "双12",
-      "market": "ECOM",
-      "type": "campaign",
-      "priority": 4,
-      "rule": "fixed",
-      "month": 12,
-      "day": 12,
-      "icon": "🧾",
-      "date": "2026-12-12",
-      "countdown": 0,
-      "year": 2026,
-      "origin": "双12是重要的电商营销节点。",
-      "story": "建议关注价格带变化、平台规则、广告竞争与库存节奏。",
-      "customs": [
-        "平台大促",
-        "价格竞争",
-        "流量冲刺"
-      ],
-      "consumption": [
-        "折扣活动",
-        "广告投放",
-        "库存与履约"
-      ],
-      "holiday": "属于营销节点，具体强度以平台和品牌策略为准。"
-    },
-    {
-      "slug": "spring-festival",
-      "name": "春节",
-      "market": "CN",
-      "type": "traditional",
-      "priority": 5,
-      "rule": "fixed",
-      "month": 2,
-      "day": 17,
-      "icon": "🧧",
-      "date": "2027-02-17",
-      "countdown": 67,
-      "year": 2027,
-      "origin": "春节是中国的重要节日或营销节点。",
-      "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
-      "customs": [
-        "节前备货",
-        "礼赠需求",
-        "节庆促销"
-      ],
-      "consumption": [
-        "礼品零售",
-        "出行相关",
-        "节庆营销"
-      ],
-      "holiday": "当前页面以北美业务为主，中国节点仅作辅助参考。"
-    }
-  ],
-  "festival_pages": [
-    {
-      "slug": "double-12",
-      "name": "双12",
-      "market": "ECOM",
-      "type": "campaign",
-      "priority": 4,
-      "rule": "fixed",
-      "month": 12,
-      "day": 12,
-      "icon": "🧾",
-      "date": "2026-12-12",
-      "countdown": 0,
-      "year": 2026,
-      "origin": "双12是重要的电商营销节点。",
-      "story": "建议关注价格带变化、平台规则、广告竞争与库存节奏。",
-      "customs": [
-        "平台大促",
-        "价格竞争",
-        "流量冲刺"
-      ],
-      "consumption": [
-        "折扣活动",
-        "广告投放",
-        "库存与履约"
-      ],
-      "holiday": "属于营销节点，具体强度以平台和品牌策略为准。"
-    },
-    {
-      "slug": "christmas",
-      "name": "圣诞节",
-      "market": "US",
-      "type": "holiday",
-      "priority": 5,
-      "rule": "fixed",
-      "month": 12,
-      "day": 25,
-      "icon": "🎄",
-      "date": "2026-12-25",
-      "countdown": 13,
-      "year": 2026,
-      "origin": "圣诞节是美国市场的重要节日或零售节点。",
-      "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
-      "customs": [
-        "家庭消费",
-        "礼品采购",
-        "平台促销",
-        "线下零售活动"
-      ],
-      "consumption": [
-        "礼赠类消费",
-        "平台大促",
-        "家庭出行与户外",
-        "零售门店活动"
-      ],
-      "holiday": "具体活动强度以当年零售商、平台和品牌节奏为准。"
-    },
-    {
-      "slug": "valentines-day",
-      "name": "情人节",
-      "market": "US",
-      "type": "holiday",
-      "priority": 3,
-      "rule": "fixed",
-      "month": 2,
-      "day": 14,
-      "icon": "❤️",
-      "date": "2027-02-14",
-      "countdown": 64,
+      "countdown": 63,
       "year": 2027,
       "origin": "情人节是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -214,7 +73,7 @@
       "day": 17,
       "icon": "🧧",
       "date": "2027-02-17",
-      "countdown": 67,
+      "countdown": 66,
       "year": 2027,
       "origin": "春节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -241,7 +100,121 @@
       "day": 3,
       "icon": "🏮",
       "date": "2027-03-03",
-      "countdown": 81,
+      "countdown": 80,
+      "year": 2027,
+      "origin": "元宵节是中国的重要节日或营销节点。",
+      "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
+      "customs": [
+        "节前备货",
+        "礼赠需求",
+        "节庆促销"
+      ],
+      "consumption": [
+        "礼品零售",
+        "出行相关",
+        "节庆营销"
+      ],
+      "holiday": "当前页面以北美业务为主，中国节点仅作辅助参考。"
+    }
+  ],
+  "festival_pages": [
+    {
+      "slug": "christmas",
+      "name": "圣诞节",
+      "market": "US",
+      "type": "holiday",
+      "priority": 5,
+      "rule": "fixed",
+      "month": 12,
+      "day": 25,
+      "icon": "🎄",
+      "date": "2026-12-25",
+      "countdown": 12,
+      "year": 2026,
+      "origin": "圣诞节是美国市场的重要节日或零售节点。",
+      "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
+      "customs": [
+        "家庭消费",
+        "礼品采购",
+        "平台促销",
+        "线下零售活动"
+      ],
+      "consumption": [
+        "礼赠类消费",
+        "平台大促",
+        "家庭出行与户外",
+        "零售门店活动"
+      ],
+      "holiday": "具体活动强度以当年零售商、平台和品牌节奏为准。"
+    },
+    {
+      "slug": "valentines-day",
+      "name": "情人节",
+      "market": "US",
+      "type": "holiday",
+      "priority": 3,
+      "rule": "fixed",
+      "month": 2,
+      "day": 14,
+      "icon": "❤️",
+      "date": "2027-02-14",
+      "countdown": 63,
+      "year": 2027,
+      "origin": "情人节是美国市场的重要节日或零售节点。",
+      "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
+      "customs": [
+        "家庭消费",
+        "礼品采购",
+        "平台促销",
+        "线下零售活动"
+      ],
+      "consumption": [
+        "礼赠类消费",
+        "平台大促",
+        "家庭出行与户外",
+        "零售门店活动"
+      ],
+      "holiday": "具体活动强度以当年零售商、平台和品牌节奏为准。"
+    },
+    {
+      "slug": "spring-festival",
+      "name": "春节",
+      "market": "CN",
+      "type": "traditional",
+      "priority": 5,
+      "rule": "fixed",
+      "month": 2,
+      "day": 17,
+      "icon": "🧧",
+      "date": "2027-02-17",
+      "countdown": 66,
+      "year": 2027,
+      "origin": "春节是中国的重要节日或营销节点。",
+      "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
+      "customs": [
+        "节前备货",
+        "礼赠需求",
+        "节庆促销"
+      ],
+      "consumption": [
+        "礼品零售",
+        "出行相关",
+        "节庆营销"
+      ],
+      "holiday": "当前页面以北美业务为主，中国节点仅作辅助参考。"
+    },
+    {
+      "slug": "lantern-festival",
+      "name": "元宵节",
+      "market": "CN",
+      "type": "traditional",
+      "priority": 3,
+      "rule": "fixed",
+      "month": 3,
+      "day": 3,
+      "icon": "🏮",
+      "date": "2027-03-03",
+      "countdown": 80,
       "year": 2027,
       "origin": "元宵节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -266,7 +239,7 @@
       "rule": "easter",
       "icon": "🥚",
       "date": "2027-03-28",
-      "countdown": 106,
+      "countdown": 105,
       "year": 2027,
       "origin": "复活节是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -295,7 +268,7 @@
       "day": 4,
       "icon": "🌿",
       "date": "2027-04-04",
-      "countdown": 113,
+      "countdown": 112,
       "year": 2027,
       "origin": "清明节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -322,7 +295,7 @@
       "day": 1,
       "icon": "🛠️",
       "date": "2027-05-01",
-      "countdown": 140,
+      "countdown": 139,
       "year": 2027,
       "origin": "劳动节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -350,7 +323,7 @@
       "nth": 2,
       "icon": "🌸",
       "date": "2027-05-09",
-      "countdown": 148,
+      "countdown": 147,
       "year": 2027,
       "origin": "母亲节是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -380,7 +353,7 @@
       "nth": -1,
       "icon": "🇺🇸",
       "date": "2027-05-31",
-      "countdown": 170,
+      "countdown": 169,
       "year": 2027,
       "origin": "Memorial Day是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -409,7 +382,7 @@
       "day": 18,
       "icon": "📦",
       "date": "2027-06-18",
-      "countdown": 188,
+      "countdown": 187,
       "year": 2027,
       "origin": "618是重要的电商营销节点。",
       "story": "建议关注价格带变化、平台规则、广告竞争与库存节奏。",
@@ -436,7 +409,7 @@
       "day": 19,
       "icon": "🚣",
       "date": "2027-06-19",
-      "countdown": 189,
+      "countdown": 188,
       "year": 2027,
       "origin": "端午节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -464,7 +437,7 @@
       "nth": 3,
       "icon": "👔",
       "date": "2027-06-20",
-      "countdown": 190,
+      "countdown": 189,
       "year": 2027,
       "origin": "父亲节是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -493,7 +466,7 @@
       "day": 4,
       "icon": "🎆",
       "date": "2027-07-04",
-      "countdown": 204,
+      "countdown": 203,
       "year": 2027,
       "origin": "独立日是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -522,7 +495,7 @@
       "day": 15,
       "icon": "⚡",
       "date": "2027-07-15",
-      "countdown": 215,
+      "countdown": 214,
       "year": 2027,
       "origin": "Prime Day是重要的电商营销节点。",
       "story": "建议关注价格带变化、平台规则、广告竞争与库存节奏。",
@@ -549,7 +522,7 @@
       "day": 15,
       "icon": "🎒",
       "date": "2027-08-15",
-      "countdown": 246,
+      "countdown": 245,
       "year": 2027,
       "origin": "返校季是重要的电商营销节点。",
       "story": "建议关注价格带变化、平台规则、广告竞争与库存节奏。",
@@ -576,7 +549,7 @@
       "day": 19,
       "icon": "💗",
       "date": "2027-08-19",
-      "countdown": 250,
+      "countdown": 249,
       "year": 2027,
       "origin": "七夕是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -604,7 +577,7 @@
       "nth": 1,
       "icon": "🛍️",
       "date": "2027-09-06",
-      "countdown": 268,
+      "countdown": 267,
       "year": 2027,
       "origin": "Labor Day是美国市场的重要节日或零售节点。",
       "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
@@ -633,7 +606,7 @@
       "day": 25,
       "icon": "🌕",
       "date": "2027-09-25",
-      "countdown": 287,
+      "countdown": 286,
       "year": 2027,
       "origin": "中秋节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -660,7 +633,7 @@
       "day": 1,
       "icon": "🇨🇳",
       "date": "2027-10-01",
-      "countdown": 293,
+      "countdown": 292,
       "year": 2027,
       "origin": "国庆节是中国的重要节日或营销节点。",
       "story": "可作为出海品牌供应链、内容营销和市场情绪的参考。",
@@ -675,6 +648,35 @@
         "节庆营销"
       ],
       "holiday": "当前页面以北美业务为主，中国节点仅作辅助参考。"
+    },
+    {
+      "slug": "halloween",
+      "name": "万圣节",
+      "market": "US",
+      "type": "holiday",
+      "priority": 4,
+      "rule": "fixed",
+      "month": 10,
+      "day": 31,
+      "icon": "🎃",
+      "date": "2027-10-31",
+      "countdown": 322,
+      "year": 2027,
+      "origin": "万圣节是美国市场的重要节日或零售节点。",
+      "story": "建议重点关注零售节奏、礼赠需求、平台流量与线下客流变化。",
+      "customs": [
+        "家庭消费",
+        "礼品采购",
+        "平台促销",
+        "线下零售活动"
+      ],
+      "consumption": [
+        "礼赠类消费",
+        "平台大促",
+        "家庭出行与户外",
+        "零售门店活动"
+      ],
+      "holiday": "具体活动强度以当年零售商、平台和品牌节奏为准。"
     }
   ],
   "us_timezones": [
@@ -705,13 +707,13 @@
   ],
   "lead_story": {
     "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
     "published": "Wed, 09 Dec 2026 11:47:17 GMT",
     "published_iso": "2026-12-09T11:47:17+00:00",
     "source": "Google News - Audio Wearable Watch",
     "bucket": "consumer_electronics",
-    "hours_since_published": 72.5,
+    "hours_since_published": 93.8,
     "freshness_label": "近7天",
     "monitor_hits": {
       "brands": [
@@ -741,13 +743,13 @@
   "headline_trio": [
     {
       "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
       "published": "Wed, 09 Dec 2026 11:47:17 GMT",
       "published_iso": "2026-12-09T11:47:17+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 72.5,
+      "hours_since_published": 93.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -781,7 +783,7 @@
       "published_iso": "2026-12-08T18:26:57+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 89.8,
+      "hours_since_published": 111.1,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -809,7 +811,7 @@
       "published_iso": "2026-12-08T19:04:15+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 89.2,
+      "hours_since_published": 110.5,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -834,13 +836,13 @@
   "consumer_electronics": [
     {
       "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
       "published": "Wed, 09 Dec 2026 11:47:17 GMT",
       "published_iso": "2026-12-09T11:47:17+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 72.5,
+      "hours_since_published": 93.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -867,6 +869,35 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
+      "title": "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas - Consequence of Sound",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVFgybkVfUVlsdFNMMUlZZTJ4WHBfRVNqSDdqRGZWMkxKR2dBZlYxM1N5MkFEMUlJSDhLaXVjdzFQTnIzcnpZNVR3THMxY3d5WTB4dzhZNXo3bklvd3Q3QTI4OFVfeHNhMnNNVmpNT1hlMkdnekpF?oc=5\" target=\"_blank\">Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas</a>&nbsp;&nbsp;<fon",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVFgybkVfUVlsdFNMMUlZZTJ4WHBfRVNqSDdqRGZWMkxKR2dBZlYxM1N5MkFEMUlJSDhLaXVjdzFQTnIzcnpZNVR3THMxY3d5WTB4dzhZNXo3bklvd3Q3QTI4OFVfeHNhMnNNVmpNT1hlMkdnekpF?oc=5",
+      "published": "Fri, 11 Dec 2026 23:22:42 GMT",
+      "published_iso": "2026-12-11T23:22:42+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 34.2,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [
+          "Sony"
+        ],
+        "channels": [],
+        "categories": [
+          "headphone"
+        ]
+      },
+      "_score": 242,
+      "display_title": "Sony’s WH-1000XM6 Headphones Hit...",
+      "tags": [
+        "🎧 耳机音频"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
       "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday - The Verge",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUVPclVPTERqVHhlb0J3UWdpVDBQbVpSckFyQzFGUVlhaEZ3VFB3Wmo2U1VwNno1UlJDYWpfR3ZjUVZJSTF4cGZjdHp6R2N0YXY4dzlGWllYRURBZDlkVlBQamVzaS0xb3hRaUhUOTVtVW5ndXBMWmw2VlFEWVB0NUlwNUNyTlBVNVZsWGRUbGtIaks4ZGdxckFB?oc=5\" target=\"_blank\">Sony’s XM4C headphones are cheaper now ",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUVPclVPTERqVHhlb0J3UWdpVDBQbVpSckFyQzFGUVlhaEZ3VFB3Wmo2U1VwNno1UlJDYWpfR3ZjUVZJSTF4cGZjdHp6R2N0YXY4dzlGWllYRURBZDlkVlBQamVzaS0xb3hRaUhUOTVtVW5ndXBMWmw2VlFEWVB0NUlwNUNyTlBVNVZsWGRUbGtIaks4ZGdxckFB?oc=5",
@@ -874,7 +905,7 @@
       "published_iso": "2026-12-10T17:30:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 42.8,
+      "hours_since_published": 64.1,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
@@ -896,65 +927,6 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "title": "Amazon’s newest Kindles just received their first big discount",
-      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for [&#",
-      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-      "published": "2026-12-11T14:05:53-05:00",
-      "published_iso": "2026-12-11T19:05:53+00:00",
-      "source": "The Verge",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 17.2,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon",
-          "Best Buy"
-        ],
-        "categories": []
-      },
-      "_score": 227,
-      "display_title": "Amazon’s newest Kindles just received...",
-      "tags": [
-        "🏬 平台电商",
-        "🚀 新品发布",
-        "💰 价格促销"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "Need a gift for a gamer? The JBL Quantum 100M2 headset is under $25 at Amazon - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9xbXN5SVFWcV9CdXRMNURSMTk5dDdCeWhiX05ib25JWkd2NkxpM19WRHJqTHVNa0xCUS1EWnZJcUVzTWd6RFA3TDEtQmwwa3Q3Z0pmTkhYUi1IUHIyT1QwRWttbWpHRG1VanU1T3dVcUQ?oc=5\" target=\"_blank\">Need a gift for a gamer? The JBL Quantum 100M2 headset is under $25 at Amazon</a>&nbsp;&nbsp;<fo",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xbXN5SVFWcV9CdXRMNURSMTk5dDdCeWhiX05ib25JWkd2NkxpM19WRHJqTHVNa0xCUS1EWnZJcUVzTWd6RFA3TDEtQmwwa3Q3Z0pmTkhYUi1IUHIyT1QwRWttbWpHRG1VanU1T3dVcUQ?oc=5",
-      "published": "Wed, 09 Dec 2026 15:37:20 GMT",
-      "published_iso": "2026-12-09T15:37:20+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 68.7,
-      "freshness_label": "近3天",
-      "monitor_hits": {
-        "brands": [
-          "JBL"
-        ],
-        "channels": [
-          "Amazon"
-        ],
-        "categories": []
-      },
-      "_score": 196,
-      "display_title": "Need a gift for a gamer? The JBL...",
-      "tags": [
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "The best headphones for video editing in 2026: high quality audio for every budget - Digital Camera World",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNelRtc2pfSTZKRm5EOFprUlBDejE3clBKd1RVTm1pUEZmRmxnd2FWZHhnNFhRTGdqSWtUWkc0YUwwN3lkQ0RCYWd1Q1p5TlFuM2xobjFIU3hYS2JLLUhfYmxqb0hUVk1yaWFraEFUbFU4M0w0cHBBMlVlSkR1emU4VmQ3aHY4SFBmUVdzQVpVYw?oc=5\" target=\"_blank\">The best headphones for video editing in 2026: high q",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelRtc2pfSTZKRm5EOFprUlBDejE3clBKd1RVTm1pUEZmRmxnd2FWZHhnNFhRTGdqSWtUWkc0YUwwN3lkQ0RCYWd1Q1p5TlFuM2xobjFIU3hYS2JLLUhfYmxqb0hUVk1yaWFraEFUbFU4M0w0cHBBMlVlSkR1emU4VmQ3aHY4SFBmUVdzQVpVYw?oc=5",
@@ -962,7 +934,7 @@
       "published_iso": "2026-12-07T14:24:57+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 117.9,
+      "hours_since_published": 139.2,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -984,35 +956,59 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "title": "Woman films her trip to Target for new Justin Bieber earbuds, then a fight breaks out and she's pushed to the ground: 'Beyond embarrassing!!' - Operation Sports",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUGxyM014UGFYd1V3ZW9jS1NNcUZVX2VCMk5nUUFoLTNSRjdFTWJ4MUstYmRzbXZpQ3RsUGZPSV84OGFqdU5OeE9iR1BrWVVXSDFtSUJNYWxoMWpWX0JlRm9YMzBvdTJKaVp5QjRPVHBENUViQUJuWklrLWl4c2FOSmxqWE55a3dVUkRheko1NjEzWExrbkR4VFRoR2ktQkVpMEJ3TzFKMGJWTFFHLWdtUmxaU0oyM2M2WDU0SW5wRTZqcU1RNERUOX",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUGxyM014UGFYd1V3ZW9jS1NNcUZVX2VCMk5nUUFoLTNSRjdFTWJ4MUstYmRzbXZpQ3RsUGZPSV84OGFqdU5OeE9iR1BrWVVXSDFtSUJNYWxoMWpWX0JlRm9YMzBvdTJKaVp5QjRPVHBENUViQUJuWklrLWl4c2FOSmxqWE55a3dVUkRheko1NjEzWExrbkR4VFRoR2ktQkVpMEJ3TzFKMGJWTFFHLWdtUmxaU0oyM2M2WDU0SW5wRTZqcU1RNERUOXFvRnJMSDZMMDNzcjE2WlZqVFlJRncwcmtHTmFVdzNtMzQwV1l3SGEtankyVjI1OF9Rcw?oc=5",
-      "published": "Thu, 10 Dec 2026 23:00:00 GMT",
-      "published_iso": "2026-12-10T23:00:00+00:00",
+      "title": "Vivo headphones Buds Clip: music in your ears and the surroundings still receiving - Jablíčkář.cz",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOZVlxUmRlbTVTRld4OGgxMWlDUlBUbGFJMnNNWXd3WWlyRVlWV3IwMFNSc2tqZ2dFRDBfUk9CMkRlUkVVLVpXUHhwaDNiMmtlWkdlRjdMNld4YTNOVXJ3eDgxTzRDSGU4NGp4eVNsMWoySUFNcjl6SHVjX3JwSGJoZHBpVVp5Y3JfOFJVQ1VmNm4?oc=5\" target=\"_blank\">Vivo headphones Buds Clip: music in your ears and th",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZVlxUmRlbTVTRld4OGgxMWlDUlBUbGFJMnNNWXd3WWlyRVlWV3IwMFNSc2tqZ2dFRDBfUk9CMkRlUkVVLVpXUHhwaDNiMmtlWkdlRjdMNld4YTNOVXJ3eDgxTzRDSGU4NGp4eVNsMWoySUFNcjl6SHVjX3JwSGJoZHBpVVp5Y3JfOFJVQ1VmNm4?oc=5",
+      "published": "Fri, 11 Dec 2026 21:02:53 GMT",
+      "published_iso": "2026-12-11T21:02:53+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 37.3,
+      "hours_since_published": 36.5,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
-        "channels": [
-          "Target"
-        ],
+        "channels": [],
         "categories": [
-          "earbuds"
+          "headphone"
         ]
       },
-      "_score": 183,
-      "display_title": "Woman films her trip to Target for new...",
+      "_score": 186,
+      "display_title": "Vivo headphones Buds Clip: music in...",
       "tags": [
         "🎧 耳机音频",
-        "🏃 运动穿戴",
-        "🏬 平台电商"
+        "🏃 运动穿戴"
       ],
-      "impact_area": "电商",
+      "impact_area": "品牌营销",
       "importance": "高",
-      "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+      "business_note": "headphone相关趋势仍有热度，建议结合北美用户场景判断机会。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "Air Force moves to buy Chinese-made DJI drones to inform nuclear security training ops - DefenseScoop",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEd2ZnFqdGJKR25LMmZ4Q3o5MUJzZ1ZpNDBhdlFZVTNaVXpHa2xIbExlTFZRLVBlcV9fTDlXeDVpeEROb3c1QV9pdm9kamp1NmNUaGRrVzhScUhlYnF4bTVJd2szRTcxcGFoTkMwLVpuZGh3d2dtWXEyMko4TkNUM2NHdm95QUNYb3A0ZmhPaDFWVTI4b2tJUFRn?oc=5\" target=\"_blank\">Air Force moves to buy Chinese-made DJI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEd2ZnFqdGJKR25LMmZ4Q3o5MUJzZ1ZpNDBhdlFZVTNaVXpHa2xIbExlTFZRLVBlcV9fTDlXeDVpeEROb3c1QV9pdm9kamp1NmNUaGRrVzhScUhlYnF4bTVJd2szRTcxcGFoTkMwLVpuZGh3d2dtWXEyMko4TkNUM2NHdm95QUNYb3A0ZmhPaDFWVTI4b2tJUFRn?oc=5",
+      "published": "Wed, 09 Dec 2026 12:02:58 GMT",
+      "published_iso": "2026-12-09T12:02:58+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 93.5,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "DJI"
+        ],
+        "channels": [],
+        "categories": []
+      },
+      "_score": 181,
+      "display_title": "Air Force moves to buy Chinese-made DJI...",
+      "tags": [
+        "🚁 无人机影像"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "DJI相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
   "channel_news": [
@@ -1024,7 +1020,7 @@
       "published_iso": "2026-12-08T18:26:57+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 89.8,
+      "hours_since_published": 111.1,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1052,7 +1048,7 @@
       "published_iso": "2026-12-08T19:04:15+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 89.2,
+      "hours_since_published": 110.5,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1074,70 +1070,14 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Best Buy in data partnership with NielsenIQ - Chain Store Age",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE90WWVCdjJCTG83cG1vektZdWwyQUNKWTI4S3dPc01FZ2l5MDlJeG5xMG1uRkpZT3BHdWxtZk9yMVBrbDFfb3l3Nlp2LVVrNmxTODVrclJsenJsXzhub01yT2szVEI5bTY0eGtIRmhR?oc=5\" target=\"_blank\">Best Buy in data partnership with NielsenIQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chain Store Age</f",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90WWVCdjJCTG83cG1vektZdWwyQUNKWTI4S3dPc01FZ2l5MDlJeG5xMG1uRkpZT3BHdWxtZk9yMVBrbDFfb3l3Nlp2LVVrNmxTODVrclJsenJsXzhub01yT2szVEI5bTY0eGtIRmhR?oc=5",
-      "published": "Tue, 08 Dec 2026 17:12:35 GMT",
-      "published_iso": "2026-12-08T17:12:35+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 91.1,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Best Buy"
-        ],
-        "categories": []
-      },
-      "_score": 280,
-      "display_title": "Best Buy in data partnership with...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "Best Buy brings back vinyl, CDs and movies to Florida store - Florida Today",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHdVTmR2OGVXWk1vejd0UnFKV3ZqSmxNVEhUSGZ1c2x4S3pVODEyckRnVDNxN3hrNU5qenVDVUNkSnRwQlRqa2ZvaldDUThkMmFmQU9oMEV5bEFTMWZVSE1uUlViZHJaZW5qLVc5aU4xOHpRb3Yzb3VpaWk2WUFCd1JjZ2NoWDZzZmJUZnFURDl3a21nQTNmbFBKamxFeDdnd2dsUzhvY01VUQ?oc=5\" target=\"_blank\">Best Buy brings b",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHdVTmR2OGVXWk1vejd0UnFKV3ZqSmxNVEhUSGZ1c2x4S3pVODEyckRnVDNxN3hrNU5qenVDVUNkSnRwQlRqa2ZvaldDUThkMmFmQU9oMEV5bEFTMWZVSE1uUlViZHJaZW5qLVc5aU4xOHpRb3Yzb3VpaWk2WUFCd1JjZ2NoWDZzZmJUZnFURDl3a21nQTNmbFBKamxFeDdnd2dsUzhvY01VUQ?oc=5",
-      "published": "Fri, 11 Dec 2026 18:54:00 GMT",
-      "published_iso": "2026-12-11T18:54:00+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 17.4,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Best Buy"
-        ],
-        "categories": []
-      },
-      "_score": 280,
-      "display_title": "Best Buy brings back vinyl, CDs and...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "We Heard You Can Score 40% Off These Sennheiser Headphones at Best Buy - PCMag",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjdSclZLUlVwdGxNZ08tVy1JemUxRHNrUFdGaWdtZ1JlcjdKYnYzY3Q0MkhVaHF1NFplbjlrRGdYS0pkdElVQXhOeWlpeXY4TXVqc3NpdkhlbEtvVmN1c016LUJ3bjFob2I0bFNQZjFSRHN0WURJc2JyVzNlTFpDck44NXc3emV6cVlmejAxMjM3Um8?oc=5\" target=\"_blank\">We Heard You Can Score 40% Off These Sennheiser ",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjdSclZLUlVwdGxNZ08tVy1JemUxRHNrUFdGaWdtZ1JlcjdKYnYzY3Q0MkhVaHF1NFplbjlrRGdYS0pkdElVQXhOeWlpeXY4TXVqc3NpdkhlbEtvVmN1c016LUJ3bjFob2I0bFNQZjFSRHN0WURJc2JyVzNlTFpDck44NXc3emV6cVlmejAxMjM3Um8?oc=5",
-      "published": "Sat, 12 Dec 2026 09:21:38 GMT",
-      "published_iso": "2026-12-12T09:21:38+00:00",
+      "published": "Sat, 12 Dec 2026 20:41:51 GMT",
+      "published_iso": "2026-12-12T20:41:51+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news",
-      "hours_since_published": 2.9,
+      "hours_since_published": 12.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1170,7 +1110,7 @@
       "published_iso": "2026-12-08T17:27:44+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 90.8,
+      "hours_since_published": 112.1,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1189,83 +1129,74 @@
       "importance": "高",
       "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    }
-  ],
-  "products": [
+    },
     {
-      "name": "Amazon’s newest Kindles just received their first big discount",
-      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without a",
-      "date": "2026-12-11T14:05:53-05:00",
-      "published_iso": "2026-12-11T19:05:53+00:00",
-      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-      "source": "The Verge",
-      "_score": 107,
-      "hours_since_published": 17.2,
-      "freshness_label": "24h内",
+      "title": "Best Buy brings back vinyl, CDs and movies to Florida store - Florida Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHdVTmR2OGVXWk1vejd0UnFKV3ZqSmxNVEhUSGZ1c2x4S3pVODEyckRnVDNxN3hrNU5qenVDVUNkSnRwQlRqa2ZvaldDUThkMmFmQU9oMEV5bEFTMWZVSE1uUlViZHJaZW5qLVc5aU4xOHpRb3Yzb3VpaWk2WUFCd1JjZ2NoWDZzZmJUZnFURDl3a21nQTNmbFBKamxFeDdnd2dsUzhvY01VUQ?oc=5\" target=\"_blank\">Best Buy brings b",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHdVTmR2OGVXWk1vejd0UnFKV3ZqSmxNVEhUSGZ1c2x4S3pVODEyckRnVDNxN3hrNU5qenVDVUNkSnRwQlRqa2ZvaldDUThkMmFmQU9oMEV5bEFTMWZVSE1uUlViZHJaZW5qLVc5aU4xOHpRb3Yzb3VpaWk2WUFCd1JjZ2NoWDZzZmJUZnFURDl3a21nQTNmbFBKamxFeDdnd2dsUzhvY01VUQ?oc=5",
+      "published": "Fri, 11 Dec 2026 18:54:00 GMT",
+      "published_iso": "2026-12-11T18:54:00+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news",
+      "hours_since_published": 38.7,
+      "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
         "channels": [
-          "Amazon",
           "Best Buy"
         ],
         "categories": []
       },
-      "display_title": "Amazon’s newest Kindles just received...",
-      "display_summary": "Multiple versions of Amazon’s newest Kindle, w",
+      "_score": 265,
+      "display_title": "Best Buy brings back vinyl, CDs and...",
       "tags": [
-        "🏬 平台电商",
-        "🚀 新品发布",
-        "💰 价格促销"
+        "🛒 渠道零售",
+        "🏬 平台电商"
       ],
       "impact_area": "电商",
-      "judgement_label": "价格促销",
-      "product_intro": "Multiple versions of Amazon’s newest。",
-      "importance": "中",
-      "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "name": "SHOKZ OpenRun Pro 2 Mini Bone Conduction Headphone dips to $124.95 - Technobezz",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSnFlc0QydzMzZEFGN3ZKWVdMYS1BYkh2V1J4azZZOE05M29ORWdfb0N5SU1PaUJUZmhxYnNSYUpFSGJZY1FFRHlVRVU2MG5BN2lYRGZwclRnTVBnTWF6eFY2NHl1cVN0WGE4enpGX1hjdmNPV01Na0sybzVMU0JscVFHYjh4OFBqRDBoTVNxdExFWGVsU0txaDFaRE",
-      "date": "Thu, 10 Dec 2026 14:01:40",
-      "published_iso": "2026-12-10T14:01:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnFlc0QydzMzZEFGN3ZKWVdMYS1BYkh2V1J4azZZOE05M29ORWdfb0N5SU1PaUJUZmhxYnNSYUpFSGJZY1FFRHlVRVU2MG5BN2lYRGZwclRnTVBnTWF6eFY2NHl1cVN0WGE4enpGX1hjdmNPV01Na0sybzVMU0JscVFHYjh4OFBqRDBoTVNxdExFWGVsU0txaDFaREVWdw?oc=5",
-      "source": "Google News - Audio Wearable Watch",
-      "_score": 90,
-      "hours_since_published": 46.3,
+      "title": "Costco’s $297 Billion Year Shows How Competitive Retail Is - NetChoice",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmVzcDhmdmpsNkNBWlVCSUd2Q3liU2kwYlEtbW9taGVFeHJMZ3NGYkR2em1lY3BMblZUa0toQ1BVREJJMkY0Qkc5R3otTjJXQlBMbG9tenRPOXR6RVV3S0hxRXp3WVdHM3Z4SV85TTctVnBfT0lkUmk5YzY5NEI2cU5naFExdw?oc=5\" target=\"_blank\">Costco’s $297 Billion Year Shows How Competitive Retail Is</a>&nb",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmVzcDhmdmpsNkNBWlVCSUd2Q3liU2kwYlEtbW9taGVFeHJMZ3NGYkR2em1lY3BMblZUa0toQ1BVREJJMkY0Qkc5R3otTjJXQlBMbG9tenRPOXR6RVV3S0hxRXp3WVdHM3Z4SV85TTctVnBfT0lkUmk5YzY5NEI2cU5naFExdw?oc=5",
+      "published": "Thu, 10 Dec 2026 20:35:04 GMT",
+      "published_iso": "2026-12-10T20:35:04+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news",
+      "hours_since_published": 61.0,
       "freshness_label": "近3天",
       "monitor_hits": {
-        "brands": [
-          "Shokz"
+        "brands": [],
+        "channels": [
+          "Costco"
         ],
-        "channels": [],
-        "categories": [
-          "bone conduction",
-          "headphone"
-        ]
+        "categories": []
       },
-      "display_title": "SHOKZ OpenRun Pro 2 Mini Bone...",
-      "display_summary": "<a href=\"https://news.google.com/rss/articles/",
+      "_score": 265,
+      "display_title": "Costco’s $297 Billion Year Shows How...",
       "tags": [
-        "🎧 耳机音频",
-        "🏃 运动穿戴"
+        "🛒 渠道零售",
+        "🏬 平台电商"
       ],
-      "impact_area": "品牌营销",
-      "judgement_label": "竞品观察",
-      "product_intro": "<a。",
-      "importance": "中",
-      "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Costco相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    }
+  ],
+  "products": [
     {
       "name": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWD",
       "date": "Wed, 09 Dec 2026 11:47:17",
       "published_iso": "2026-12-09T11:47:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
       "source": "Google News - Audio Wearable Watch",
       "_score": 75,
-      "hours_since_published": 72.5,
+      "hours_since_published": 93.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1292,31 +1223,112 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "name": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the im",
-      "date": "2026-12-11T16:30:00-05:00",
-      "published_iso": "2026-12-11T21:30:00+00:00",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "name": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a medi",
+      "date": "2026-12-12T12:24:57-05:00",
+      "published_iso": "2026-12-12T17:24:57+00:00",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "source": "The Verge",
-      "_score": 51,
-      "hours_since_published": 14.8,
+      "_score": 43,
+      "hours_since_published": 16.2,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
         "channels": [],
         "categories": []
       },
-      "display_title": "The best microSD Express card for the...",
-      "display_summary": "Unlike the original Nintendo Switch, the Switc",
+      "display_title": "OpenAI’s new water and power numbers...",
+      "display_summary": "OpenAI is measuring its environmental impact i",
       "tags": [
-        "🛒 渠道零售"
+        "🚀 新品"
       ],
-      "impact_area": "渠道销售",
-      "judgement_label": "渠道动态",
-      "product_intro": "Unlike the original Nintendo Switch。",
+      "impact_area": "品牌营销",
+      "judgement_label": "业务观察",
+      "product_intro": "OpenAI is measuring its environmental。",
       "importance": "低",
-      "business_note": "该条内容与渠道销售相关，建议作为北美业务观察样本继续跟踪。",
-      "suggested_action": "跟进渠道伙伴与零售侧变化，评估是否影响铺货与合作沟通。"
+      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "name": "Ledger tells Taproot users to move funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bit",
+      "date": "2026-12-12T12:20:14-05:00",
+      "published_iso": "2026-12-12T17:20:14+00:00",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge",
+      "_score": 43,
+      "hours_since_published": 16.2,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [],
+        "categories": []
+      },
+      "display_title": "Ledger tells Taproot users to move funds",
+      "display_summary": "Crypto wallet maker Ledger has confirmed a fla",
+      "tags": [
+        "🚀 新品"
+      ],
+      "impact_area": "品牌营销",
+      "judgement_label": "业务观察",
+      "product_intro": "Crypto wallet maker Ledger has。",
+      "importance": "低",
+      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "name": "Boys Noize on his tech obsessions and investing in yourself",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, a",
+      "date": "2026-12-12T11:00:00-05:00",
+      "published_iso": "2026-12-12T16:00:00+00:00",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "source": "The Verge",
+      "_score": 43,
+      "hours_since_published": 17.6,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [],
+        "categories": []
+      },
+      "display_title": "Boys Noize on his tech obsessions and...",
+      "display_summary": "Alex Ridha, better known as Boys Noize, has ha",
+      "tags": [
+        "🚀 新品"
+      ],
+      "impact_area": "品牌营销",
+      "judgement_label": "重大事件",
+      "product_intro": "Alex Ridha, better known as Boys。",
+      "importance": "低",
+      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "name": "Why the SpaceX-Tesla merger fell apart",
+      "summary": "Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal to cover Tesla. He&#8217;s here to talk about one of the biggest surprises in Elon Musk&#8217;s world in a while: the proposed merger betwe",
+      "date": "2026-12-12T10:00:00-05:00",
+      "published_iso": "2026-12-12T15:00:00+00:00",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "source": "The Verge",
+      "_score": 43,
+      "hours_since_published": 18.6,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [],
+        "categories": []
+      },
+      "display_title": "Why the SpaceX-Tesla merger fell apart",
+      "display_summary": "Today, I&#8217;m talking with former superstar",
+      "tags": [
+        "🚀 新品"
+      ],
+      "impact_area": "品牌营销",
+      "judgement_label": "业务观察",
+      "product_intro": "Today, I&#8217;m talking with former。",
+      "importance": "低",
+      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
       "name": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -1326,7 +1338,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 0.3,
+      "hours_since_published": 21.6,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1344,113 +1356,23 @@
       "importance": "低",
       "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
-      "name": "Matic is making a robot with arms",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying im",
-      "date": "2026-12-11T15:46:00-05:00",
-      "published_iso": "2026-12-11T20:46:00+00:00",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "source": "The Verge",
-      "_score": 43,
-      "hours_since_published": 15.5,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [],
-        "categories": []
-      },
-      "display_title": "Matic is making a robot with arms",
-      "display_summary": "The company behind my favorite robot vacuum is",
-      "tags": [
-        "🚁 无人机影像"
-      ],
-      "impact_area": "品牌营销",
-      "judgement_label": "业务观察",
-      "product_intro": "The company behind my favorite robot。",
-      "importance": "低",
-      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
   "monitored_entities": [
     {
-      "name": "Best Buy",
-      "type": "渠道",
+      "name": "headphone",
+      "type": "品类",
       "count": 9,
       "items": [
         {
-          "title": "Best Buy and WeTheHobby Partner to Bring Card Shops Inside Retail Stores - Sports Illustrated",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFpKMjlyTUJ5Y005RER6X3RSVS1Hd21PYkx4OWJKTWFFT3BZWnhNX1E1TG5ZTWxUMVJSOHIyYkpFc1I5R0FFMEZiTFEyZmpZWDh0azc0ektxZ2FqWU1EQzd0cjZsZTI4bEU4M21CclNvcjdyaEZmbm9DMzZ6ZkZfSkVQNTgyX3I3ek1MSUpUemtubzJxQ0V0WGRzbWtfbHcyMFBr?oc=5\" target=\"_blank\">Best Buy and WeTheHobby Par",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFpKMjlyTUJ5Y005RER6X3RSVS1Hd21PYkx4OWJKTWFFT3BZWnhNX1E1TG5ZTWxUMVJSOHIyYkpFc1I5R0FFMEZiTFEyZmpZWDh0azc0ektxZ2FqWU1EQzd0cjZsZTI4bEU4M21CclNvcjdyaEZmbm9DMzZ6ZkZfSkVQNTgyX3I3ek1MSUpUemtubzJxQ0V0WGRzbWtfbHcyMFBr?oc=5",
-          "published": "Tue, 08 Dec 2026 18:26:57 GMT",
-          "published_iso": "2026-12-08T18:26:57+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 89.8,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy"
-            ],
-            "categories": []
-          },
-          "_score": 296,
-          "display_title": "Best Buy and WeTheHobby Partner to...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Best Buy in data partnership with NielsenIQ - Chain Store Age",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE90WWVCdjJCTG83cG1vektZdWwyQUNKWTI4S3dPc01FZ2l5MDlJeG5xMG1uRkpZT3BHdWxtZk9yMVBrbDFfb3l3Nlp2LVVrNmxTODVrclJsenJsXzhub01yT2szVEI5bTY0eGtIRmhR?oc=5\" target=\"_blank\">Best Buy in data partnership with NielsenIQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chain Store Age</f",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90WWVCdjJCTG83cG1vektZdWwyQUNKWTI4S3dPc01FZ2l5MDlJeG5xMG1uRkpZT3BHdWxtZk9yMVBrbDFfb3l3Nlp2LVVrNmxTODVrclJsenJsXzhub01yT2szVEI5bTY0eGtIRmhR?oc=5",
-          "published": "Tue, 08 Dec 2026 17:12:35 GMT",
-          "published_iso": "2026-12-08T17:12:35+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 91.1,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy"
-            ],
-            "categories": []
-          },
-          "_score": 280,
-          "display_title": "Best Buy in data partnership with...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "headphone",
-      "type": "品类",
-      "count": 7,
-      "items": [
-        {
           "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
           "published": "Wed, 09 Dec 2026 11:47:17 GMT",
           "published_iso": "2026-12-09T11:47:17+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 72.5,
+          "hours_since_published": 93.8,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1480,11 +1402,11 @@
           "title": "We Heard You Can Score 40% Off These Sennheiser Headphones at Best Buy - PCMag",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjdSclZLUlVwdGxNZ08tVy1JemUxRHNrUFdGaWdtZ1JlcjdKYnYzY3Q0MkhVaHF1NFplbjlrRGdYS0pkdElVQXhOeWlpeXY4TXVqc3NpdkhlbEtvVmN1c016LUJ3bjFob2I0bFNQZjFSRHN0WURJc2JyVzNlTFpDck44NXc3emV6cVlmejAxMjM3Um8?oc=5\" target=\"_blank\">We Heard You Can Score 40% Off These Sennheiser ",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjdSclZLUlVwdGxNZ08tVy1JemUxRHNrUFdGaWdtZ1JlcjdKYnYzY3Q0MkhVaHF1NFplbjlrRGdYS0pkdElVQXhOeWlpeXY4TXVqc3NpdkhlbEtvVmN1c016LUJ3bjFob2I0bFNQZjFSRHN0WURJc2JyVzNlTFpDck44NXc3emV6cVlmejAxMjM3Um8?oc=5",
-          "published": "Sat, 12 Dec 2026 09:21:38 GMT",
-          "published_iso": "2026-12-12T09:21:38+00:00",
+          "published": "Sat, 12 Dec 2026 20:41:51 GMT",
+          "published_iso": "2026-12-12T20:41:51+00:00",
           "source": "Google News - US Retail Audio",
           "bucket": "channel_news",
-          "hours_since_published": 2.9,
+          "hours_since_published": 12.9,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1512,214 +1434,135 @@
       ]
     },
     {
-      "name": "Amazon",
+      "name": "Best Buy",
       "type": "渠道",
-      "count": 4,
+      "count": 6,
       "items": [
         {
-          "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants - The Motley Fool",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQYi1XcTdFMGtISUZsbDhZN1YxTFhLUzJrMGdCbkxEZ2IwenZoS0RFRjM5VFZhRGFCc1B2ZWhJRFRRNXA0OHBNUlY4OGhtWE1fNS0zRHA4YndRUjlhNTBOcTFKQU5IcW9tTVI2YjRZcjRKUnNDQkhGdVR2QmJsYjlsUjQxMklpR1JXTDZ1SktwNVdobVE3eXZrRGk3WkFaSWdjenI0OU1hNGhnazdmbEhJN0hRdURWaGhnMmxOc05vM0ZxOU1QbzNMcF",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYi1XcTdFMGtISUZsbDhZN1YxTFhLUzJrMGdCbkxEZ2IwenZoS0RFRjM5VFZhRGFCc1B2ZWhJRFRRNXA0OHBNUlY4OGhtWE1fNS0zRHA4YndRUjlhNTBOcTFKQU5IcW9tTVI2YjRZcjRKUnNDQkhGdVR2QmJsYjlsUjQxMklpR1JXTDZ1SktwNVdobVE3eXZrRGk3WkFaSWdjenI0OU1hNGhnazdmbEhJN0hRdURWaGhnMmxOc05vM0ZxOU1QbzNMcFJzRQ?oc=5",
-          "published": "Tue, 08 Dec 2026 19:04:15 GMT",
-          "published_iso": "2026-12-08T19:04:15+00:00",
+          "title": "Best Buy and WeTheHobby Partner to Bring Card Shops Inside Retail Stores - Sports Illustrated",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFpKMjlyTUJ5Y005RER6X3RSVS1Hd21PYkx4OWJKTWFFT3BZWnhNX1E1TG5ZTWxUMVJSOHIyYkpFc1I5R0FFMEZiTFEyZmpZWDh0azc0ektxZ2FqWU1EQzd0cjZsZTI4bEU4M21CclNvcjdyaEZmbm9DMzZ6ZkZfSkVQNTgyX3I3ek1MSUpUemtubzJxQ0V0WGRzbWtfbHcyMFBr?oc=5\" target=\"_blank\">Best Buy and WeTheHobby Par",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFpKMjlyTUJ5Y005RER6X3RSVS1Hd21PYkx4OWJKTWFFT3BZWnhNX1E1TG5ZTWxUMVJSOHIyYkpFc1I5R0FFMEZiTFEyZmpZWDh0azc0ektxZ2FqWU1EQzd0cjZsZTI4bEU4M21CclNvcjdyaEZmbm9DMzZ6ZkZfSkVQNTgyX3I3ek1MSUpUemtubzJxQ0V0WGRzbWtfbHcyMFBr?oc=5",
+          "published": "Tue, 08 Dec 2026 18:26:57 GMT",
+          "published_iso": "2026-12-08T18:26:57+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 89.2,
+          "hours_since_published": 111.1,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
             "channels": [
-              "Amazon",
-              "Walmart"
+              "Best Buy"
             ],
             "categories": []
           },
-          "_score": 282,
-          "display_title": "Amazon.com vs. Walmart: What Revenue...",
+          "_score": 296,
+          "display_title": "Best Buy and WeTheHobby Partner to...",
           "tags": [
             "🛒 渠道零售",
             "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Amazon’s newest Kindles just received their first big discount",
-          "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for [&#",
-          "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-          "published": "2026-12-11T14:05:53-05:00",
-          "published_iso": "2026-12-11T19:05:53+00:00",
-          "source": "The Verge",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 17.2,
+          "title": "We Heard You Can Score 40% Off These Sennheiser Headphones at Best Buy - PCMag",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjdSclZLUlVwdGxNZ08tVy1JemUxRHNrUFdGaWdtZ1JlcjdKYnYzY3Q0MkhVaHF1NFplbjlrRGdYS0pkdElVQXhOeWlpeXY4TXVqc3NpdkhlbEtvVmN1c016LUJ3bjFob2I0bFNQZjFSRHN0WURJc2JyVzNlTFpDck44NXc3emV6cVlmejAxMjM3Um8?oc=5\" target=\"_blank\">We Heard You Can Score 40% Off These Sennheiser ",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjdSclZLUlVwdGxNZ08tVy1JemUxRHNrUFdGaWdtZ1JlcjdKYnYzY3Q0MkhVaHF1NFplbjlrRGdYS0pkdElVQXhOeWlpeXY4TXVqc3NpdkhlbEtvVmN1c016LUJ3bjFob2I0bFNQZjFSRHN0WURJc2JyVzNlTFpDck44NXc3emV6cVlmejAxMjM3Um8?oc=5",
+          "published": "Sat, 12 Dec 2026 20:41:51 GMT",
+          "published_iso": "2026-12-12T20:41:51+00:00",
+          "source": "Google News - US Retail Audio",
+          "bucket": "channel_news",
+          "hours_since_published": 12.9,
           "freshness_label": "24h内",
           "monitor_hits": {
-            "brands": [],
+            "brands": [
+              "Sennheiser"
+            ],
             "channels": [
-              "Amazon",
               "Best Buy"
             ],
-            "categories": []
+            "categories": [
+              "headphone"
+            ]
           },
-          "_score": 227,
-          "display_title": "Amazon’s newest Kindles just received...",
+          "_score": 272,
+          "display_title": "We Heard You Can Score 40% Off These...",
           "tags": [
-            "🏬 平台电商",
-            "🚀 新品发布",
-            "💰 价格促销"
+            "🎧 耳机音频",
+            "🛒 渠道零售",
+            "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Best Buy相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
     },
     {
-      "name": "Shokz",
+      "name": "Sony",
       "type": "品牌",
       "count": 3,
       "items": [
         {
-          "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
-          "published": "Wed, 09 Dec 2026 11:47:17 GMT",
-          "published_iso": "2026-12-09T11:47:17+00:00",
-          "source": "Google News - Audio Wearable Watch",
+          "title": "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas - Consequence of Sound",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVFgybkVfUVlsdFNMMUlZZTJ4WHBfRVNqSDdqRGZWMkxKR2dBZlYxM1N5MkFEMUlJSDhLaXVjdzFQTnIzcnpZNVR3THMxY3d5WTB4dzhZNXo3bklvd3Q3QTI4OFVfeHNhMnNNVmpNT1hlMkdnekpF?oc=5\" target=\"_blank\">Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas</a>&nbsp;&nbsp;<fon",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVFgybkVfUVlsdFNMMUlZZTJ4WHBfRVNqSDdqRGZWMkxKR2dBZlYxM1N5MkFEMUlJSDhLaXVjdzFQTnIzcnpZNVR3THMxY3d5WTB4dzhZNXo3bklvd3Q3QTI4OFVfeHNhMnNNVmpNT1hlMkdnekpF?oc=5",
+          "published": "Fri, 11 Dec 2026 23:22:42 GMT",
+          "published_iso": "2026-12-11T23:22:42+00:00",
+          "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 72.5,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [
-              "Shokz"
-            ],
-            "channels": [
-              "Target"
-            ],
-            "categories": [
-              "open-ear",
-              "headphone"
-            ]
-          },
-          "_score": 307,
-          "display_title": "December deals at Shokz! Up to 32% off...",
-          "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "name": "SHOKZ OpenRun Pro 2 Mini Bone Conduction Headphone dips to $124.95 - Technobezz",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSnFlc0QydzMzZEFGN3ZKWVdMYS1BYkh2V1J4azZZOE05M29ORWdfb0N5SU1PaUJUZmhxYnNSYUpFSGJZY1FFRHlVRVU2MG5BN2lYRGZwclRnTVBnTWF6eFY2NHl1cVN0WGE4enpGX1hjdmNPV01Na0sybzVMU0JscVFHYjh4OFBqRDBoTVNxdExFWGVsU0txaDFaRE",
-          "date": "Thu, 10 Dec 2026 14:01:40",
-          "published_iso": "2026-12-10T14:01:40+00:00",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnFlc0QydzMzZEFGN3ZKWVdMYS1BYkh2V1J4azZZOE05M29ORWdfb0N5SU1PaUJUZmhxYnNSYUpFSGJZY1FFRHlVRVU2MG5BN2lYRGZwclRnTVBnTWF6eFY2NHl1cVN0WGE4enpGX1hjdmNPV01Na0sybzVMU0JscVFHYjh4OFBqRDBoTVNxdExFWGVsU0txaDFaREVWdw?oc=5",
-          "source": "Google News - Audio Wearable Watch",
-          "_score": 90,
-          "hours_since_published": 46.3,
+          "hours_since_published": 34.2,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
-              "Shokz"
+              "Sony"
             ],
             "channels": [],
             "categories": [
-              "bone conduction",
               "headphone"
             ]
           },
-          "display_title": "SHOKZ OpenRun Pro 2 Mini Bone...",
-          "display_summary": "<a href=\"https://news.google.com/rss/articles/",
+          "_score": 242,
+          "display_title": "Sony’s WH-1000XM6 Headphones Hit...",
           "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴"
+            "🎧 耳机音频"
           ],
           "impact_area": "品牌营销",
-          "judgement_label": "竞品观察",
-          "product_intro": "<a。",
-          "importance": "中",
-          "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "importance": "高",
+          "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        }
-      ]
-    },
-    {
-      "name": "Target",
-      "type": "渠道",
-      "count": 2,
-      "items": [
+        },
         {
-          "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
-          "published": "Wed, 09 Dec 2026 11:47:17 GMT",
-          "published_iso": "2026-12-09T11:47:17+00:00",
-          "source": "Google News - Audio Wearable Watch",
+          "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday - The Verge",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUVPclVPTERqVHhlb0J3UWdpVDBQbVpSckFyQzFGUVlhaEZ3VFB3Wmo2U1VwNno1UlJDYWpfR3ZjUVZJSTF4cGZjdHp6R2N0YXY4dzlGWllYRURBZDlkVlBQamVzaS0xb3hRaUhUOTVtVW5ndXBMWmw2VlFEWVB0NUlwNUNyTlBVNVZsWGRUbGtIaks4ZGdxckFB?oc=5\" target=\"_blank\">Sony’s XM4C headphones are cheaper now ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUVPclVPTERqVHhlb0J3UWdpVDBQbVpSckFyQzFGUVlhaEZ3VFB3Wmo2U1VwNno1UlJDYWpfR3ZjUVZJSTF4cGZjdHp6R2N0YXY4dzlGWllYRURBZDlkVlBQamVzaS0xb3hRaUhUOTVtVW5ndXBMWmw2VlFEWVB0NUlwNUNyTlBVNVZsWGRUbGtIaks4ZGdxckFB?oc=5",
+          "published": "Thu, 10 Dec 2026 17:30:00 GMT",
+          "published_iso": "2026-12-10T17:30:00+00:00",
+          "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 72.5,
-          "freshness_label": "近7天",
+          "hours_since_published": 64.1,
+          "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
-              "Shokz"
+              "Sony"
             ],
-            "channels": [
-              "Target"
-            ],
+            "channels": [],
             "categories": [
-              "open-ear",
               "headphone"
             ]
           },
-          "_score": 307,
-          "display_title": "December deals at Shokz! Up to 32% off...",
+          "_score": 242,
+          "display_title": "Sony’s XM4C headphones are cheaper now...",
           "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴",
-            "🏬 平台电商"
+            "🎧 耳机音频"
           ],
-          "impact_area": "电商",
+          "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Woman films her trip to Target for new Justin Bieber earbuds, then a fight breaks out and she's pushed to the ground: 'Beyond embarrassing!!' - Operation Sports",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUGxyM014UGFYd1V3ZW9jS1NNcUZVX2VCMk5nUUFoLTNSRjdFTWJ4MUstYmRzbXZpQ3RsUGZPSV84OGFqdU5OeE9iR1BrWVVXSDFtSUJNYWxoMWpWX0JlRm9YMzBvdTJKaVp5QjRPVHBENUViQUJuWklrLWl4c2FOSmxqWE55a3dVUkRheko1NjEzWExrbkR4VFRoR2ktQkVpMEJ3TzFKMGJWTFFHLWdtUmxaU0oyM2M2WDU0SW5wRTZqcU1RNERUOX",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUGxyM014UGFYd1V3ZW9jS1NNcUZVX2VCMk5nUUFoLTNSRjdFTWJ4MUstYmRzbXZpQ3RsUGZPSV84OGFqdU5OeE9iR1BrWVVXSDFtSUJNYWxoMWpWX0JlRm9YMzBvdTJKaVp5QjRPVHBENUViQUJuWklrLWl4c2FOSmxqWE55a3dVUkRheko1NjEzWExrbkR4VFRoR2ktQkVpMEJ3TzFKMGJWTFFHLWdtUmxaU0oyM2M2WDU0SW5wRTZqcU1RNERUOXFvRnJMSDZMMDNzcjE2WlZqVFlJRncwcmtHTmFVdzNtMzQwV1l3SGEtankyVjI1OF9Rcw?oc=5",
-          "published": "Thu, 10 Dec 2026 23:00:00 GMT",
-          "published_iso": "2026-12-10T23:00:00+00:00",
-          "source": "Google News - Audio Wearable Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 37.3,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Target"
-            ],
-            "categories": [
-              "earbuds"
-            ]
-          },
-          "_score": 183,
-          "display_title": "Woman films her trip to Target for new...",
-          "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         }
       ]
     },
@@ -1736,7 +1579,7 @@
           "published_iso": "2026-12-08T19:04:15+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 89.2,
+          "hours_since_published": 110.5,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1765,7 +1608,7 @@
           "published_iso": "2026-12-10T17:29:00+00:00",
           "source": "Retail Dive",
           "bucket": "channel_news",
-          "hours_since_published": 42.8,
+          "hours_since_published": 64.1,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [],
@@ -1785,19 +1628,79 @@
       ]
     },
     {
-      "name": "open-ear",
-      "type": "品类",
+      "name": "Costco",
+      "type": "渠道",
+      "count": 2,
+      "items": [
+        {
+          "title": "Costco’s $297 Billion Year Shows How Competitive Retail Is - NetChoice",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmVzcDhmdmpsNkNBWlVCSUd2Q3liU2kwYlEtbW9taGVFeHJMZ3NGYkR2em1lY3BMblZUa0toQ1BVREJJMkY0Qkc5R3otTjJXQlBMbG9tenRPOXR6RVV3S0hxRXp3WVdHM3Z4SV85TTctVnBfT0lkUmk5YzY5NEI2cU5naFExdw?oc=5\" target=\"_blank\">Costco’s $297 Billion Year Shows How Competitive Retail Is</a>&nb",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmVzcDhmdmpsNkNBWlVCSUd2Q3liU2kwYlEtbW9taGVFeHJMZ3NGYkR2em1lY3BMblZUa0toQ1BVREJJMkY0Qkc5R3otTjJXQlBMbG9tenRPOXR6RVV3S0hxRXp3WVdHM3Z4SV85TTctVnBfT0lkUmk5YzY5NEI2cU5naFExdw?oc=5",
+          "published": "Thu, 10 Dec 2026 20:35:04 GMT",
+          "published_iso": "2026-12-10T20:35:04+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 61.0,
+          "freshness_label": "近3天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Costco"
+            ],
+            "categories": []
+          },
+          "_score": 265,
+          "display_title": "Costco’s $297 Billion Year Shows How...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Costco相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "The Best Grocery Store Rotisserie Chicken Isn’t From Costco—Here’s What Took The Top Spot - Delish",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBzblBUcWlMd0F0VzR1WlNVOFE5VkZxLUlUN3otWG9yUEJaSjdmSHVBTXl5eUVFTFdEcllVaFdMNWlnb19zU3RsMlpUcnFldlI0ckRkcDNSU0o0R3JUQU55RlVJTFdsRXdYdUY1MmRFZEMtNG1JSGtENg?oc=5\" target=\"_blank\">The Best Grocery Store Rotisserie Chicken Isn’t From Costco—Here’s What Took The Top ",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzblBUcWlMd0F0VzR1WlNVOFE5VkZxLUlUN3otWG9yUEJaSjdmSHVBTXl5eUVFTFdEcllVaFdMNWlnb19zU3RsMlpUcnFldlI0ckRkcDNSU0o0R3JUQU55RlVJTFdsRXdYdUY1MmRFZEMtNG1JSGtENg?oc=5",
+          "published": "Tue, 08 Dec 2026 22:54:08 GMT",
+          "published_iso": "2026-12-08T22:54:08+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 106.7,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Costco"
+            ],
+            "categories": []
+          },
+          "_score": 250,
+          "display_title": "The Best Grocery Store Rotisserie...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商"
+        }
+      ]
+    },
+    {
+      "name": "Shokz",
+      "type": "品牌",
       "count": 2,
       "items": [
         {
           "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
           "published": "Wed, 09 Dec 2026 11:47:17 GMT",
           "published_iso": "2026-12-09T11:47:17+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 72.5,
+          "hours_since_published": 93.8,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1825,13 +1728,13 @@
         },
         {
           "name": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydV",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWD",
           "date": "Wed, 09 Dec 2026 11:47:17",
           "published_iso": "2026-12-09T11:47:17+00:00",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZFhMTFdpT2lacFg2SnhXMnB3ZTRJcENyWDZJVWVwUXpBQ1E4WEV1dG4xdEQybmdOUUQ4Q05mNGhVbDE1U1V1eXljdTVJb2NBcnA0NGpVY0RaSG1MdXRwVzBaa1ZQTHN2aTEzV040Q0FkY1h6Rk9HTjlBU2RocjJCN2NZSGJWajM1bVJfeFE5YmFOd1g2X01uWjQydVE3dHVuUUwtZ1gwQ3BEamlzWjZDUWU2ZnJ2cnY5eXJ0a2dR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
           "source": "Google News - Audio Wearable Watch",
           "_score": 75,
-          "hours_since_published": 72.5,
+          "hours_since_published": 93.8,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1860,62 +1763,118 @@
       ]
     },
     {
-      "name": "Sony",
-      "type": "品牌",
+      "name": "open-ear",
+      "type": "品类",
       "count": 2,
       "items": [
         {
-          "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday - The Verge",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUVPclVPTERqVHhlb0J3UWdpVDBQbVpSckFyQzFGUVlhaEZ3VFB3Wmo2U1VwNno1UlJDYWpfR3ZjUVZJSTF4cGZjdHp6R2N0YXY4dzlGWllYRURBZDlkVlBQamVzaS0xb3hRaUhUOTVtVW5ndXBMWmw2VlFEWVB0NUlwNUNyTlBVNVZsWGRUbGtIaks4ZGdxckFB?oc=5\" target=\"_blank\">Sony’s XM4C headphones are cheaper now ",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUVPclVPTERqVHhlb0J3UWdpVDBQbVpSckFyQzFGUVlhaEZ3VFB3Wmo2U1VwNno1UlJDYWpfR3ZjUVZJSTF4cGZjdHp6R2N0YXY4dzlGWllYRURBZDlkVlBQamVzaS0xb3hRaUhUOTVtVW5ndXBMWmw2VlFEWVB0NUlwNUNyTlBVNVZsWGRUbGtIaks4ZGdxckFB?oc=5",
-          "published": "Thu, 10 Dec 2026 17:30:00 GMT",
-          "published_iso": "2026-12-10T17:30:00+00:00",
-          "source": "Google News - Competitor Watch",
+          "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
+          "published": "Wed, 09 Dec 2026 11:47:17 GMT",
+          "published_iso": "2026-12-09T11:47:17+00:00",
+          "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 42.8,
-          "freshness_label": "近3天",
+          "hours_since_published": 93.8,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
-              "Sony"
+              "Shokz"
             ],
-            "channels": [],
+            "channels": [
+              "Target"
+            ],
             "categories": [
+              "open-ear",
               "headphone"
             ]
           },
-          "_score": 242,
-          "display_title": "Sony’s XM4C headphones are cheaper now...",
+          "_score": 307,
+          "display_title": "December deals at Shokz! Up to 32% off...",
           "tags": [
-            "🎧 耳机音频"
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "🏬 平台电商"
           ],
-          "impact_area": "品牌营销",
+          "impact_area": "电商",
           "importance": "高",
-          "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Sydney Sweeney, Belmont Cameli’s ‘Hollow’ Lands 2028 Release From Sony - The Hollywood Reporter",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzNTcEo1dkNSUmVlWkduMDNsbjY0a295T1U1cDBRTjJGejNFSS0tLU8zejc1UWZxeFEzb1VfdjRvUGRtcDczalQtMDdpRmYxdGJzWVNCcF9pWWNVRVhxQVFXcUdhZm0xQ0psOVpLZXBCT1ljWHd6alp1Y004M19pemRTVnpLNzN5Z1poVEhEZV9reDBKV1JnY1BDeTIzRUxseEdnYVRiak1XdnVvaHU5S3Vob2QwX2xpWlk3NjlXcDE?oc=5\" targ",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzNTcEo1dkNSUmVlWkduMDNsbjY0a295T1U1cDBRTjJGejNFSS0tLU8zejc1UWZxeFEzb1VfdjRvUGRtcDczalQtMDdpRmYxdGJzWVNCcF9pWWNVRVhxQVFXcUdhZm0xQ0psOVpLZXBCT1ljWHd6alp1Y004M19pemRTVnpLNzN5Z1poVEhEZV9reDBKV1JnY1BDeTIzRUxseEdnYVRiak1XdnVvaHU5S3Vob2QwX2xpWlk3NjlXcDE?oc=5",
-          "published": "Thu, 10 Dec 2026 23:07:05 GMT",
-          "published_iso": "2026-12-10T23:07:05+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 37.2,
-          "freshness_label": "近3天",
+          "name": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWD",
+          "date": "Wed, 09 Dec 2026 11:47:17",
+          "published_iso": "2026-12-09T11:47:17+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
+          "source": "Google News - Audio Wearable Watch",
+          "_score": 75,
+          "hours_since_published": 93.8,
+          "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
-              "Sony"
+              "Shokz"
             ],
             "channels": [],
-            "categories": []
+            "categories": [
+              "open-ear",
+              "headphone"
+            ]
           },
-          "_score": 174,
-          "display_title": "Sydney Sweeney, Belmont Cameli’s...",
+          "display_title": "December deals at Shokz! Up to 32% off...",
+          "display_summary": "<a href=\"https://news.google.com/rss/articles/",
           "tags": [
-            "🚀 新品发布"
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "💰 价格促销"
           ],
-          "impact_area": "品牌营销"
+          "impact_area": "电商",
+          "judgement_label": "价格促销",
+          "product_intro": "<a。",
+          "importance": "中",
+          "business_note": "Shokz相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "Target",
+      "type": "渠道",
+      "count": 1,
+      "items": [
+        {
+          "title": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5\" target=\"_bla",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
+          "published": "Wed, 09 Dec 2026 11:47:17 GMT",
+          "published_iso": "2026-12-09T11:47:17+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 93.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Shokz"
+            ],
+            "channels": [
+              "Target"
+            ],
+            "categories": [
+              "open-ear",
+              "headphone"
+            ]
+          },
+          "_score": 307,
+          "display_title": "December deals at Shokz! Up to 32% off...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
     }

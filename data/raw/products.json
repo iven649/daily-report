@@ -1,15 +1,6 @@
 {
   "products": [
     {
-      "name": "December deals at Shokz! Up to 32% off highly rated open-ear headphones - TechRadar",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWD",
-      "date": "Wed, 09 Dec 2026 11:47:17",
-      "published_iso": "2026-12-09T11:47:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNZXzFzRXhWZ1lQNXliMzdaVy0tVzBFbUNHRExJMFRCNGFCdWFBWFhZUUFkTkpRX0habjRtdEt1ZGNfYzF6U0hndTVZVVZ0azFwS2JUb0NKX0VydVA4VE9CQk1yNnpVUHoxSnEzZEowTG9HM2k4MzdoREl6eEFzVjU3ZDRkNU9MUGk5OVQxUDAzaWQtZVFGalpGWDA2ZGJ5TXNTc0lfTlQtSHdYWUlNVTBXVUZhZUt6RVE?oc=5",
-      "source": "Google News - Audio Wearable Watch",
-      "_score": 24
-    },
-    {
       "name": "Justice made more music for GTA VI than the rest of their albums combined",
       "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, ",
       "date": "2026-12-13T14:43:13-05:00",
@@ -107,13 +98,22 @@
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch",
       "_score": 10
+    },
+    {
+      "name": "The best apps to make new friends right now",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "date": "Sun, 13 Dec 2026 20:00:00",
+      "published_iso": "2026-12-13T20:00:00+00:00",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "source": "TechCrunch",
+      "_score": 10
     }
   ],
-  "fetched_at": 1797242206,
+  "fetched_at": 1797244884,
   "stats": {
     "source_count": 7,
-    "raw_count": 111,
-    "deduped_count": 111,
+    "raw_count": 98,
+    "deduped_count": 98,
     "kept_count": 12
   }
 }

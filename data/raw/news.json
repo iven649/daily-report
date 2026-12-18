@@ -1,6 +1,15 @@
 {
   "consumer_electronics": [
     {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisian",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-17T21:01:55-05:00",
+      "published_iso": "2026-12-18T02:01:55+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
       "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claimin",
       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
@@ -82,12 +91,12 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "published": "2026-12-17T13:12:25-05:00",
-      "published_iso": "2026-12-17T18:12:25+00:00",
-      "source": "The Verge",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "published_iso": "2026-12-18T01:32:25+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
@@ -186,15 +195,6 @@
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "published": "Thu, 17 Dec 2026 18:09:35 +0000",
       "published_iso": "2026-12-17T18:09:35+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "published": "Thu, 17 Dec 2026 18:00:31 +0000",
-      "published_iso": "2026-12-17T18:00:31+00:00",
       "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
@@ -795,15 +795,6 @@
       "bucket": "channel_news"
     },
     {
-      "title": "Best Buy plans Milford store in former Wren Kitchens space - CT Insider",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGdkWks2Z21CN2syby14SURnUTlCUF9CQVNXMmtoVGY2a3IyYlZQSjBZT1pHSDVENzhNcVlFWE1NcjB1VmQ4VXFDclR3NlhGaFhhdmJsSFpVYmVRbWRDOWNqdjZ1a0pVSnVWLUNXUnU5S1U5aUV1dlRzeVVSSXQwaw?oc=5\" target=\"_blank\">Best Buy plans Milford store in former Wren Kitchens space</a>&nbsp;&nbsp",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGdkWks2Z21CN2syby14SURnUTlCUF9CQVNXMmtoVGY2a3IyYlZQSjBZT1pHSDVENzhNcVlFWE1NcjB1VmQ4VXFDclR3NlhGaFhhdmJsSFpVYmVRbWRDOWNqdjZ1a0pVSnVWLUNXUnU5S1U5aUV1dlRzeVVSSXQwaw?oc=5",
-      "published": "Tue, 15 Dec 2026 09:04:54 GMT",
-      "published_iso": "2026-12-15T09:04:54+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news"
-    },
-    {
       "title": "Best Buy brings back vinyl, CDs and movies to Florida store - Florida Today",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHdVTmR2OGVXWk1vejd0UnFKV3ZqSmxNVEhUSGZ1c2x4S3pVODEyckRnVDNxN3hrNU5qenVDVUNkSnRwQlRqa2ZvaldDUThkMmFmQU9oMEV5bEFTMWZVSE1uUlViZHJaZW5qLVc5aU4xOHpRb3Yzb3VpaWk2WUFCd1JjZ2NoWDZzZmJUZnFURDl3a21nQTNmbFBKamxFeDdnd2dsUzhvY01VUQ?oc=5\" target=\"_blank\">Best Buy brings b",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHdVTmR2OGVXWk1vejd0UnFKV3ZqSmxNVEhUSGZ1c2x4S3pVODEyckRnVDNxN3hrNU5qenVDVUNkSnRwQlRqa2ZvaldDUThkMmFmQU9oMEV5bEFTMWZVSE1uUlViZHJaZW5qLVc5aU4xOHpRb3Yzb3VpaWk2WUFCd1JjZ2NoWDZzZmJUZnFURDl3a21nQTNmbFBKamxFeDdnd2dsUzhvY01VUQ?oc=5",
@@ -813,11 +804,29 @@
       "bucket": "channel_news"
     },
     {
+      "title": "Best Buy plans Milford store in former Wren Kitchens space - CT Insider",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGdkWks2Z21CN2syby14SURnUTlCUF9CQVNXMmtoVGY2a3IyYlZQSjBZT1pHSDVENzhNcVlFWE1NcjB1VmQ4VXFDclR3NlhGaFhhdmJsSFpVYmVRbWRDOWNqdjZ1a0pVSnVWLUNXUnU5S1U5aUV1dlRzeVVSSXQwaw?oc=5\" target=\"_blank\">Best Buy plans Milford store in former Wren Kitchens space</a>&nbsp;&nbsp",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGdkWks2Z21CN2syby14SURnUTlCUF9CQVNXMmtoVGY2a3IyYlZQSjBZT1pHSDVENzhNcVlFWE1NcjB1VmQ4VXFDclR3NlhGaFhhdmJsSFpVYmVRbWRDOWNqdjZ1a0pVSnVWLUNXUnU5S1U5aUV1dlRzeVVSSXQwaw?oc=5",
+      "published": "Tue, 15 Dec 2026 09:04:54 GMT",
+      "published_iso": "2026-12-15T09:04:54+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news"
+    },
+    {
       "title": "This Is The Absolute Best Store-Bought Fruitcake Money Can Buy - Tasting Table",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGRJRTdsYnlsRFczQ1pIa3k3eXRzZ3VrdjBhMGxKQmI2QzFGZTBwQmVVR0E5QVVnaEF1eXotN1ZLTUFkOUF6Tm9BUnpoT05Vci1YSXRDVWRpT0pmekZzVDJfU1NYbUJsVDNWSGF6VUxuX0g0TFdVeVNEZVFLdFZ0OEdQZEhKYk0?oc=5\" target=\"_blank\">This Is The Absolute Best Store-Bought Fruitcake Money Can Buy</",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGRJRTdsYnlsRFczQ1pIa3k3eXRzZ3VrdjBhMGxKQmI2QzFGZTBwQmVVR0E5QVVnaEF1eXotN1ZLTUFkOUF6Tm9BUnpoT05Vci1YSXRDVWRpT0pmekZzVDJfU1NYbUJsVDNWSGF6VUxuX0g0TFdVeVNEZVFLdFZ0OEdQZEhKYk0?oc=5",
       "published": "Tue, 15 Dec 2026 19:30:00 GMT",
       "published_iso": "2026-12-15T19:30:00+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "25 New Costco Products To Grab Before The Holidays, From Party Apps To Stocking Stuffers - BuzzFeed",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZS1J1WmROMW1yR2dJTVNyNGJNOXR0SHBnYmRlQkR3eVZSNHZ0U214N0kzSDlIbDZ4V2JiZ0Y1S2NkaW1yeURnZUZoQ2FsczFvU05jUmYyVjl6eGh6LWY5eURmaU1ZcU55eVVlaVBBWkltaHQ5TWFBM1doZ1A?oc=5\" target=\"_blank\">25 New Costco Products To Grab Before The Holidays, From Party Apps To Stocking ",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZS1J1WmROMW1yR2dJTVNyNGJNOXR0SHBnYmRlQkR3eVZSNHZ0U214N0kzSDlIbDZ4V2JiZ0Y1S2NkaW1yeURnZUZoQ2FsczFvU05jUmYyVjl6eGh6LWY5eURmaU1ZcU55eVVlaVBBWkltaHQ5TWFBM1doZ1A?oc=5",
+      "published": "Tue, 15 Dec 2026 03:53:43 GMT",
+      "published_iso": "2026-12-15T03:53:43+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -840,11 +849,11 @@
       "bucket": "channel_news"
     },
     {
-      "title": "25 New Costco Products To Grab Before The Holidays, From Party Apps To Stocking Stuffers - BuzzFeed",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZS1J1WmROMW1yR2dJTVNyNGJNOXR0SHBnYmRlQkR3eVZSNHZ0U214N0kzSDlIbDZ4V2JiZ0Y1S2NkaW1yeURnZUZoQ2FsczFvU05jUmYyVjl6eGh6LWY5eURmaU1ZcU55eVVlaVBBWkltaHQ5TWFBM1doZ1A?oc=5\" target=\"_blank\">25 New Costco Products To Grab Before The Holidays, From Party Apps To Stocking ",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZS1J1WmROMW1yR2dJTVNyNGJNOXR0SHBnYmRlQkR3eVZSNHZ0U214N0kzSDlIbDZ4V2JiZ0Y1S2NkaW1yeURnZUZoQ2FsczFvU05jUmYyVjl6eGh6LWY5eURmaU1ZcU55eVVlaVBBWkltaHQ5TWFBM1doZ1A?oc=5",
-      "published": "Tue, 15 Dec 2026 03:53:43 GMT",
-      "published_iso": "2026-12-15T03:53:43+00:00",
+      "title": "The 6 Best TVs At Best Buy of 2026 - RTINGS.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GS2FvYi1zOFZTejVmTE1xc3ZickU5R3dKd1FyelNDWUxRY3VQbHVSOEpnMTNSZGxUdTBqUGNfRnRuM19XbkQ2cVFzX1lreWtmbDg4dGFjeWZwWmxHbzFr?oc=5\" target=\"_blank\">The 6 Best TVs At Best Buy of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTINGS.com</font>",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GS2FvYi1zOFZTejVmTE1xc3ZickU5R3dKd1FyelNDWUxRY3VQbHVSOEpnMTNSZGxUdTBqUGNfRnRuM19XbkQ2cVFzX1lreWtmbDg4dGFjeWZwWmxHbzFr?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "published_iso": "2026-12-14T08:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -858,20 +867,11 @@
       "bucket": "channel_news"
     },
     {
-      "title": "The 6 Best TVs At Best Buy of 2026 - RTINGS.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GS2FvYi1zOFZTejVmTE1xc3ZickU5R3dKd1FyelNDWUxRY3VQbHVSOEpnMTNSZGxUdTBqUGNfRnRuM19XbkQ2cVFzX1lreWtmbDg4dGFjeWZwWmxHbzFr?oc=5\" target=\"_blank\">The 6 Best TVs At Best Buy of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTINGS.com</font>",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GS2FvYi1zOFZTejVmTE1xc3ZickU5R3dKd1FyelNDWUxRY3VQbHVSOEpnMTNSZGxUdTBqUGNfRnRuM19XbkQ2cVFzX1lreWtmbDg4dGFjeWZwWmxHbzFr?oc=5",
+      "title": "Best New-Car Deals - Consumer Reports",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9nRjdweGx0LV9uSFBCRW9FQnRwVDBKQVVWdjNXS3VYZ09MSUVVT3ltZ094S1p6cXdGSkNIM3d4QmxvZy1INldCaVNYV2g5eXR0UHAyUDVZNF84dVUtTGRlM1liWVF6WDB4WmRmM2prYWlLOGdPREs0?oc=5\" target=\"_blank\">Best New-Car Deals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Consumer Reports</font>",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nRjdweGx0LV9uSFBCRW9FQnRwVDBKQVVWdjNXS3VYZ09MSUVVT3ltZ094S1p6cXdGSkNIM3d4QmxvZy1INldCaVNYV2g5eXR0UHAyUDVZNF84dVUtTGRlM1liWVF6WDB4WmRmM2prYWlLOGdPREs0?oc=5",
       "published": "Mon, 14 Dec 2026 08:00:00 GMT",
       "published_iso": "2026-12-14T08:00:00+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "The 10 Best Store-Bought Desserts to Bring to Christmas, According to Our Editors - EatingWell",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNbURjYkF5Y09qMHRUZDdtUnYzZFNiS3FLUTMxOHlLQnhoRjg2T3pJQmJJSGhQMFBPZmU5eURTRlR6OWstcnFUaExJcWVhYTlqVGlTdTR3em5HbDdQaUFJQ00wbEZmMGdzMG5sWmtZckxmaGNkVmRfX1F0OHNweWlDY2NB?oc=5\" target=\"_blank\">The 10 Best Store-Bought Desserts to Bring to Christmas, According to O",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbURjYkF5Y09qMHRUZDdtUnYzZFNiS3FLUTMxOHlLQnhoRjg2T3pJQmJJSGhQMFBPZmU5eURTRlR6OWstcnFUaExJcWVhYTlqVGlTdTR3em5HbDdQaUFJQ00wbEZmMGdzMG5sWmtZckxmaGNkVmRfX1F0OHNweWlDY2NB?oc=5",
-      "published": "Sun, 13 Dec 2026 20:30:00 GMT",
-      "published_iso": "2026-12-13T20:30:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -984,5 +984,5 @@
       "bucket": "channel_news"
     }
   ],
-  "fetched_at": 1797557028
+  "fetched_at": 1797560093
 }

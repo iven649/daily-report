@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 11:14:44 CST",
+  "generated_at": "2026-12-22 11:53:17 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -713,7 +713,7 @@
     "published_iso": "2026-12-21T15:18:51+00:00",
     "source": "Google News - Retail Platforms",
     "bucket": "channel_news",
-    "hours_since_published": 11.9,
+    "hours_since_published": 12.6,
     "freshness_label": "24h内",
     "monitor_hits": {
       "brands": [],
@@ -745,7 +745,7 @@
       "published_iso": "2026-12-21T15:18:51+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 11.9,
+      "hours_since_published": 12.6,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -768,36 +768,6 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget - PYMNTS.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-      "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-      "published_iso": "2026-12-21T21:37:33+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 5.6,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon",
-          "Walmart",
-          "Target"
-        ],
-        "categories": []
-      },
-      "_score": 344,
-      "display_title": "Amazon Targets Shopping Decisions While...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "Open-Ear Clip Earbuds vs. Bone Conduction Headphones: Which Suits Runners and Cyclists? - The Gadgeteer",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0lLdHFyR0tJZHhyenhUOFdvVHJ5Y3JKc0hwRkV0M3JDWENYUU9GbmNOd2U4a216NHYyMDhQTFVlbmdlaFdEellMTjE5RnN1bDd0Um9rWktjQ3BCc0E0TkJEWU40OExjdTJVVFhUOG1mY0NrVHZHRXJyZkxrMFh3YXZ6LXFpV0FUUlRISTlDNjk2d0tmS0h3ODVlZHB5dnZfZHpoTW1BeXhQZw?oc=5\" target=\"_blank\">Open-Ear Clip Ear",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0lLdHFyR0tJZHhyenhUOFdvVHJ5Y3JKc0hwRkV0M3JDWENYUU9GbmNOd2U4a216NHYyMDhQTFVlbmdlaFdEellMTjE5RnN1bDd0Um9rWktjQ3BCc0E0TkJEWU40OExjdTJVVFhUOG1mY0NrVHZHRXJyZkxrMFh3YXZ6LXFpV0FUUlRISTlDNjk2d0tmS0h3ODVlZHB5dnZfZHpoTW1BeXhQZw?oc=5",
@@ -805,7 +775,7 @@
       "published_iso": "2026-12-20T03:30:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 47.7,
+      "hours_since_published": 48.4,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -827,6 +797,36 @@
       "importance": "高",
       "business_note": "open-ear / bone conduction相关趋势仍有热度，建议结合北美用户场景判断机会。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "Shoppers dig through Amazon and Target inventory for deals cheap as a quarter at this Charleston store - Post and Courier",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQX",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQXVwTDJ5QlVEUHJkdGREUQ?oc=5",
+      "published": "Sat, 19 Dec 2026 10:00:00 GMT",
+      "published_iso": "2026-12-19T10:00:00+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news",
+      "hours_since_published": 65.9,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [
+          "Amazon",
+          "Target"
+        ],
+        "categories": []
+      },
+      "_score": 307,
+      "display_title": "Shoppers dig through Amazon and Target...",
+      "tags": [
+        "🛒 渠道零售",
+        "🏬 平台电商",
+        "💰 价格促销"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     }
   ],
   "consumer_electronics": [
@@ -838,7 +838,7 @@
       "published_iso": "2026-12-20T03:30:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 47.7,
+      "hours_since_published": 48.4,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -869,7 +869,7 @@
       "published_iso": "2026-12-15T15:34:14+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 155.7,
+      "hours_since_published": 156.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -899,7 +899,7 @@
       "published_iso": "2026-12-21T14:00:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 13.2,
+      "hours_since_published": 13.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -928,7 +928,7 @@
       "published_iso": "2026-12-20T16:02:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 35.2,
+      "hours_since_published": 35.9,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
@@ -958,7 +958,7 @@
       "published_iso": "2026-12-16T16:17:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 131.0,
+      "hours_since_published": 131.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -988,7 +988,7 @@
       "published_iso": "2026-12-21T17:46:22+00:00",
       "source": "Android Authority",
       "bucket": "consumer_electronics",
-      "hours_since_published": 9.5,
+      "hours_since_published": 10.1,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -1021,7 +1021,7 @@
       "published_iso": "2026-12-21T15:18:51+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 11.9,
+      "hours_since_published": 12.6,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1044,36 +1044,6 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget - PYMNTS.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-      "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-      "published_iso": "2026-12-21T21:37:33+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 5.6,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon",
-          "Walmart",
-          "Target"
-        ],
-        "categories": []
-      },
-      "_score": 344,
-      "display_title": "Amazon Targets Shopping Decisions While...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "Shoppers dig through Amazon and Target inventory for deals cheap as a quarter at this Charleston store - Post and Courier",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQX",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQXVwTDJ5QlVEUHJkdGREUQ?oc=5",
@@ -1081,7 +1051,7 @@
       "published_iso": "2026-12-19T10:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 65.2,
+      "hours_since_published": 65.9,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1111,7 +1081,7 @@
       "published_iso": "2026-12-21T11:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 16.2,
+      "hours_since_published": 16.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1140,7 +1110,7 @@
       "published_iso": "2026-12-18T00:02:50+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 99.2,
+      "hours_since_published": 99.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1162,6 +1132,34 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
+      "title": "Amazon Opens Its Storefront to Outside AI Agents - PYMNTS.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
+      "published": "Mon, 21 Dec 2026 21:37:33 GMT",
+      "published_iso": "2026-12-21T21:37:33+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news",
+      "hours_since_published": 6.3,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [
+          "Amazon"
+        ],
+        "categories": []
+      },
+      "_score": 280,
+      "display_title": "Amazon Opens Its Storefront to Outside...",
+      "tags": [
+        "🛒 渠道零售",
+        "🏬 平台电商"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
       "title": "AI Becomes Retail's New Gatekeeper, Best Buy Wins Black Friday 11/24/2026 - MediaPost",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMkx4eUFzbVBYUjhfWkFiNUtKQ0dJQnpKRFpGU3hTSnM5SE5ObHFWNFFNMjdJc1pBR2U3SzlKc3RkX1hwMzNkWTN4QnNLVDZtMnhTZm5QTTZGTENPOXhTbXdMbnFRR091RTZlTVNMNXRLTGRvbU1hSUhBQzEtMGU3LUZJaFp1MXBoQXhvMjZrUWFtVDJxV1hXQUFraUQtNm9nZERrU3lBdXFEQQ?oc=5\" target=\"_blank\">AI Becomes Retail",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMkx4eUFzbVBYUjhfWkFiNUtKQ0dJQnpKRFpGU3hTSnM5SE5ObHFWNFFNMjdJc1pBR2U3SzlKc3RkX1hwMzNkWTN4QnNLVDZtMnhTZm5QTTZGTENPOXhTbXdMbnFRR091RTZlTVNMNXRLTGRvbU1hSUhBQzEtMGU3LUZJaFp1MXBoQXhvMjZrUWFtVDJxV1hXQUFraUQtNm9nZERrU3lBdXFEQQ?oc=5",
@@ -1169,7 +1167,7 @@
       "published_iso": "2026-12-15T13:02:42+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 158.2,
+      "hours_since_published": 158.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1199,7 +1197,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0lLdHFyR0tJZHhyenhUOFdvVHJ5Y3JKc0hwRkV0M3JDWENYUU9GbmNOd2U4a216NHYyMDhQTFVlbmdlaFdEellMTjE5RnN1bDd0Um9rWktjQ3BCc0E0TkJEWU40OExjdTJVVFhUOG1mY0NrVHZHRXJyZkxrMFh3YXZ6LXFpV0FUUlRISTlDNjk2d0tmS0h3ODVlZHB5dnZfZHpoTW1BeXhQZw?oc=5",
       "source": "Google News - Audio Wearable Watch",
       "_score": 92,
-      "hours_since_published": 47.7,
+      "hours_since_published": 48.4,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1232,7 +1230,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ1BzUjE2U0QxSVROaGpyMExKQTJMNlNxNFVET3JaZWVVaGU0clUxVGVhbm40YUNLOHhuQjUzME9LS1JpcERVLWlHRW9oOVpLdTFham5lR2Q2cWZQeWhRZ2pveFBDR1BWSEFoZ2ZsUVRWQlhlaVRRU1FFakxTeV9YNzF6WW5RUEtSOFcxVmxlVHdoSk44bVpibnMzSjY4Z29GTV9WYnd2V0hwemFs?oc=5",
       "source": "Google News - Competitor Watch",
       "_score": 75,
-      "hours_since_published": 155.7,
+      "hours_since_published": 156.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1264,7 +1262,7 @@
       "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
       "source": "The Verge",
       "_score": 75,
-      "hours_since_published": 9.3,
+      "hours_since_published": 9.9,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1293,7 +1291,7 @@
       "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
       "source": "The Verge",
       "_score": 67,
-      "hours_since_published": 4.6,
+      "hours_since_published": 5.3,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1322,7 +1320,7 @@
       "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
       "source": "The Verge",
       "_score": 51,
-      "hours_since_published": 9.9,
+      "hours_since_published": 10.5,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1349,7 +1347,7 @@
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 4.2,
+      "hours_since_published": 4.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1383,7 +1381,7 @@
           "published_iso": "2026-12-20T03:30:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 47.7,
+          "hours_since_published": 48.4,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [],
@@ -1414,7 +1412,7 @@
           "published_iso": "2026-12-15T15:34:14+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 155.7,
+          "hours_since_published": 156.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1451,7 +1449,7 @@
           "published_iso": "2026-12-21T15:18:51+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 11.9,
+          "hours_since_published": 12.6,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [],
@@ -1481,7 +1479,7 @@
           "published_iso": "2026-12-21T11:00:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 16.2,
+          "hours_since_published": 16.9,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [],
@@ -1505,73 +1503,6 @@
       ]
     },
     {
-      "name": "Target",
-      "type": "渠道",
-      "count": 5,
-      "items": [
-        {
-          "title": "New Year’s Day 2027 store hours: When do Best Buy, The Home Depot, Target, Walmart and other retailers open? - Yahoo",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekpocHotRmJURkRRZVJNV1FYaEZOUTBYZlctaGRyZldocWwtYXVNbFBWa0NWeUNPS2JMVWNkczBUVnAxd0VkUzUxTHdWSlpfejZwNEpycUN5OWtyeDlOX0w3bWlSUl8wNWFxem5jZUtLTTBFNWdUUWw1OGJOdkR4bmJ2Y2JwUXVGMWY2YzNWZkljMGxBQVBJT1pQOC01dEJtVXFBdVdOazBtRzFWa3lIMWc2Y05ST3dDUS15N0hNZzY1M0hVVnM0eU",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekpocHotRmJURkRRZVJNV1FYaEZOUTBYZlctaGRyZldocWwtYXVNbFBWa0NWeUNPS2JMVWNkczBUVnAxd0VkUzUxTHdWSlpfejZwNEpycUN5OWtyeDlOX0w3bWlSUl8wNWFxem5jZUtLTTBFNWdUUWw1OGJOdkR4bmJ2Y2JwUXVGMWY2YzNWZkljMGxBQVBJT1pQOC01dEJtVXFBdVdOazBtRzFWa3lIMWc2Y05ST3dDUS15N0hNZzY1M0hVVnM0eUFiZXhvZEE2aWVXanNZajdDWVBHdHNIcUd2dEFCTXlySFFYR1JSZHlTUQ?oc=5",
-          "published": "Mon, 21 Dec 2026 15:18:51 GMT",
-          "published_iso": "2026-12-21T15:18:51+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 11.9,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy",
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 420,
-          "display_title": "New Year’s Day 2027 store hours: When...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget - PYMNTS.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-          "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-          "published_iso": "2026-12-21T21:37:33+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 5.6,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 344,
-          "display_title": "Amazon Targets Shopping Decisions While...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
       "name": "Sony",
       "type": "品牌",
       "count": 5,
@@ -1584,7 +1515,7 @@
           "published_iso": "2026-12-20T16:02:00+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 35.2,
+          "hours_since_published": 35.9,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
@@ -1614,7 +1545,7 @@
           "published_iso": "2026-12-16T16:17:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 131.0,
+          "hours_since_published": 131.6,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1639,7 +1570,7 @@
       ]
     },
     {
-      "name": "Walmart",
+      "name": "Target",
       "type": "渠道",
       "count": 4,
       "items": [
@@ -1651,7 +1582,7 @@
           "published_iso": "2026-12-21T15:18:51+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 11.9,
+          "hours_since_published": 12.6,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [],
@@ -1674,73 +1605,6 @@
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget - PYMNTS.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-          "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-          "published_iso": "2026-12-21T21:37:33+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 5.6,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 344,
-          "display_title": "Amazon Targets Shopping Decisions While...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "Amazon",
-      "type": "渠道",
-      "count": 4,
-      "items": [
-        {
-          "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget - PYMNTS.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-          "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-          "published_iso": "2026-12-21T21:37:33+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 5.6,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 344,
-          "display_title": "Amazon Targets Shopping Decisions While...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
           "title": "Shoppers dig through Amazon and Target inventory for deals cheap as a quarter at this Charleston store - Post and Courier",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQX",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQXVwTDJ5QlVEUHJkdGREUQ?oc=5",
@@ -1748,7 +1612,7 @@
           "published_iso": "2026-12-19T10:00:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 65.2,
+          "hours_since_published": 65.9,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [],
@@ -1773,6 +1637,72 @@
       ]
     },
     {
+      "name": "Amazon",
+      "type": "渠道",
+      "count": 4,
+      "items": [
+        {
+          "title": "Shoppers dig through Amazon and Target inventory for deals cheap as a quarter at this Charleston store - Post and Courier",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQX",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDFwSkMzVzVwLXlZNGpVUkdPNlhDYUpqdmVTOFRFdnR1aW9QUnp6clU4akVsOTk0Wk15bXAwYXZSc2YwMUltSmdlUjlOYnRPc3dmTG4xV1NKU2dwTmlpYjYxZWozRzdERHBmQi16NlliUkd1Ti1TcXl0SVRjdGZLV3JrNnlPV19VQkxncFJRRDhhd2l2TUpNZzU0dmduVjlmZFFzT3pPZkJGRGVrblB2MmY0UDk0MGNEcEtUdTNNREc3M29mYmhvQXVwTDJ5QlVEUHJkdGREUQ?oc=5",
+          "published": "Sat, 19 Dec 2026 10:00:00 GMT",
+          "published_iso": "2026-12-19T10:00:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 65.9,
+          "freshness_label": "近3天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Target"
+            ],
+            "categories": []
+          },
+          "_score": 307,
+          "display_title": "Shoppers dig through Amazon and Target...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商",
+            "💰 价格促销"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "Amazon versus Walmart – the race for faster delivery - BBC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5\" target=\"_blank\">Amazon versus Walmart – the race for faster delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5",
+          "published": "Fri, 18 Dec 2026 00:02:50 GMT",
+          "published_iso": "2026-12-18T00:02:50+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 99.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Walmart"
+            ],
+            "categories": []
+          },
+          "_score": 282,
+          "display_title": "Amazon versus Walmart – the race for...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
       "name": "open-ear",
       "type": "品类",
       "count": 4,
@@ -1785,7 +1715,7 @@
           "published_iso": "2026-12-20T03:30:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 47.7,
+          "hours_since_published": 48.4,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [],
@@ -1816,7 +1746,7 @@
           "published_iso": "2026-12-15T15:34:14+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 155.7,
+          "hours_since_published": 156.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1841,6 +1771,72 @@
       ]
     },
     {
+      "name": "Walmart",
+      "type": "渠道",
+      "count": 3,
+      "items": [
+        {
+          "title": "New Year’s Day 2027 store hours: When do Best Buy, The Home Depot, Target, Walmart and other retailers open? - Yahoo",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekpocHotRmJURkRRZVJNV1FYaEZOUTBYZlctaGRyZldocWwtYXVNbFBWa0NWeUNPS2JMVWNkczBUVnAxd0VkUzUxTHdWSlpfejZwNEpycUN5OWtyeDlOX0w3bWlSUl8wNWFxem5jZUtLTTBFNWdUUWw1OGJOdkR4bmJ2Y2JwUXVGMWY2YzNWZkljMGxBQVBJT1pQOC01dEJtVXFBdVdOazBtRzFWa3lIMWc2Y05ST3dDUS15N0hNZzY1M0hVVnM0eU",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekpocHotRmJURkRRZVJNV1FYaEZOUTBYZlctaGRyZldocWwtYXVNbFBWa0NWeUNPS2JMVWNkczBUVnAxd0VkUzUxTHdWSlpfejZwNEpycUN5OWtyeDlOX0w3bWlSUl8wNWFxem5jZUtLTTBFNWdUUWw1OGJOdkR4bmJ2Y2JwUXVGMWY2YzNWZkljMGxBQVBJT1pQOC01dEJtVXFBdVdOazBtRzFWa3lIMWc2Y05ST3dDUS15N0hNZzY1M0hVVnM0eUFiZXhvZEE2aWVXanNZajdDWVBHdHNIcUd2dEFCTXlySFFYR1JSZHlTUQ?oc=5",
+          "published": "Mon, 21 Dec 2026 15:18:51 GMT",
+          "published_iso": "2026-12-21T15:18:51+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 12.6,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Best Buy",
+              "Walmart",
+              "Target"
+            ],
+            "categories": []
+          },
+          "_score": 420,
+          "display_title": "New Year’s Day 2027 store hours: When...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "Amazon versus Walmart – the race for faster delivery - BBC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5\" target=\"_blank\">Amazon versus Walmart – the race for faster delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5",
+          "published": "Fri, 18 Dec 2026 00:02:50 GMT",
+          "published_iso": "2026-12-18T00:02:50+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 99.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon",
+              "Walmart"
+            ],
+            "categories": []
+          },
+          "_score": 282,
+          "display_title": "Amazon versus Walmart – the race for...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
       "name": "Shokz",
       "type": "品牌",
       "count": 3,
@@ -1853,7 +1849,7 @@
           "published_iso": "2026-12-15T15:34:14+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 155.7,
+          "hours_since_published": 156.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1883,7 +1879,7 @@
           "published_iso": "2026-12-21T04:47:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 22.5,
+          "hours_since_published": 23.1,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1910,7 +1906,7 @@
   ],
   "opportunity_signals": [
     "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
-    "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。"
+    "open-ear / bone conduction相关趋势仍有热度，建议结合北美用户场景判断机会。"
   ],
   "risk_signals": [
     "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。",

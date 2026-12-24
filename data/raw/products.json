@@ -19,15 +19,6 @@
       "_score": 24
     },
     {
-      "name": "H2O Audio TRI Ultra Pro Bone Conduction Headphones Review - Yahoo Tech",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPdHRCV0djU0pyX0xMaDhyTXY4R0pjUzJBOC10ZzNwVlI5YW45bm5uNXpFV2VDTDFyVHNib2NENDVhSUpjVXhNLVFGcUJERFYzajg5bVJ2Tk1kWnlnWG02b1hCVzJJRVJPeXlXdUREcjFuNUlmNW5ybE5Pa3h6NjlCaExR?oc=5\" target=\"_blank\">H2O Audio T",
-      "date": "Wed, 23 Dec 2026 19:57:56",
-      "published_iso": "2026-12-23T19:57:56+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdHRCV0djU0pyX0xMaDhyTXY4R0pjUzJBOC10ZzNwVlI5YW45bm5uNXpFV2VDTDFyVHNib2NENDVhSUpjVXhNLVFGcUJERFYzajg5bVJ2Tk1kWnlnWG02b1hCVzJJRVJPeXlXdUREcjFuNUlmNW5ybE5Pa3h6NjlCaExR?oc=5",
-      "source": "Google News - Audio Wearable Watch",
-      "_score": 24
-    },
-    {
       "name": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that ",
       "date": "2026-12-23T16:40:44-05:00",
@@ -107,13 +98,22 @@
       "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
       "source": "The Verge",
       "_score": 20
+    },
+    {
+      "name": "Friend’s AI pendant is now $999 per month",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Fri",
+      "date": "2026-12-23T09:03:21-05:00",
+      "published_iso": "2026-12-23T14:03:21+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "_score": 20
     }
   ],
-  "fetched_at": 1798079078,
+  "fetched_at": 1798081989,
   "stats": {
     "source_count": 7,
-    "raw_count": 111,
-    "deduped_count": 110,
+    "raw_count": 110,
+    "deduped_count": 109,
     "kept_count": 12
   }
 }

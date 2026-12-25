@@ -1,6 +1,78 @@
 {
   "consumer_electronics": [
     {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T13:00:00-05:00",
+      "published_iso": "2026-12-24T18:00:00+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($4",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "published": "2026-12-24T10:30:00-05:00",
+      "published_iso": "2026-12-24T15:30:00+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T08:08:03-05:00",
+      "published_iso": "2026-12-24T13:08:03+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surp",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "published": "2026-12-24T08:00:00-05:00",
+      "published_iso": "2026-12-24T13:00:00+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping s",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "published": "2026-12-24T07:34:55-05:00",
+      "published_iso": "2026-12-24T12:34:55+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "published": "2026-12-24T07:00:00-05:00",
+      "published_iso": "2026-12-24T12:00:00+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list prod",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "published": "2026-12-24T06:27:03-05:00",
+      "published_iso": "2026-12-24T11:27:03+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published": "2026-12-24T05:50:37-05:00",
+      "published_iso": "2026-12-24T10:50:37+00:00",
+      "source": "The Verge",
+      "bucket": "consumer_electronics"
+    },
+    {
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its pos",
       "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
@@ -19,75 +91,57 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "published": "2026-12-23T13:47:35-05:00",
-      "published_iso": "2026-12-23T18:47:35+00:00",
-      "source": "The Verge",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "published_iso": "2026-12-24T22:32:42+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "published": "2026-12-23T11:46:55-05:00",
-      "published_iso": "2026-12-23T16:46:55+00:00",
-      "source": "The Verge",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "published": "Thu, 24 Dec 2026 16:38:02 +0000",
+      "published_iso": "2026-12-24T16:38:02+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it brok",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published": "2026-12-23T11:07:21-05:00",
-      "published_iso": "2026-12-23T16:07:21+00:00",
-      "source": "The Verge",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "published_iso": "2026-12-24T16:01:28+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "2026, shipped",
-      "summary": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October [&#8230;]",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "published": "2026-12-23T11:00:00-05:00",
-      "published_iso": "2026-12-23T16:00:00+00:00",
-      "source": "The Verge",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published": "Thu, 24 Dec 2026 15:40:17 +0000",
+      "published_iso": "2026-12-24T15:40:17+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. T",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "published": "2026-12-23T10:15:42-05:00",
-      "published_iso": "2026-12-23T15:15:42+00:00",
-      "source": "The Verge",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "published_iso": "2026-12-24T15:00:00+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it d",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published": "2026-12-23T10:13:22-05:00",
-      "published_iso": "2026-12-23T15:13:22+00:00",
-      "source": "The Verge",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "published": "2026-12-23T10:00:00-05:00",
-      "published_iso": "2026-12-23T15:00:00+00:00",
-      "source": "The Verge",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experien",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "published": "2026-12-23T09:03:21-05:00",
-      "published_iso": "2026-12-23T14:03:21+00:00",
-      "source": "The Verge",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "published": "Thu, 24 Dec 2026 13:45:26 +0000",
+      "published_iso": "2026-12-24T13:45:26+00:00",
+      "source": "TechCrunch",
       "bucket": "consumer_electronics"
     },
     {
@@ -101,7 +155,7 @@
     },
     {
       "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "published": "Wed, 23 Dec 2026 19:27:01 +0000",
       "published_iso": "2026-12-23T19:27:01+00:00",
@@ -145,165 +199,183 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "published": "Tue, 22 Dec 2026 21:13:30 +0000",
-      "published_iso": "2026-12-22T21:13:30+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "published": "Tue, 22 Dec 2026 20:43:51 +0000",
-      "published_iso": "2026-12-22T20:43:51+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "published": "Tue, 22 Dec 2026 20:30:12 +0000",
-      "published_iso": "2026-12-22T20:30:12+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "published": "Tue, 22 Dec 2026 17:21:13 +0000",
-      "published_iso": "2026-12-22T17:21:13+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "published": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "published_iso": "2026-12-22T16:41:50+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "published": "Tue, 22 Dec 2026 16:36:21 +0000",
-      "published_iso": "2026-12-22T16:36:21+00:00",
-      "source": "TechCrunch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Ways you can improve your Google search results",
-      "summary": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.",
-      "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
-      "published": "Wed, 23 Dec 2026 21:00:00 +0000",
-      "published_iso": "2026-12-23T21:00:00+00:00",
+      "title": "4 new Tesla models making their debut in 2027",
+      "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "published": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "published_iso": "2026-12-24T21:00:00+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "LG is updating the webOS home screen for 2027",
-      "summary": "The new LG webOS Home puts content (and personalized recommendations) first.",
-      "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
-      "published": "Wed, 23 Dec 2026 19:40:41 +0000",
-      "published_iso": "2026-12-23T19:40:41+00:00",
+      "title": "4 downsides of using solar thermal energy you should know about",
+      "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
+      "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+      "published": "Thu, 24 Dec 2026 17:45:00 +0000",
+      "published_iso": "2026-12-24T17:45:00+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
-      "summary": "It premieres January 14.",
-      "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
-      "published": "Wed, 23 Dec 2026 18:20:02 +0000",
-      "published_iso": "2026-12-23T18:20:02+00:00",
+      "title": "Singapore plans charges against Megaspeed",
+      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+      "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "published": "Thu, 24 Dec 2026 16:13:19 +0000",
+      "published_iso": "2026-12-24T16:13:19+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-      "summary": "If you're not an Apple fan, you can still get a great streaming experience by going with one of these Android TV alternatives for the Apple TV 4K.",
-      "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-      "published": "Wed, 23 Dec 2026 17:45:00 +0000",
-      "published_iso": "2026-12-23T17:45:00+00:00",
+      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
+      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+      "published": "Thu, 24 Dec 2026 15:45:00 +0000",
+      "published_iso": "2026-12-24T15:45:00+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "That AI wearable you don't like just got worse (again)",
-      "summary": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!",
-      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "published": "Wed, 23 Dec 2026 16:14:04 +0000",
-      "published_iso": "2026-12-23T16:14:04+00:00",
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
+      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "published": "Thu, 24 Dec 2026 13:55:27 +0000",
+      "published_iso": "2026-12-24T13:55:27+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-      "summary": "Is a phone still a phone if it can't make calls?",
-      "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-      "published": "Wed, 23 Dec 2026 16:00:54 +0000",
-      "published_iso": "2026-12-23T16:00:54+00:00",
+      "title": "The popular tablets that are losing software support in 2027",
+      "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
+      "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+      "published": "Thu, 24 Dec 2026 13:15:00 +0000",
+      "published_iso": "2026-12-24T13:15:00+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Handy tech tips that will get you through TSA faster this holiday season",
-      "summary": "Millions of travelers will line up for screening over the holidays. A little prep on your phone and in your carry-on can keep you moving past the crowds.",
-      "url": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
-      "published": "Wed, 23 Dec 2026 15:45:00 +0000",
-      "published_iso": "2026-12-23T15:45:00+00:00",
+      "title": "Tech's biggest losers of 2026",
+      "summary": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026.",
+      "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
+      "published": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "published_iso": "2026-12-24T13:00:00+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Android Auto is finally getting widgets — here's what we know so far",
-      "summary": "Google promised to bring widgets to Android Auto earlier this year, and it looks like the feature is coming sooner rather than later.",
-      "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
-      "published": "Wed, 23 Dec 2026 13:15:00 +0000",
-      "published_iso": "2026-12-23T13:15:00+00:00",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "published": "Thu, 24 Dec 2026 12:44:45 +0000",
+      "published_iso": "2026-12-24T12:44:45+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Tech's biggest winners of 2026",
-      "summary": "From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.",
-      "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-      "published": "Wed, 23 Dec 2026 13:00:00 +0000",
-      "published_iso": "2026-12-23T13:00:00+00:00",
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "published": "Thu, 24 Dec 2026 11:05:54 +0000",
+      "published_iso": "2026-12-24T11:05:54+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
-      "summary": "Samsung Display's latest QD-OLED panel can reach a peak brightness of 5,200 nits and will eventually arrive in four sizes, including 83 inches.",
-      "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
-      "published": "Wed, 23 Dec 2026 11:47:23 +0000",
-      "published_iso": "2026-12-23T11:47:23+00:00",
+      "title": "How to watch the 2026 NFL Christmas games without cable",
+      "summary": "You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",
+      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+      "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "published_iso": "2026-12-24T10:00:00+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-      "summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
-      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-      "published": "Wed, 23 Dec 2026 07:12:08 +0000",
-      "published_iso": "2026-12-23T07:12:08+00:00",
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "published": "Thu, 24 Dec 2026 09:29:46 +0000",
+      "published_iso": "2026-12-24T09:29:46+00:00",
       "source": "Engadget",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
-      "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
-      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-      "published": "Wed, 23 Dec 2026 01:40:59 +0000",
-      "published_iso": "2026-12-23T01:40:59+00:00",
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+      "published": "Thu, 24 Dec 2026 07:53:55 +0000",
+      "published_iso": "2026-12-24T07:53:55+00:00",
       "source": "Engadget",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+      "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
+      "url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+      "published": "Thu, 24 Dec 2026 21:53:04 +0000",
+      "published_iso": "2026-12-24T21:53:04+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Pebble adds support for watch face plugins; new calling and texting features are next",
+      "summary": "The revived smartwatch lineup is getting more capable.",
+      "url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
+      "published": "Thu, 24 Dec 2026 19:54:09 +0000",
+      "published_iso": "2026-12-24T19:54:09+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "This custom ROM wants to make everyday Android apps work better on E-Ink screens",
+      "summary": "A custom display engine tackles ghosting and sluggish scrolling.",
+      "url": "https://www.androidauthority.com/bookedos-android-17-e-ink-custom-rom-3749910/",
+      "published": "Thu, 24 Dec 2026 18:07:54 +0000",
+      "published_iso": "2026-12-24T18:07:54+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "How to check if a photo is AI-generated using Google’s free tools",
+      "summary": "Identifying AI-generated photos is getting easier, but it's still far from foolproof.",
+      "url": "https://www.androidauthority.com/how-to-check-ai-generated-photos-3747604/",
+      "published": "Thu, 24 Dec 2026 11:00:49 +0000",
+      "published_iso": "2026-12-24T11:00:49+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "Survey says Google Messages’ potential inbox fix might not go far enough for your needs",
+      "summary": "Readers want more order and more options.",
+      "url": "https://www.androidauthority.com/google-messages-inbox-categories-poll-results-3749108/",
+      "published": "Thu, 24 Dec 2026 10:00:59 +0000",
+      "published_iso": "2026-12-24T10:00:59+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "I tried the new Android Auto redesign, and you should too. Here’s how to get it",
+      "summary": "The old Android Auto UI looks archaic in comparison to the redesign.",
+      "url": "https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/",
+      "published": "Thu, 24 Dec 2026 10:00:41 +0000",
+      "published_iso": "2026-12-24T10:00:41+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "T-Mobile’s app is warning some customers against switching to new T-Mix plans (Updated: Statement)",
+      "summary": "T-Life told one customer \"We don't recommend this plan for you,\" citing the promotions they could lose.",
+      "url": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
+      "published": "Thu, 24 Dec 2026 09:48:35 +0000",
+      "published_iso": "2026-12-24T09:48:35+00:00",
+      "source": "Android Authority",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan",
+      "summary": "The carrier tells us the T-Life warning isn't new, and explains when you can keep your phone promotions.",
+      "url": "https://www.androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745/",
+      "published": "Thu, 24 Dec 2026 09:45:05 +0000",
+      "published_iso": "2026-12-24T09:45:05+00:00",
+      "source": "Android Authority",
       "bucket": "consumer_electronics"
     },
     {
@@ -339,78 +411,6 @@
       "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/",
       "published": "Wed, 23 Dec 2026 19:43:53 +0000",
       "published_iso": "2026-12-23T19:43:53+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Feel the bass for $90 less with Skullcandy Crusher 540 Active",
-      "summary": "These sweat-resistant workout headphones with haptic bass are 43% off on Amazon.",
-      "url": "https://www.androidauthority.com/skullcandy-crusher-540-active-amazon-deal-3749850/",
-      "published": "Wed, 23 Dec 2026 19:35:22 +0000",
-      "published_iso": "2026-12-23T19:35:22+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Gemini users report a strange voice change when setting alarms",
-      "summary": "What is behind this unexpected voice change?",
-      "url": "https://www.androidauthority.com/gemini-voice-alarm-3749812/",
-      "published": "Wed, 23 Dec 2026 19:04:34 +0000",
-      "published_iso": "2026-12-23T19:04:34+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Gemini and Claude are chipping away at ChatGPT’s lead",
-      "summary": "Claude’s annual web traffic surged by a staggering 508%.",
-      "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
-      "published": "Wed, 23 Dec 2026 18:26:34 +0000",
-      "published_iso": "2026-12-23T18:26:34+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Samsung Wallet is working on a glass-like redesign with a new search button",
-      "summary": "The new My wallet tab brings more than just a fresh coat of paint.",
-      "url": "https://www.androidauthority.com/samsung-wallet-redesign-3749809/",
-      "published": "Wed, 23 Dec 2026 18:09:41 +0000",
-      "published_iso": "2026-12-23T18:09:41+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Gemini is creeping some users out by responding with gibberish sounds",
-      "summary": "Gemini is randomly speaking gibberish and its making users uncomfortable.",
-      "url": "https://www.androidauthority.com/gemini-bug-causes-gibberish-responses-3749774/",
-      "published": "Wed, 23 Dec 2026 17:23:12 +0000",
-      "published_iso": "2026-12-23T17:23:12+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "This 11-inch iPad Air M4 deal wipes out Apple’s $150 price hike",
-      "summary": "Apple's midrange tablet is back down to $599.99 on Amazon, close to what it cost at launch.",
-      "url": "https://www.androidauthority.com/ipad-air-m4-11-inch-deal-3749790/",
-      "published": "Wed, 23 Dec 2026 16:25:03 +0000",
-      "published_iso": "2026-12-23T16:25:03+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Motorola’s next Moto G could ditch one of the lineup’s most distinctive design elements",
-      "summary": "The changes give the Moto G88 a more premium look, albeit at the price of a less distinctive visual identity.",
-      "url": "https://www.androidauthority.com/moto-g88-design-leak-3749742/",
-      "published": "Wed, 23 Dec 2026 16:24:24 +0000",
-      "published_iso": "2026-12-23T16:24:24+00:00",
-      "source": "Android Authority",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Give your new TV better sound with $100 off the TCL Q65H soundbar",
-      "summary": "This Dolby Atmos soundbar and wireless subwoofer bundle is 29% off on Amazon.",
-      "url": "https://www.androidauthority.com/tcl-q65h-deal-3749793/",
-      "published": "Wed, 23 Dec 2026 16:15:56 +0000",
-      "published_iso": "2026-12-23T16:15:56+00:00",
       "source": "Android Authority",
       "bucket": "consumer_electronics"
     },
@@ -460,20 +460,11 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Here’s over 150 tech and toy gift deals still arriving in time for Christmas - 9to5Toys",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE54RWZ4VHRjTDBWbFhjdzBmdmRxZ085YXNFbXY0WGVFU3Y1aFhYaTd4Ti1zLUx2Ymc2cnl5UlVydDdqR1ljVHJDRlpRUHhfcWJPUHEteTJUWGRrSjZFdmJ0WExXRU5uMmI4V3pJU2hVbTJ1WFBRc1d1OVc0MA?oc=5\" target=\"_blank\">Here’s over 150 tech and toy gift deals still arriving in time for Christmas</a>&",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54RWZ4VHRjTDBWbFhjdzBmdmRxZ085YXNFbXY0WGVFU3Y1aFhYaTd4Ti1zLUx2Ymc2cnl5UlVydDdqR1ljVHJDRlpRUHhfcWJPUHEteTJUWGRrSjZFdmJ0WExXRU5uMmI4V3pJU2hVbTJ1WFBRc1d1OVc0MA?oc=5",
-      "published": "Sun, 20 Dec 2026 15:02:00 GMT",
-      "published_iso": "2026-12-20T15:02:00+00:00",
-      "source": "Google News - Audio Wearable Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated) - Gear Patrol",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXNmX3BlNmlCR3VCRmE5VnFqeGljVzRWYmI3eDdvQkQ0ZVpRQlhzbUlZZE9DdjVPUXF6ZEY4MEFnZVhyMEtnV25rZ1pGOHpWbmQzeHR4UWNWZ1h0MEpBUURvZGxqYUFfXzFnY3ZjbmRoNnpKR29jX25jbW12WndUUnpXODJadGhMUS1HM0JB?oc=5\" target=\"_blank\">The Best New Gadgets and Hi-Fi Releases of 2026 (Update",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXNmX3BlNmlCR3VCRmE5VnFqeGljVzRWYmI3eDdvQkQ0ZVpRQlhzbUlZZE9DdjVPUXF6ZEY4MEFnZVhyMEtnV25rZ1pGOHpWbmQzeHR4UWNWZ1h0MEpBUURvZGxqYUFfXzFnY3ZjbmRoNnpKR29jX25jbW12WndUUnpXODJadGhMUS1HM0JB?oc=5",
-      "published": "Fri, 18 Dec 2026 16:59:24 GMT",
-      "published_iso": "2026-12-18T16:59:24+00:00",
+      "title": "Can AI Life Coaches Teach Us Better People Skills? - TechNewsWorld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSENUNDdWLWRGTzZwWHlITkNjTF9CcFhyS2lGYmktaTdKSllaUjlZbHVXQUxGVTJDa2RkOWhDVWxOVlZPTWhJVnE0MjlqMGRsRzNvYlB5dlNqNUZ2cGpxUXFWMzNhNzVMRmdLdFZ1bnA2RllpeUFBTU9GZU5hbXdPUFU4cXdDRU5oSGdqdXlORmxQeXZfM3JNUVJWMjh3Zw?oc=5\" target=\"_blank\">Can AI Life Coaches Teach Us Bett",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSENUNDdWLWRGTzZwWHlITkNjTF9CcFhyS2lGYmktaTdKSllaUjlZbHVXQUxGVTJDa2RkOWhDVWxOVlZPTWhJVnE0MjlqMGRsRzNvYlB5dlNqNUZ2cGpxUXFWMzNhNzVMRmdLdFZ1bnA2RllpeUFBTU9GZU5hbXdPUFU4cXdDRU5oSGdqdXlORmxQeXZfM3JNUVJWMjh3Zw?oc=5",
+      "published": "Mon, 21 Dec 2026 13:13:44 GMT",
+      "published_iso": "2026-12-21T13:13:44+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics"
     },
@@ -487,11 +478,20 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Holiday Shopping: 8 last-minute gifts that don’t feel last minute - KTUL",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZzlpaEVHRWpGZmc5NmZMQndESUVrc0c4OERFdDZKR2dMd3I3NUlkTFoyQUFwd0dMa0g5OVBHdmZoT1ZBRFYyUm1qY1AwOFY5dFR6WW5neTVCWmVBRDBaMi1ubTFKV3VoR2hEam9LS29MeldMOC1ENVIwOUhFQS1ibE4xNU51dmhXVVV3M3I4M1Foemo0OU9tRHhSVmRsTXpqNnFfbTN0aElVUjNoRkk0MnY5d0RlUFVjSEVDOVdIcG42dw?oc=5\" t",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZzlpaEVHRWpGZmc5NmZMQndESUVrc0c4OERFdDZKR2dMd3I3NUlkTFoyQUFwd0dMa0g5OVBHdmZoT1ZBRFYyUm1qY1AwOFY5dFR6WW5neTVCWmVBRDBaMi1ubTFKV3VoR2hEam9LS29MeldMOC1ENVIwOUhFQS1ibE4xNU51dmhXVVV3M3I4M1Foemo0OU9tRHhSVmRsTXpqNnFfbTN0aElVUjNoRkk0MnY5d0RlUFVjSEVDOVdIcG42dw?oc=5",
-      "published": "Wed, 23 Dec 2026 19:10:50 GMT",
-      "published_iso": "2026-12-23T19:10:50+00:00",
+      "title": "Best headphones 2027: every type reviewed by experts - Which?",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2JyVVRTdDZvZkZjRW9qWGRTRGdOQjQwLU5NVHF1ZHpCbEVKNjVFaTY1cENOZmtzbS1rVm1GaFRPN1pybVl6SF9uOEt6b1dWa3FRbFFJdHdMNHFHdW41SnFvZUFUMGlhWm9XQmJURWVDc1EwZm1jUG5ocmxJakFQeTdINzFiWHJpQk5QaEpWcThYNUZfazJIMXp3?oc=5\" target=\"_blank\">Best headphones 2027: every type review",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2JyVVRTdDZvZkZjRW9qWGRTRGdOQjQwLU5NVHF1ZHpCbEVKNjVFaTY1cENOZmtzbS1rVm1GaFRPN1pybVl6SF9uOEt6b1dWa3FRbFFJdHdMNHFHdW41SnFvZUFUMGlhWm9XQmJURWVDc1EwZm1jUG5ocmxJakFQeTdINzFiWHJpQk5QaEpWcThYNUZfazJIMXp3?oc=5",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "published_iso": "2026-12-21T08:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "REDMAGIC 12 Pro Gaming Phone Review - GameRevolution",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzZwdF9VSXZ6ZWRJX2hEM2RGQVRWamdjeS1qcFpfVV9sa0xEeEhzcHFlX09VeEdWU1hFbGJlLVdkWmlIdXp6R3lNU09MVzNKVDk2TUlZaHRWNXh0VnpzbEFiaFpGZVFyclpVMGotd3ZRcG54TjVjSzNqWTRkTUNOVVVSUnBrYWfSAYwBQVVfeXFMT0YyVWsySUt6aVRzeGExS2dNN3N0VmtzVHhMT1RIcGllTDBpYmdIOG5oeWlfaVdkMEp2clhjTT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzZwdF9VSXZ6ZWRJX2hEM2RGQVRWamdjeS1qcFpfVV9sa0xEeEhzcHFlX09VeEdWU1hFbGJlLVdkWmlIdXp6R3lNU09MVzNKVDk2TUlZaHRWNXh0VnpzbEFiaFpGZVFyclpVMGotd3ZRcG54TjVjSzNqWTRkTUNOVVVSUnBrYWfSAYwBQVVfeXFMT0YyVWsySUt6aVRzeGExS2dNN3N0VmtzVHhMT1RIcGllTDBpYmdIOG5oeWlfaVdkMEp2clhjTTlkOHNGSzA1MjZaTUd1S2pvdUdxSWdObU41Z2JqWEZqZldrLURBLWtFc01EejRtdjJTS1pQbXlVQUN6WW9INU92eFJaR3pIMjYwNjluU3Y?oc=5",
+      "published": "Thu, 24 Dec 2026 14:52:16 GMT",
+      "published_iso": "2026-12-24T14:52:16+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics"
     },
@@ -514,15 +514,6 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "100+ best Christmas gifts of 2026: Gift ideas for everyone you love - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpWUQxc1ZjMS1BODZPUGp2S1FkaGw2eUpwcWlKcDc0NHp3RF9oT0VfN0ZoR3ZvX1JKNzZUVW9LU2xDWlg3ZlpWMUFvSUJlOGowUUxVOTdneWxocXBET1JDaXBmRElpQQ?oc=5\" target=\"_blank\">100+ best Christmas gifts of 2026: Gift ideas for everyone you love</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mash",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpWUQxc1ZjMS1BODZPUGp2S1FkaGw2eUpwcWlKcDc0NHp3RF9oT0VfN0ZoR3ZvX1JKNzZUVW9LU2xDWlg3ZlpWMUFvSUJlOGowUUxVOTdneWxocXBET1JDaXBmRElpQQ?oc=5",
-      "published": "Sat, 19 Dec 2026 16:34:43 GMT",
-      "published_iso": "2026-12-19T16:34:43+00:00",
-      "source": "Google News - Audio Wearable Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
       "title": "Sony defeats consumer lawsuit that sought share of Trump tariff refunds - Reuters",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5\" target=",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
@@ -535,17 +526,26 @@
       "title": "Sony Interactive Entertainment and MIT CSAIL bring The Nexus of Games and AI back for a third year - Sony Interactive Entertainment",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUHhGelJKNjJ6LUlSN003NDBrcV9zQ0cxS1JWalJ0MGFMdmNBdjR5aEFnYVNESnduUlJuN2JWN3U1Y3dmMHF0R1FUMUdhVjAyaTRyOWR0MHQ5SEdlbzRGRlpXRFdqQjNjc1lvektadG9qYjNvSFdz?oc=5\" target=\"_blank\">Sony Interactive Entertainment and MIT CSAIL bring The Nexus of Games and AI back for a",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUHhGelJKNjJ6LUlSN003NDBrcV9zQ0cxS1JWalJ0MGFMdmNBdjR5aEFnYVNESnduUlJuN2JWN3U1Y3dmMHF0R1FUMUdhVjAyaTRyOWR0MHQ5SEdlbzRGRlpXRFdqQjNjc1lvektadG9qYjNvSFdz?oc=5",
-      "published": "Mon, 21 Dec 2026 17:45:12 GMT",
-      "published_iso": "2026-12-21T17:45:12+00:00",
+      "published": "Mon, 21 Dec 2026 16:50:56 GMT",
+      "published_iso": "2026-12-21T16:50:56+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Garmin Is Working on Xcel, a New Line of Barbell and Sprint Training Sensors - Garmin Rumors",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTUmttb0JTc2JtZ1ZLOUMyWHVtNDkzRG9KRnpBejJmd1o5SjlyODlSdi1XOTBnVkVyaEl4Z1NsZnVkM2xTU25hZzdfZDZsTUxVblVtbFYtUFdGUExGWjZscmRpSQ?oc=5\" target=\"_blank\">Garmin Is Working on Xcel, a New Line of Barbell and Sprint Training Sensors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTUmttb0JTc2JtZ1ZLOUMyWHVtNDkzRG9KRnpBejJmd1o5SjlyODlSdi1XOTBnVkVyaEl4Z1NsZnVkM2xTU25hZzdfZDZsTUxVblVtbFYtUFdGUExGWjZscmRpSQ?oc=5",
-      "published": "Tue, 22 Dec 2026 12:13:00 GMT",
-      "published_iso": "2026-12-22T12:13:00+00:00",
+      "title": "Sony to receive $500 million in tariff refunds but judge says it won’t have to give any to customers - Fortune",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3JfVURLMHNHNTVjTHdRT0dFd0lCdWtlcU9pa2d2T3N0d1VPMjJiZGVlanlqdTdVWHZmb0NSSUZnMzZhNUhzbG1xNEtvT2gtQzB6NDJ6TVlrWU9hU1UwZGJQb2ZUWlhZR1VObUZJMThLbVp1T1FlSHllVDdmNTVuNTBpUzBuTThRQXNYNmQxV284Sm91RlZ6UE9jbGp2aVZDN2RhQkNCeEI?oc=5\" target=\"_blank\">Sony to receive $500",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3JfVURLMHNHNTVjTHdRT0dFd0lCdWtlcU9pa2d2T3N0d1VPMjJiZGVlanlqdTdVWHZmb0NSSUZnMzZhNUhzbG1xNEtvT2gtQzB6NDJ6TVlrWU9hU1UwZGJQb2ZUWlhZR1VObUZJMThLbVp1T1FlSHllVDdmNTVuNTBpUzBuTThRQXNYNmQxV284Sm91RlZ6UE9jbGp2aVZDN2RhQkNCeEI?oc=5",
+      "published": "Mon, 21 Dec 2026 21:01:00 GMT",
+      "published_iso": "2026-12-21T21:01:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "I tested the $300 Sony WH-1000XM4C headphones for a month. Are they a good deal? - CNN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1GX1FQcnR0eW9EUzdCMG1XM0ZWRkloV2s3RXVRLTZMci0xcHAwc3Z3ckQxZnRjUTBtU2VEUUw1VW8yWGRScXJQalUzemVqVVItT2c3T0JaNkZsaXhvRWh6NDluMlRvRzhHU1M0a210ZlRFd1FJT3VGenlkWQ?oc=5\" target=\"_blank\">I tested the $300 Sony WH-1000XM4C headphones for a month. Are they a good deal?<",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GX1FQcnR0eW9EUzdCMG1XM0ZWRkloV2s3RXVRLTZMci0xcHAwc3Z3ckQxZnRjUTBtU2VEUUw1VW8yWGRScXJQalUzemVqVVItT2c3T0JaNkZsaXhvRWh6NDluMlRvRzhHU1M0a210ZlRFd1FJT3VGenlkWQ?oc=5",
+      "published": "Sun, 20 Dec 2026 16:02:00 GMT",
+      "published_iso": "2026-12-20T16:02:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics"
     },
@@ -559,11 +559,20 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "I tested the $300 Sony WH-1000XM4C headphones for a month. Are they a good deal? - CNN",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1GX1FQcnR0eW9EUzdCMG1XM0ZWRkloV2s3RXVRLTZMci0xcHAwc3Z3ckQxZnRjUTBtU2VEUUw1VW8yWGRScXJQalUzemVqVVItT2c3T0JaNkZsaXhvRWh6NDluMlRvRzhHU1M0a210ZlRFd1FJT3VGenlkWQ?oc=5\" target=\"_blank\">I tested the $300 Sony WH-1000XM4C headphones for a month. Are they a good deal?<",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GX1FQcnR0eW9EUzdCMG1XM0ZWRkloV2s3RXVRLTZMci0xcHAwc3Z3ckQxZnRjUTBtU2VEUUw1VW8yWGRScXJQalUzemVqVVItT2c3T0JaNkZsaXhvRWh6NDluMlRvRzhHU1M0a210ZlRFd1FJT3VGenlkWQ?oc=5",
-      "published": "Sun, 20 Dec 2026 16:02:00 GMT",
-      "published_iso": "2026-12-20T16:02:00+00:00",
+      "title": "Garmin Is Working on Xcel, a New Line of Barbell and Sprint Training Sensors - Garmin Rumors",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTUmttb0JTc2JtZ1ZLOUMyWHVtNDkzRG9KRnpBejJmd1o5SjlyODlSdi1XOTBnVkVyaEl4Z1NsZnVkM2xTU25hZzdfZDZsTUxVblVtbFYtUFdGUExGWjZscmRpSQ?oc=5\" target=\"_blank\">Garmin Is Working on Xcel, a New Line of Barbell and Sprint Training Sensors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTUmttb0JTc2JtZ1ZLOUMyWHVtNDkzRG9KRnpBejJmd1o5SjlyODlSdi1XOTBnVkVyaEl4Z1NsZnVkM2xTU25hZzdfZDZsTUxVblVtbFYtUFdGUExGWjZscmRpSQ?oc=5",
+      "published": "Tue, 22 Dec 2026 12:13:00 GMT",
+      "published_iso": "2026-12-22T12:13:00+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics"
+    },
+    {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products - The Verge",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBpTUtiNHVzVkEtVTVjSVg3Y293RnVaY3hIRUEwR1JUMGpNRXZMcHUxbmkySHN4a1JBWWRKOVpIcGl5LVVpNzdsckxmTVdaNFRGcGFrQ0U2Q0w0Yi1uUU5oTDNDSGppaWpxMkgtREY1Z3g2UQ?oc=5\" target=\"_blank\">The FCC is retroactively banning ‘DJI white-label’ products</a>&nbsp;&nbsp;<font color=\"#6f6f",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpTUtiNHVzVkEtVTVjSVg3Y293RnVaY3hIRUEwR1JUMGpNRXZMcHUxbmkySHN4a1JBWWRKOVpIcGl5LVVpNzdsckxmTVdaNFRGcGFrQ0U2Q0w0Yi1uUU5oTDNDSGppaWpxMkgtREY1Z3g2UQ?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "published_iso": "2026-12-22T08:00:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics"
     },
@@ -595,34 +604,43 @@
       "bucket": "consumer_electronics"
     },
     {
-      "title": "Sony's new $45 dongle makes its lack of USB-C audio even harder to excuse - SoundGuys",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE54NWVNbGlxTjlhWHRSWE0tTnNDaXNBZG1yZkxhZG04VTRVejFFQ2lWZDhFTTNqVDl6aHBlVFRRMkpRYlc1UGJzcjJpUE5FMWpjclZEeDZleVBQcG12c3prclFQQmVvWG9KRkgzMUNGak9qaWg0ZlpR?oc=5\" target=\"_blank\">Sony's new $45 dongle makes its lack of USB-C audio even harder to excuse</a>&nbsp;&nbs",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NWVNbGlxTjlhWHRSWE0tTnNDaXNBZG1yZkxhZG04VTRVejFFQ2lWZDhFTTNqVDl6aHBlVFRRMkpRYlc1UGJzcjJpUE5FMWpjclZEeDZleVBQcG12c3prclFQQmVvWG9KRkgzMUNGak9qaWg0ZlpR?oc=5",
-      "published": "Fri, 18 Dec 2026 09:00:00 GMT",
-      "published_iso": "2026-12-18T09:00:00+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "Bose’s Home Speaker Is Flexible and Convenient, but Lacks Punch - WIRED",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1CZ3dMOVJNRUM4UnJILXU0ZUVLeU02cFJ5cmlSTHNqS04tR1N5N3NodUV6TW1xN25JVDNLa25mamMyc3gyaDdhaVpEczh2cHI3VW1fR1djR3k0V0NPYzBZMFVxQXVUSTdyNVE?oc=5\" target=\"_blank\">Bose’s Home Speaker Is Flexible and Convenient, but Lacks Punch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIR",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CZ3dMOVJNRUM4UnJILXU0ZUVLeU02cFJ5cmlSTHNqS04tR1N5N3NodUV6TW1xN25JVDNLa25mamMyc3gyaDdhaVpEczh2cHI3VW1fR1djR3k0V0NPYzBZMFVxQXVUSTdyNVE?oc=5",
-      "published": "Wed, 23 Dec 2026 10:45:00 GMT",
-      "published_iso": "2026-12-23T10:45:00+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics"
-    },
-    {
-      "title": "The Bose QuietComfort Headphones Are 53% Off Right Now - Lifehacker",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxORzROZlFLNlVOc0VmajZxZjJ2TkVXVno3bVdWd0ZRMHhObEFNLVExSkE3cklBSkdyQzJfTXQ0emM1NlE5N3U0ZG12ZVM4UllKQXFUMlN4aGhCWVVTejNjQi14VmVKQlRJbC1pMDBsSmJlUi1HaThSMjdIWkRkd3VGeDI2d0FOdw?oc=5\" target=\"_blank\">The Bose QuietComfort Headphones Are 53% Off Right Now</a>&nbsp;&",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzROZlFLNlVOc0VmajZxZjJ2TkVXVno3bVdWd0ZRMHhObEFNLVExSkE3cklBSkdyQzJfTXQ0emM1NlE5N3U0ZG12ZVM4UllKQXFUMlN4aGhCWVVTejNjQi14VmVKQlRJbC1pMDBsSmJlUi1HaThSMjdIWkRkd3VGeDI2d0FOdw?oc=5",
-      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "published_iso": "2026-12-21T14:00:00+00:00",
+      "title": "Need A Last-Minute Gift? Beats Powerbeats Pro 2 Hit A Record Low $149 - HotHardware",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZ2NEZzBNSHREVmJrTE1kZkJrUDlKYUFZYVFOUnhYUU5WQi1JRUZXV0Z3ek03aHlGNkJ6dzMyQndJaVc1alFBQjd5LUhwOWpPZk9qOUdtRDRJU1NJam5lNzB2UDlSSnZoaDhEeFIxN1lYcUVrc1JVR0Jn?oc=5\" target=\"_blank\">Need A Last-Minute Gift? Beats Powerbeats Pro 2 Hit A Record Low $149</a>&nbsp;&nbs",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZ2NEZzBNSHREVmJrTE1kZkJrUDlKYUFZYVFOUnhYUU5WQi1JRUZXV0Z3ek03aHlGNkJ6dzMyQndJaVc1alFBQjd5LUhwOWpPZk9qOUdtRDRJU1NJam5lNzB2UDlSSnZoaDhEeFIxN1lYcUVrc1JVR0Jn?oc=5",
+      "published": "Thu, 24 Dec 2026 12:41:00 GMT",
+      "published_iso": "2026-12-24T12:41:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics"
     }
   ],
   "channel_news": [
+    {
+      "title": "2026 was the year of analog activities, and retailers capitalized on the trend",
+      "summary": "Digital fatigue fueled demand for crafts, games, vinyl and cards in 2026. This is how retailers and brands leaned into analog products and activities.",
+      "url": "https://www.modernretail.co/marketing/2026-was-the-year-of-analog-activities-and-retailers-capitalized-on-the-trend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "published": "Thu, 24 Dec 2026 05:00:00 +0000",
+      "published_iso": "2026-12-24T05:00:00+00:00",
+      "source": "Modern Retail",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "Lowe’s breaks into venture capital investing (again)",
+      "summary": "Lowe’s is joining big-box giants Walmart and Home Depot in deploying its own capital venture program, investing in areas like e-commerce, loyalty, customer experience, Pro tools, supply chain and store operations.",
+      "url": "https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "published": "Thu, 24 Dec 2026 05:00:00 +0000",
+      "published_iso": "2026-12-24T05:00:00+00:00",
+      "source": "Modern Retail",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "Brands leverage SMS for targeted holiday flash sales",
+      "summary": "A number of e-commerce brands used targeted SMS flash sales, personalized promos and exclusive perks to boost holiday conversions and loyalty.",
+      "url": "https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "published": "Thu, 24 Dec 2026 05:00:00 +0000",
+      "published_iso": "2026-12-24T05:00:00+00:00",
+      "source": "Modern Retail",
+      "bucket": "channel_news"
+    },
     {
       "title": "Q&A: How returns can shift from a cost center into a revenue opportunity",
       "summary": "Sponsored by Swap Shoppers increasingly consider returns and delivery protection part of the purchase experience, rather than services that come into play after an order arrives. Eighty-two percent of consumers said free returns are a major consideration when making a purchase, according to the 2025 Retail Returns Land",
@@ -683,33 +701,6 @@
       "url": "https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
       "published": "Tue, 22 Dec 2026 05:00:00 +0000",
       "published_iso": "2026-12-22T05:00:00+00:00",
-      "source": "Modern Retail",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
-      "summary": "On Friday, Von Dutch opened a New York City flagship store, the brand's first store in New York. The company has also started to show up at cultural events like Coachella and Stagecoach. Its revenue growth backs up CEO Jack Cheika's vision: In 2024, annual revenue was around $25 million. Now, it's at over $350 million.",
-      "url": "https://www.modernretail.co/operations/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-      "published": "Mon, 21 Dec 2026 05:00:00 +0000",
-      "published_iso": "2026-12-21T05:00:00+00:00",
-      "source": "Modern Retail",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "Why Cheerios is returning to the Super Bowl after 13 years away",
-      "summary": "Brands like General Mills' Cheerios are returning to the Super Bowl after a long hiatus — even as scrutiny grows around sports marketing spend.",
-      "url": "https://www.modernretail.co/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-      "published": "Mon, 21 Dec 2026 05:00:00 +0000",
-      "published_iso": "2026-12-21T05:00:00+00:00",
-      "source": "Modern Retail",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "How Walmart is testing the premium beauty proposition",
-      "summary": "FabFitFun is bringing prestige beauty to Walmart’s shelves—and giving the big-box giant a low-risk way to test luxury demand.",
-      "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-      "published": "Fri, 18 Dec 2026 05:00:00 +0000",
-      "published_iso": "2026-12-18T05:00:00+00:00",
       "source": "Modern Retail",
       "bucket": "channel_news"
     },
@@ -813,47 +804,29 @@
       "bucket": "channel_news"
     },
     {
-      "title": "I Tried 7 Brands of Spaghetti—This Is the Only One I’ll Buy From Now On - Allrecipes",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5uWWYzMVl4Y3IyLUJpdXkydi1faElTUWlhcGNnd044eEhfTE0wa3U4eWpnNng5UTJFd09vNGoyUHpveFhEb28wSkxQSlRrZEdhVFZhMzJWTzMtR1RobDI2QUl0VWpzQTByb1B4cTZITGxCNXFSSmwxZg?oc=5\" target=\"_blank\">I Tried 7 Brands of Spaghetti—This Is the Only One I’ll Buy From Now On</a>&nbsp;&nbs",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uWWYzMVl4Y3IyLUJpdXkydi1faElTUWlhcGNnd044eEhfTE0wa3U4eWpnNng5UTJFd09vNGoyUHpveFhEb28wSkxQSlRrZEdhVFZhMzJWTzMtR1RobDI2QUl0VWpzQTByb1B4cTZITGxCNXFSSmwxZg?oc=5",
-      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
-      "published_iso": "2026-12-19T08:00:00+00:00",
+      "title": "I Tried 15 Store-Bought Mayos—and This Is the Only One I’ll Buy From Now On - Allrecipes",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE43OHBNUzJ0MWR3V0tLSmdVUVlYVzlpSnBXNmJFR3VqVUZyM0Fmd1hkcXZvVU50OGJacDhFLVNjcHl5VXlCdUgxamM3LUFKeG0tZHVvRUFmZWJDRGhUR0VxRWxCSEVrb3dTMWxhSGNDNnplQzBDdk1OUA?oc=5\" target=\"_blank\">I Tried 15 Store-Bought Mayos—and This Is the Only One I’ll Buy From Now On</a>&nbsp;",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43OHBNUzJ0MWR3V0tLSmdVUVlYVzlpSnBXNmJFR3VqVUZyM0Fmd1hkcXZvVU50OGJacDhFLVNjcHl5VXlCdUgxamM3LUFKeG0tZHVvRUFmZWJDRGhUR0VxRWxCSEVrb3dTMWxhSGNDNnplQzBDdk1OUA?oc=5",
+      "published": "Fri, 25 Dec 2026 01:37:54 GMT",
+      "published_iso": "2026-12-25T01:37:54+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
     {
-      "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? - Nasdaq",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWE2dTJ1bGM0dVFEc3lVclR6ZDlBbG9lbmNYNGZfdXdRdUFyX3E5cElYZl9RVVVnMEpBSHFYTlZSZ002RUFocVk3NjZwRnFXMGtYelZVcDBhaC14LVlPUzJKbTBvLWg1Z2R1bEZuV1ViZm5uWXhSSjd1cjAxXzlBRHhKZ0lfcFZyWlRWZTNlTWJjTVNDN2Ytag?oc=5\" target=\"_blank\">Walmart vs. Amazon: Which Retail Stock Of",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWE2dTJ1bGM0dVFEc3lVclR6ZDlBbG9lbmNYNGZfdXdRdUFyX3E5cElYZl9RVVVnMEpBSHFYTlZSZ002RUFocVk3NjZwRnFXMGtYelZVcDBhaC14LVlPUzJKbTBvLWg1Z2R1bEZuV1ViZm5uWXhSSjd1cjAxXzlBRHhKZ0lfcFZyWlRWZTNlTWJjTVNDN2Ytag?oc=5",
-      "published": "Wed, 23 Dec 2026 15:24:00 GMT",
-      "published_iso": "2026-12-23T15:24:00+00:00",
+      "title": "The tech patents that Target, other retailers have pursued to track shopper data - The Business Journals",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOXBRYmxZV3ktemJGREFBZF9JQkRqb0pBdXRNS2NxM21uak42S0ptWXpvUHhXNGsxb1EzVjJweGRRa01MRl8yNFJLSVdISGpHblh1cVpGNUVkdmJ4RFpSbEJ3R0VVNmxQX1hiY2ZFT0tNYTVHWUxnNTZXNjAyMEJhM0JYT29tSENSa0lJMF9RZmpET2Q1Y2JBbHBMdnl4Z2JxVHFGU3dFTzRzWWM?oc=5\" target=\"_blank\">The tech patents",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOXBRYmxZV3ktemJGREFBZF9JQkRqb0pBdXRNS2NxM21uak42S0ptWXpvUHhXNGsxb1EzVjJweGRRa01MRl8yNFJLSVdISGpHblh1cVpGNUVkdmJ4RFpSbEJ3R0VVNmxQX1hiY2ZFT0tNYTVHWUxnNTZXNjAyMEJhM0JYT29tSENSa0lJMF9RZmpET2Q1Y2JBbHBMdnl4Z2JxVHFGU3dFTzRzWWM?oc=5",
+      "published": "Thu, 24 Dec 2026 13:06:00 GMT",
+      "published_iso": "2026-12-24T13:06:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
     {
-      "title": "States look to fine Walmart, Amazon for low-wage workers on Medicaid - Stateline",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0lSNnZ3YmNLNEhWbDFmaUN0SDFjUXY4WkVRVk5waHcxdVVpMXdKNUQtajU1UldFLWV4VEFXZTlTb3dNRXEwWmZOSEQwRldlSmx2c3o4T0lXSVVXU3lOUDFyTUp1UkZTNk1YejVFYkxVcUJnbHdncmJjWVlLNTY5eW9RbWx5M0JyRXkteWJ3MlNPUHFwMjQ4R3FFWlFVSTNmNGVv?oc=5\" target=\"_blank\">States look to fine Walmart",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0lSNnZ3YmNLNEhWbDFmaUN0SDFjUXY4WkVRVk5waHcxdVVpMXdKNUQtajU1UldFLWV4VEFXZTlTb3dNRXEwWmZOSEQwRldlSmx2c3o4T0lXSVVXU3lOUDFyTUp1UkZTNk1YejVFYkxVcUJnbHdncmJjWVlLNTY5eW9RbWx5M0JyRXkteWJ3MlNPUHFwMjQ4R3FFWlFVSTNmNGVv?oc=5",
-      "published": "Thu, 17 Dec 2026 14:46:29 GMT",
-      "published_iso": "2026-12-17T14:46:29+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5\" target=\"_blank\">Amazon versus Walmart – the race for faster delivery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5",
-      "published": "Fri, 18 Dec 2026 00:02:50 GMT",
-      "published_iso": "2026-12-18T00:02:50+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "What retailers are hosting last-minute holiday sales? Here's a full list. - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10UmVkNk9MRXRrdzFNMnpfX01RODZYNVJsT29heFVIbC1VT3NEdTRkOE82R0dGZlhuN2xUNVlhMnFFc0JDQ2FHek5wWU55aFN0SG11YjZzZ0VXcVFSQzVsdmpGNjd5aGM?oc=5\" target=\"_blank\">What retailers are hosting last-minute holiday sales? Here's a full list.</a>&nbsp;&nbsp;<font color=\"#6f6f6",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10UmVkNk9MRXRrdzFNMnpfX01RODZYNVJsT29heFVIbC1VT3NEdTRkOE82R0dGZlhuN2xUNVlhMnFFc0JDQ2FHek5wWU55aFN0SG11YjZzZ0VXcVFSQzVsdmpGNjd5aGM?oc=5",
-      "published": "Thu, 17 Dec 2026 15:00:00 GMT",
-      "published_iso": "2026-12-17T15:00:00+00:00",
+      "title": "Best Buy Customer Visited Retail Outlet To “Kill Time,” And Walked Out With An M4 Max Mac Studio Display Unit With 36GB Unified RAM For Just $750 - Wccftech",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQUE5jSDdqUjFOdDEwdUFrb2szX3hlZVlHdU5xUHJTSEVqTXNCT0NJZjJrMzNtbW45UV9BSWRGQjEteU1YbkNNNVRvWGI0Qndqb3RMVFFFTW9KOE5HSUF4ZXlFdXViYVdtaHFpRjAweFUzcTZyaGRmSzR5TDhwbjBzWjhaY2UwbG_SAYwBQVVfeXFMT3VDTzBaODVuMHREbHlHeVozNWRzdjR1eWJHTDYxZ3hiLXYtSXhpTHFRaHNUa1lIZ28tc2FPWG",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUE5jSDdqUjFOdDEwdUFrb2szX3hlZVlHdU5xUHJTSEVqTXNCT0NJZjJrMzNtbW45UV9BSWRGQjEteU1YbkNNNVRvWGI0Qndqb3RMVFFFTW9KOE5HSUF4ZXlFdXViYVdtaHFpRjAweFUzcTZyaGRmSzR5TDhwbjBzWjhaY2UwbG_SAYwBQVVfeXFMT3VDTzBaODVuMHREbHlHeVozNWRzdjR1eWJHTDYxZ3hiLXYtSXhpTHFRaHNUa1lIZ28tc2FPWGFsTjVnY1E3aGh0d0lnSVVGQ3dZeTZDWGZWc1lCdnlzWnpHUlZpU0x2MVVsS2JLM2RSTnUzU2hGcXZKT3VOZ0JzOHVoTlVEXzJJSlZwdVo?oc=5",
+      "published": "Thu, 24 Dec 2026 20:29:47 GMT",
+      "published_iso": "2026-12-24T20:29:47+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -867,20 +840,20 @@
       "bucket": "channel_news"
     },
     {
+      "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0R4S2RvcXhqRDBpODVBWmdUbW9VeGNHWGFIREZJbVVBbW9NeFFQY2l1MjQzRUVWYXRzbTlOUkNFbTFKM2NNZ0J3WnV2Ri10VEsyNDRCNEtqbUJfNDJ4cDhUbHE3bktiTGV6RVBQcEhGQWpOT1psQ2c4YTZ2VkFadlpuZndWeGJuMnJLZ3NCc0stZUNMNHc4YnRHYlROZUlEWkNzM0dQZ3p2VC1YN1lvd05fZzMxdG9XLUN2SjZR?oc=5\" target=",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0R4S2RvcXhqRDBpODVBWmdUbW9VeGNHWGFIREZJbVVBbW9NeFFQY2l1MjQzRUVWYXRzbTlOUkNFbTFKM2NNZ0J3WnV2Ri10VEsyNDRCNEtqbUJfNDJ4cDhUbHE3bktiTGV6RVBQcEhGQWpOT1psQ2c4YTZ2VkFadlpuZndWeGJuMnJLZ3NCc0stZUNMNHc4YnRHYlROZUlEWkNzM0dQZ3p2VC1YN1lvd05fZzMxdG9XLUN2SjZR?oc=5",
+      "published": "Wed, 23 Dec 2026 15:24:00 GMT",
+      "published_iso": "2026-12-23T15:24:00+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news"
+    },
+    {
       "title": "This Is The Best Grocery Store For Online Delivery, According To A New Report - Sporked",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMm16ZTB5aExTRnUwaTdBUTFRZEtmcnJzQ0RUTnRsMUIxQ2toR3pFZTNPblVUbEpsV1F3S21feTBUVy1oSDdLalZTZjNhYkR5ZmJFTzVodVVpVmtySEhtY3FUNWw5aHhxNURmbGpFdVlFZE9PM2RyWGhMYlZPMFV5RWpta0dLeVFGcXhNbFJxX2RBRkx4TTU5VE0wRjhDdHRkMTVlRUlibkg?oc=5\" target=\"_blank\">This Is The Best Gro",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMm16ZTB5aExTRnUwaTdBUTFRZEtmcnJzQ0RUTnRsMUIxQ2toR3pFZTNPblVUbEpsV1F3S21feTBUVy1oSDdLalZTZjNhYkR5ZmJFTzVodVVpVmtySEhtY3FUNWw5aHhxNURmbGpFdVlFZE9PM2RyWGhMYlZPMFV5RWpta0dLeVFGcXhNbFJxX2RBRkx4TTU5VE0wRjhDdHRkMTVlRUlibkg?oc=5",
       "published": "Sat, 19 Dec 2026 20:41:38 GMT",
       "published_iso": "2026-12-19T20:41:38+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? - Zacks Investment Research",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYy1DdVNydmpKb0RiNEMyZEJtLXF1ZGRYektYQm9raTlnQ2lCQkZvYjNRSGNRUi1mamdyeEJQNjFqRkFOVlFqbW9zVEZzanV5b3hQVGh3aWx3RXBQRzh0UTYwazNlWDMwQTUzTEZ3THp6S3BLREVMSmZSVXhwemdMTHJfbjVzamZMWVpYYzgxRlNUVjY4clZkc3hoMG0xUHB1RnpCdXVoUmFNUQ?oc=5\" target=\"_blank\">Walmart vs. Amazo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYy1DdVNydmpKb0RiNEMyZEJtLXF1ZGRYektYQm9raTlnQ2lCQkZvYjNRSGNRUi1mamdyeEJQNjFqRkFOVlFqbW9zVEZzanV5b3hQVGh3aWx3RXBQRzh0UTYwazNlWDMwQTUzTEZ3THp6S3BLREVMSmZSVXhwemdMTHJfbjVzamZMWVpYYzgxRlNUVjY4clZkc3hoMG0xUHB1RnpCdXVoUmFNUQ?oc=5",
-      "published": "Wed, 23 Dec 2026 15:39:13 GMT",
-      "published_iso": "2026-12-23T15:39:13+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -894,11 +867,29 @@
       "bucket": "channel_news"
     },
     {
-      "title": "Amazon Opens Its Storefront to Outside AI Agents - PYMNTS.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-      "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-      "published_iso": "2026-12-21T21:37:33+00:00",
+      "title": "What's open on Christmas Day 2026? And what's closed? What to know about pharmacies, grocery stores and more - ABC7 Los Angeles",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDhGVEwwUzU2T3lpY2FWWXhnVGlfc29CM0FTTWQ2TVV5Ukw4eFJzRHdqSk5XeDY1ZDBKeEJUMkpEbzRHb3VlbWpGOXB4SHIyekFFdEU2a1h6Z0RtUndLS0FGQmlUNm1QSWN3cmZjNV84Znc4cTNhc1FZTWFEZnBBckM5OWFYRFdueVd1UFRxLWg4YU5pTm52MVVlU1FFTEJRYTBmSkYwU1d4R1dQWGfSAbMBQVVfeXFMT0FkY0ljTmhZTXBMczFZVU",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDhGVEwwUzU2T3lpY2FWWXhnVGlfc29CM0FTTWQ2TVV5Ukw4eFJzRHdqSk5XeDY1ZDBKeEJUMkpEbzRHb3VlbWpGOXB4SHIyekFFdEU2a1h6Z0RtUndLS0FGQmlUNm1QSWN3cmZjNV84Znc4cTNhc1FZTWFEZnBBckM5OWFYRFdueVd1UFRxLWg4YU5pTm52MVVlU1FFTEJRYTBmSkYwU1d4R1dQWGfSAbMBQVVfeXFMT0FkY0ljTmhZTXBMczFZVURPOGc4UWl6WDJuMkZXa1g5dEM3R2pCZ3ZZUXI3UVhnRThuVnhvdjhrWTYyWTIwVWVlN3R3U3RMUXc0WmQxZjlfSWpqTnNELXAxc0x0NVJfOGo1QkVjd2VrRDg2TUNWU1ptU2c4ZXM2cGh6RU1ydHpTTmctS3h4NTF3Qnp3cWpwLVQwTGtIY21PVWt0eENCMkRaZGxvMnJ2NlVDWTg?oc=5",
+      "published": "Wed, 23 Dec 2026 16:49:52 GMT",
+      "published_iso": "2026-12-23T16:49:52+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "Peak Amazon? The Retail Giant Sets a Record as Its Growth Cools - PYMNTS.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVhUT3h2SFBsUkpIWHZJdlRmSWNLWTNLUHFhZ3BjSjRZQjk1U1FrMTJZSWNaVHlZTkpWUFpTejBodEhCNXlaUkpjcHR5THFNNmdCZ3NiQTA4S08yX19VTnVqbWlGRnlOUFd3OHZFZFN1ODJYSkU4UmhfcUVvWnVqRkVpaTctRTZGOTVkVkJ3UFppUDhuR01mWktMTDdTZmZO?oc=5\" target=\"_blank\">Peak Amazon? The Retail Giant S",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVhUT3h2SFBsUkpIWHZJdlRmSWNLWTNLUHFhZ3BjSjRZQjk1U1FrMTJZSWNaVHlZTkpWUFpTejBodEhCNXlaUkpjcHR5THFNNmdCZ3NiQTA4S08yX19VTnVqbWlGRnlOUFd3OHZFZFN1ODJYSkU4UmhfcUVvWnVqRkVpaTctRTZGOTVkVkJ3UFppUDhuR01mWktMTDdTZmZO?oc=5",
+      "published": "Fri, 18 Dec 2026 09:07:20 GMT",
+      "published_iso": "2026-12-18T09:07:20+00:00",
+      "source": "Google News - Retail Platforms",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks and more. - CBS News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE96cXRaeUNRZEpGampmZTdjZkxOMmlDWFJkWkpXRjZrMmxRd3N2UFJyVURpYWUya1oya0J2RzlxbFhERlB5ZFRuNU16R2VYaEZ4ZnhfOUcxeE96Zkh2MmVGOHlPbHdOdEpjSVYxaGxudkFmUmtx?oc=5\" target=\"_blank\">What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96cXRaeUNRZEpGampmZTdjZkxOMmlDWFJkWkpXRjZrMmxRd3N2UFJyVURpYWUya1oya0J2RzlxbFhERlB5ZFRuNU16R2VYaEZ4ZnhfOUcxeE96Zkh2MmVGOHlPbHdOdEpjSVYxaGxudkFmUmtx?oc=5",
+      "published": "Thu, 24 Dec 2026 10:00:00 GMT",
+      "published_iso": "2026-12-24T10:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news"
     },
@@ -912,6 +903,15 @@
       "bucket": "channel_news"
     },
     {
+      "title": "Best Wireless Earbuds of 2026 - Ultimate LIST - Audiophile ON",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9NLU0yb2k2Q1dYNnBoeXRmUmt0U2Q2LXlpWUphOG1JYW5ZUU9HMExWaU05LVROa0dfUlRUdUNPX0xzT0pWaHFhNFpGaGRma2FUekhPSmlpMGpEdEd3RXl2XzEwcTRHSWRzODF3ak9zVVd5Snl5YXFnYUVB?oc=5\" target=\"_blank\">Best Wireless Earbuds of 2026 - Ultimate LIST</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NLU0yb2k2Q1dYNnBoeXRmUmt0U2Q2LXlpWUphOG1JYW5ZUU9HMExWaU05LVROa0dfUlRUdUNPX0xzT0pWaHFhNFpGaGRma2FUekhPSmlpMGpEdEd3RXl2XzEwcTRHSWRzODF3ak9zVVd5Snl5YXFnYUVB?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "published_iso": "2026-12-22T08:00:00+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news"
+    },
+    {
       "title": "The Beats Studio Pro headphones are 56% off at Best Buy but the deal won’t last long - MassLive",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2tyNi1NX1hmUVUzY3d0M0p4dlVkVy1raTJsTm53d0FaU3dqOXUwdzd3Q2NVajFZelczZTYxd2pja25jVmxjSnUta3VLRVl2QnVlTkwzd1JKa2xCTUlmNTNOWlVDakxIOEpWZVZYSDZFc1FZQ1FwcktoMWplSDRhZTAzX0tBUVNLTjYyTzJUQzFqNGQyU3YwNHEzc3BHTEdnbUtyNS1DUThUamtfclVhdGdmT0NxanUtVk5xMjNhT01udVRwUW5nV2",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2tyNi1NX1hmUVUzY3d0M0p4dlVkVy1raTJsTm53d0FaU3dqOXUwdzd3Q2NVajFZelczZTYxd2pja25jVmxjSnUta3VLRVl2QnVlTkwzd1JKa2xCTUlmNTNOWlVDakxIOEpWZVZYSDZFc1FZQ1FwcktoMWplSDRhZTAzX0tBUVNLTjYyTzJUQzFqNGQyU3YwNHEzc3BHTEdnbUtyNS1DUThUamtfclVhdGdmT0NxanUtVk5xMjNhT01udVRwUW5nV2dZaVJJbms0?oc=5",
@@ -921,11 +921,11 @@
       "bucket": "channel_news"
     },
     {
-      "title": "Best headphones under $50 for 2026 - Audiophile ON",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9HaDh3VlNOSU53c1VlaWhxMFRWNzFhOVVxbzZiZ3BTelNmeXJXOEtpMTZQeHpyelNPX2tOaUtJZERNRU11NGh4Sks2OXVmQ3A0c3NCR3FOclpOOVFkcWVHN1lOTHlrc1JnSFE?oc=5\" target=\"_blank\">Best headphones under $50 for 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Audiophile ON</font>",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HaDh3VlNOSU53c1VlaWhxMFRWNzFhOVVxbzZiZ3BTelNmeXJXOEtpMTZQeHpyelNPX2tOaUtJZERNRU11NGh4Sks2OXVmQ3A0c3NCR3FOclpOOVFkcWVHN1lOTHlrc1JnSFE?oc=5",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "published_iso": "2026-12-21T08:00:00+00:00",
+      "title": "8 best headphones of 2026, tested by our team of experts - Mashable",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVaEpXcklkSTVGLW40QzJ1MFh3YmJtMnVNVjdTUEdqcDhlNjRVUVdGZ0xVaHAyWS1lSWpzSkI5QmlWbkltSUZvZDZsanpaYS16UGNZcWtaemtRdW9Bc2Q5LVFFcVVuSFk?oc=5\" target=\"_blank\">8 best headphones of 2026, tested by our team of experts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVaEpXcklkSTVGLW40QzJ1MFh3YmJtMnVNVjdTUEdqcDhlNjRVUVdGZ0xVaHAyWS1lSWpzSkI5QmlWbkltSUZvZDZsanpaYS16UGNZcWtaemtRdW9Bc2Q5LVFFcVVuSFk?oc=5",
+      "published": "Wed, 23 Dec 2026 10:02:09 GMT",
+      "published_iso": "2026-12-23T10:02:09+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news"
     },
@@ -939,20 +939,11 @@
       "bucket": "channel_news"
     },
     {
-      "title": "The Only ANC Headphones Worth Buying in 2026 - Mark Ellis Reviews",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1yN2kwMmNadW1McUZaQXUtVHYwZGNMM092b2RxemdIdUpYZTBhcmRVM1pRZFdrTklHckJkUXB6QW9iVlNvVlk3bmZlT3J0Y2ppQU9lYXo5cWd0Mm9WU2dfcWlkaXVyZDM0RXpJdzR1LUY2YW1wY1E?oc=5\" target=\"_blank\">The Only ANC Headphones Worth Buying in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mark E",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yN2kwMmNadW1McUZaQXUtVHYwZGNMM092b2RxemdIdUpYZTBhcmRVM1pRZFdrTklHckJkUXB6QW9iVlNvVlk3bmZlT3J0Y2ppQU9lYXo5cWd0Mm9WU2dfcWlkaXVyZDM0RXpJdzR1LUY2YW1wY1E?oc=5",
-      "published": "Fri, 18 Dec 2026 18:29:34 GMT",
-      "published_iso": "2026-12-18T18:29:34+00:00",
-      "source": "Google News - US Retail Audio",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "The Best New Noise-Canceling Headphones of 2026 (Updated) - Gear Patrol",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFN5cnZMTVRsQ1M0eTA3b1p0eUwxYm43TjVSdnBEWFA1eDlrMUllRU9ReVdhaW1SZnpweWJqME5ab2lWdTBkU2VrcU5naDhFWGoweUJDc09IUEZUSmRNMVQ5amVaOE1RTU0tWUtBelhFN2NlMVJ6SWNoLTI1QzlVUnVUeFdqVUtyRlB4cHZaZ1RnUzN4?oc=5\" target=\"_blank\">The Best New Noise-Canceling Headphones of 2026",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFN5cnZMTVRsQ1M0eTA3b1p0eUwxYm43TjVSdnBEWFA1eDlrMUllRU9ReVdhaW1SZnpweWJqME5ab2lWdTBkU2VrcU5naDhFWGoweUJDc09IUEZUSmRNMVQ5amVaOE1RTU0tWUtBelhFN2NlMVJ6SWNoLTI1QzlVUnVUeFdqVUtyRlB4cHZaZ1RnUzN4?oc=5",
-      "published": "Thu, 17 Dec 2026 14:59:51 GMT",
-      "published_iso": "2026-12-17T14:59:51+00:00",
+      "title": "Best Buy Canada's Boxing Day sale is here: Score $430 earbuds for $100, $700 off a TV, plus more deals on Garmin smartwatches, HP laptops and more hot tech - Yahoo Lifestyle Canada",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQTnFYYUdGZU1TdGNSTnpVV1ZMQk12ckhvR01fMjlUNmpWZEFaYXplcVRmTUI5c0l1bG5HbTlBVi1QRW1KYjBYVThZai16VUR2Y21NOHRIMk1QRUZ5TzNjNmJGcV9fMWFYVnB5R1Mwb0h6dXRNaFU3ZXpJbWdKdlQzaHZZSUJXNXNFRjJwRTEtZmdEYlBZUG9zMmJHVUxjU3NEZW9RM21nd2ttUllDWXpGS0JnWVpXdDA5X19GbUFwVUdWak9wWmJiRl",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTnFYYUdGZU1TdGNSTnpVV1ZMQk12ckhvR01fMjlUNmpWZEFaYXplcVRmTUI5c0l1bG5HbTlBVi1QRW1KYjBYVThZai16VUR2Y21NOHRIMk1QRUZ5TzNjNmJGcV9fMWFYVnB5R1Mwb0h6dXRNaFU3ZXpJbWdKdlQzaHZZSUJXNXNFRjJwRTEtZmdEYlBZUG9zMmJHVUxjU3NEZW9RM21nd2ttUllDWXpGS0JnWVpXdDA5X19GbUFwVUdWak9wWmJiRlVFM1YwWmJjZlVaUV94Q0FvVGtsbHNGOTh4T2JOeEJrM3ZpWmNYSUtqVHcyc2dwbDJZYUUtQVAyaEpQX1pxV05waVVVZHVJR1czZ2ZGVndV?oc=5",
+      "published": "Thu, 24 Dec 2026 23:02:00 GMT",
+      "published_iso": "2026-12-24T23:02:00+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news"
     },
@@ -966,38 +957,20 @@
       "bucket": "channel_news"
     },
     {
+      "title": "The 4 Best Gaming Headsets | Reviews by Wirecutter - The New York Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9kOW94dFV5QXVtZnN5MDVwMVU1NFpuZkJfM3RBX0VJcXZVd192VVlZaHJyT1cybWtvLVlsMThzR3JrM3dXSVhIV3FGWG1fVjdZcU45V1R2T0JkMnpiVVRRMFUyZG5ibnNWMWdVS0NyNEE?oc=5\" target=\"_blank\">The 4 Best Gaming Headsets | Reviews by Wirecutter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kOW94dFV5QXVtZnN5MDVwMVU1NFpuZkJfM3RBX0VJcXZVd192VVlZaHJyT1cybWtvLVlsMThzR3JrM3dXSVhIV3FGWG1fVjdZcU45V1R2T0JkMnpiVVRRMFUyZG5ibnNWMWdVS0NyNEE?oc=5",
+      "published": "Tue, 22 Dec 2026 17:39:18 GMT",
+      "published_iso": "2026-12-22T17:39:18+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news"
+    },
+    {
       "title": "Getting a Head Start on New Year's Resolutions? Our Favorite Gym Headphones Are $100 Off - Rolling Stone",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVlJX2pjSU5pYjhCTTNHMVpzYUhlUldRQUp2RE80WEwtUXlBOUZvV0w5cmNId0dGTnhCVHVoY1FETUNrVDJWaW9VTzN1TXQzb2sxT3dmLVhFQWZPNTRUZG1LNGI0X0pZRXNDWEFDc0dDRVY1T2NLSTNXWjEyekdlXzB1UlRVR2swSENxUWtSRXpyeDNwb2tLVkJ2OElLTEVOeVp3U0F3?oc=5\" target=\"_blank\">Getting a Head Start on",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVlJX2pjSU5pYjhCTTNHMVpzYUhlUldRQUp2RE80WEwtUXlBOUZvV0w5cmNId0dGTnhCVHVoY1FETUNrVDJWaW9VTzN1TXQzb2sxT3dmLVhFQWZPNTRUZG1LNGI0X0pZRXNDWEFDc0dDRVY1T2NLSTNXWjEyekdlXzB1UlRVR2swSENxUWtSRXpyeDNwb2tLVkJ2OElLTEVOeVp3U0F3?oc=5",
       "published": "Sat, 19 Dec 2026 00:11:48 GMT",
       "published_iso": "2026-12-19T00:11:48+00:00",
-      "source": "Google News - US Retail Audio",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "Best earbud deal: Save 34% on a pair of Bose QuietComfort Earbuds at Amazon - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5PUGNwWkluYWtBaHBWeGJZUlZ1cjF5UEhDVkVETnFCNU5BRHh5Vk44SWhnbVlVT2Vsc2RXTDZOaGtXRGxZeC1BdzRkRVcyZ045X1V6ZE9JNGRRQWI2dTQ0NElRYVY1WncyVWhIZjFtV3g?oc=5\" target=\"_blank\">Best earbud deal: Save 34% on a pair of Bose QuietComfort Earbuds at Amazon</a>&nbsp;&nbsp;<font",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PUGNwWkluYWtBaHBWeGJZUlZ1cjF5UEhDVkVETnFCNU5BRHh5Vk44SWhnbVlVT2Vsc2RXTDZOaGtXRGxZeC1BdzRkRVcyZ045X1V6ZE9JNGRRQWI2dTQ0NElRYVY1WncyVWhIZjFtV3g?oc=5",
-      "published": "Wed, 23 Dec 2026 16:49:47 GMT",
-      "published_iso": "2026-12-23T16:49:47+00:00",
-      "source": "Google News - US Retail Audio",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "3 headphones you should buy instead of the Beats 360 - SoundGuys",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE8wXzRONmRxbS1qRDRLTlpWMlhLTHNmcWxrZGFuRi16QV9FbTIxNTVOUmt1OGJhWEtLV0pwdFhBQ05FSkMwQWx3RDRDMUExcHlKRnkzYndCMkM4WFdWMlUxVHpvMEw0OFRzZFFWZFV3?oc=5\" target=\"_blank\">3 headphones you should buy instead of the Beats 360</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SoundGuys",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wXzRONmRxbS1qRDRLTlpWMlhLTHNmcWxrZGFuRi16QV9FbTIxNTVOUmt1OGJhWEtLV0pwdFhBQ05FSkMwQWx3RDRDMUExcHlKRnkzYndCMkM4WFdWMlUxVHpvMEw0OFRzZFFWZFV3?oc=5",
-      "published": "Thu, 17 Dec 2026 10:00:00 GMT",
-      "published_iso": "2026-12-17T10:00:00+00:00",
-      "source": "Google News - US Retail Audio",
-      "bucket": "channel_news"
-    },
-    {
-      "title": "Nothing Ear (3a) are insanely good earbuds at just $69.99 right now - 9to5Google",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2FKRy0tbGM4WS1UOEY4NTM2MzdjZU9zdzhwN1ZQNFY5eHpqMXRzTkZkQmlVUWRuNlZlYzBpU2lBWnBpbGhGWlN3WFVEc25fN1F4RHBDSmFSNGZZR2NVU0J6V0dvZzFVVTZHelBtYVN5bDI3RTBSMHFYRTRpeHl3Mk01OEJub2M4UE40YWFVdnl5WDZUSzQ1N3NlZWRhTVVC?oc=5\" target=\"_blank\">Nothing Ear (3a) are insanely g",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2FKRy0tbGM4WS1UOEY4NTM2MzdjZU9zdzhwN1ZQNFY5eHpqMXRzTkZkQmlVUWRuNlZlYzBpU2lBWnBpbGhGWlN3WFVEc25fN1F4RHBDSmFSNGZZR2NVU0J6V0dvZzFVVTZHelBtYVN5bDI3RTBSMHFYRTRpeHl3Mk01OEJub2M4UE40YWFVdnl5WDZUSzQ1N3NlZWRhTVVC?oc=5",
-      "published": "Thu, 17 Dec 2026 10:27:00 GMT",
-      "published_iso": "2026-12-17T10:27:00+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news"
     },
@@ -1011,14 +984,32 @@
       "bucket": "channel_news"
     },
     {
-      "title": "The 25 Best Audiophile Headphones Of 2026 - Ultimate List - Audiophile ON",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1DcXI0N3ZaNXp6dE84V1VXd1lBWnAtcjdUNk8wa2VZV01Mb3pWMnBrZUVLTmJYclN4Y2R1ZDhSR1JQVDQzblowVGZoTG0yN1JJUTI4S0I2SFZWR1kyeERQOHg3c0RCUG1qQzhhWFN6NUk?oc=5\" target=\"_blank\">The 25 Best Audiophile Headphones Of 2026 - Ultimate List</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">A",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DcXI0N3ZaNXp6dE84V1VXd1lBWnAtcjdUNk8wa2VZV01Mb3pWMnBrZUVLTmJYclN4Y2R1ZDhSR1JQVDQzblowVGZoTG0yN1JJUTI4S0I2SFZWR1kyeERQOHg3c0RCUG1qQzhhWFN6NUk?oc=5",
+      "title": "Best headphones under $50 for 2026 - Audiophile ON",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9HaDh3VlNOSU53c1VlaWhxMFRWNzFhOVVxbzZiZ3BTelNmeXJXOEtpMTZQeHpyelNPX2tOaUtJZERNRU11NGh4Sks2OXVmQ3A0c3NCR3FOclpOOVFkcWVHN1lOTHlrc1JnSFE?oc=5\" target=\"_blank\">Best headphones under $50 for 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Audiophile ON</font>",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HaDh3VlNOSU53c1VlaWhxMFRWNzFhOVVxbzZiZ3BTelNmeXJXOEtpMTZQeHpyelNPX2tOaUtJZERNRU11NGh4Sks2OXVmQ3A0c3NCR3FOclpOOVFkcWVHN1lOTHlrc1JnSFE?oc=5",
       "published": "Mon, 21 Dec 2026 08:00:00 GMT",
       "published_iso": "2026-12-21T08:00:00+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news"
+    },
+    {
+      "title": "I've tested lots of open earbuds, and Samsung's Galaxy Buds On are among the best... with one caveat - Android Central",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVZQTTJYNGNNdm1jNmJzOXhuN3ZZdjhjOWZVS0RFZHE0NXQyNzJ4Z1BsNGtJLWJfQnViR0hxVlUtaHh4TWoxbEFTd2JoZVJYdmVUR1lwYVdaVEFxcktBNWs5TGNMVFRHc2h3RzJsT29relVnRDk5aHRiWm50OHhFWk1uTUg4YU0?oc=5\" target=\"_blank\">I've tested lots of open earbuds, and Samsung's Galaxy Buds On a",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVZQTTJYNGNNdm1jNmJzOXhuN3ZZdjhjOWZVS0RFZHE0NXQyNzJ4Z1BsNGtJLWJfQnViR0hxVlUtaHh4TWoxbEFTd2JoZVJYdmVUR1lwYVdaVEFxcktBNWs5TGNMVFRHc2h3RzJsT29relVnRDk5aHRiWm50OHhFWk1uTUg4YU0?oc=5",
+      "published": "Wed, 23 Dec 2026 13:17:19 GMT",
+      "published_iso": "2026-12-23T13:17:19+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news"
+    },
+    {
+      "title": "Best earbud deal: Save 34% on a pair of Bose QuietComfort Earbuds at Amazon - Mashable",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5PUGNwWkluYWtBaHBWeGJZUlZ1cjF5UEhDVkVETnFCNU5BRHh5Vk44SWhnbVlVT2Vsc2RXTDZOaGtXRGxZeC1BdzRkRVcyZ045X1V6ZE9JNGRRQWI2dTQ0NElRYVY1WncyVWhIZjFtV3g?oc=5\" target=\"_blank\">Best earbud deal: Save 34% on a pair of Bose QuietComfort Earbuds at Amazon</a>&nbsp;&nbsp;<font",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PUGNwWkluYWtBaHBWeGJZUlZ1cjF5UEhDVkVETnFCNU5BRHh5Vk44SWhnbVlVT2Vsc2RXTDZOaGtXRGxZeC1BdzRkRVcyZ045X1V6ZE9JNGRRQWI2dTQ0NElRYVY1WncyVWhIZjFtV3g?oc=5",
+      "published": "Wed, 23 Dec 2026 16:49:47 GMT",
+      "published_iso": "2026-12-23T16:49:47+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news"
     }
   ],
-  "fetched_at": 1798081985
+  "fetched_at": 1798165448
 }

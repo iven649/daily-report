@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 10:01:19 CST",
+  "generated_at": "2026-12-28 10:50:16 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -709,7 +709,7 @@
     "published_iso": "2026-12-23T15:24:00+00:00",
     "source": "Google News - Retail Platforms",
     "bucket": "channel_news",
-    "hours_since_published": 106.6,
+    "hours_since_published": 107.4,
     "freshness_label": "近7天",
     "monitor_hits": {
       "brands": [],
@@ -741,7 +741,7 @@
       "published_iso": "2026-12-23T15:24:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 106.6,
+      "hours_since_published": 107.4,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -771,7 +771,7 @@
       "published_iso": "2026-12-22T12:53:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 133.1,
+      "hours_since_published": 134.0,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -800,7 +800,7 @@
       "published_iso": "2026-12-25T09:12:01+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 64.8,
+      "hours_since_published": 65.6,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -824,6 +824,129 @@
   ],
   "consumer_electronics": [
     {
+      "title": "Bose Sport Open Earbuds Review - Trusted Reviews",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trusted Reviews</font>",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
+      "published": "Sat, 26 Dec 2026 12:00:00 GMT",
+      "published_iso": "2026-12-26T12:00:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 38.8,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [
+          "Bose"
+        ],
+        "channels": [],
+        "categories": [
+          "open-ear",
+          "earbuds"
+        ]
+      },
+      "_score": 278,
+      "display_title": "Bose Sport Open Earbuds Review...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "Best Wireless Headphones 2027: Sony, Apple, Focal and more, tested by our experts - Trusted Reviews",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE56TUUtM2V2RWQ3WU1PUjNkdTEtcl92VTBidFhWbnpNbVNka3BoOEMwRnlBMDRXTGNRVHZlX0NJX0lmbGJxajg4RmFpdHNyQUJYUTRQanViSWdXWVpkM2NQRHc3VW9ETVoyWGU3Rjc3SlZndnJCM0E4?oc=5\" target=\"_blank\">Best Wireless Headphones 2027: Sony, Apple, Focal and more, tested by our experts</a>&n",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56TUUtM2V2RWQ3WU1PUjNkdTEtcl92VTBidFhWbnpNbVNka3BoOEMwRnlBMDRXTGNRVHZlX0NJX0lmbGJxajg4RmFpdHNyQUJYUTRQanViSWdXWVpkM2NQRHc3VW9ETVoyWGU3Rjc3SlZndnJCM0E4?oc=5",
+      "published": "Wed, 23 Dec 2026 12:23:01 GMT",
+      "published_iso": "2026-12-23T12:23:01+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 110.5,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [
+          "Sony"
+        ],
+        "channels": [],
+        "categories": [
+          "headphone"
+        ]
+      },
+      "_score": 255,
+      "display_title": "Best Wireless Headphones 2027: Sony...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Name - DroneXL",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTBzdDJjQzFOYmRidEpXOV9wV05rTlV5Mkc0U1lXS05TT1pVcklQVkxFSlhERDRHdU9RVldTSV9Pb0xIU18xNVNfeWFiemFjYk5BNVRrV1RpNzRJR3BxeHVlTnk5R0xzVUVDdm1MNC1RelFPdExQWjVwQmVOQ1BPRGNMaktyUQ?oc=5\" target=\"_blank\">DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Na",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTBzdDJjQzFOYmRidEpXOV9wV05rTlV5Mkc0U1lXS05TT1pVcklQVkxFSlhERDRHdU9RVldTSV9Pb0xIU18xNVNfeWFiemFjYk5BNVRrV1RpNzRJR3BxeHVlTnk5R0xzVUVDdm1MNC1RelFPdExQWjVwQmVOQ1BPRGNMaktyUQ?oc=5",
+      "published": "Fri, 25 Dec 2026 18:27:00 GMT",
+      "published_iso": "2026-12-25T18:27:00+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 56.4,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [
+          "DJI"
+        ],
+        "channels": [],
+        "categories": [
+          "wearable"
+        ]
+      },
+      "_score": 242,
+      "display_title": "DJI Teases a Wearable Osmo With a 150°...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴",
+        "🚁 无人机影像"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "DJI相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "DJI Teases Wearable Osmo Camera for January 7 Launch - TechnoSports Media Group",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFAwSHlfcGV1QVltbkR6dWR0VEVrTzh0Zzc3YjZDUnNIaVp5dURwVm5oaENmNkl5eWhOM1hycFNsOFdUYzRkZVhQSDFCWmxqc1h2emdGdHliREdITWpMVk11N3hVSjA5Mkx3VW4wTENJTlNBYkItY3FaQw?oc=5\" target=\"_blank\">DJI Teases Wearable Osmo Camera for January 7 Launch</a>&nbsp;&nbsp;<font color=\"#6f6",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwSHlfcGV1QVltbkR6dWR0VEVrTzh0Zzc3YjZDUnNIaVp5dURwVm5oaENmNkl5eWhOM1hycFNsOFdUYzRkZVhQSDFCWmxqc1h2emdGdHliREdITWpMVk11N3hVSjA5Mkx3VW4wTENJTlNBYkItY3FaQw?oc=5",
+      "published": "Sun, 27 Dec 2026 15:00:19 GMT",
+      "published_iso": "2026-12-27T15:00:19+00:00",
+      "source": "Google News - Audio Wearable Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 11.8,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [
+          "DJI"
+        ],
+        "channels": [],
+        "categories": [
+          "wearable"
+        ]
+      },
+      "_score": 237,
+      "display_title": "DJI Teases Wearable Osmo Camera for...",
+      "tags": [
+        "🎧 耳机音频",
+        "🏃 运动穿戴",
+        "🚁 无人机影像"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "DJI相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
       "title": "Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C: My pick - SoundGuys",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5\" target=\"_blank\">Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5",
@@ -831,7 +954,7 @@
       "published_iso": "2026-12-22T10:00:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 136.0,
+      "hours_since_published": 136.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -859,7 +982,7 @@
       "published_iso": "2026-12-21T21:16:31+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 148.7,
+      "hours_since_published": 149.6,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -879,114 +1002,6 @@
       "importance": "高",
       "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "FCC Bans Imports And Sales Of 'Rebranded' DJI Drones And Cameras - Engadget",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXc3ZVRURl9xM3RNZzJwQ2lNWmM1dWxVdl83ZGRIR1lFNnMzSFRjNDZDZjU3NTRqOXZSUjhPSHN0ZjhiWXBXTWluN1JOSl9QOGFiczkyMnc5Q25GTmVDZkpZdFFKVk5IaVpnY19Bc0Q0UnN6bGdoVF9LTUs3Y0JpcFRsZHQ3cjBVTnFya3NRdXpMOUplMVV4X0VMSm4?oc=5\" target=\"_blank\">FCC Bans Imports And Sales Of 'Rebra",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXc3ZVRURl9xM3RNZzJwQ2lNWmM1dWxVdl83ZGRIR1lFNnMzSFRjNDZDZjU3NTRqOXZSUjhPSHN0ZjhiWXBXTWluN1JOSl9QOGFiczkyMnc5Q25GTmVDZkpZdFFKVk5IaVpnY19Bc0Q0UnN6bGdoVF9LTUs3Y0JpcFRsZHQ3cjBVTnFya3NRdXpMOUplMVV4X0VMSm4?oc=5",
-      "published": "Thu, 24 Dec 2026 13:55:27 GMT",
-      "published_iso": "2026-12-24T13:55:27+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 84.1,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [
-          "DJI"
-        ],
-        "channels": [],
-        "categories": []
-      },
-      "_score": 179,
-      "display_title": "FCC Bans Imports And Sales Of...",
-      "tags": [
-        "🚁 无人机影像"
-      ],
-      "impact_area": "品牌营销",
-      "importance": "高",
-      "business_note": "DJI相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
-      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "published": "Mon, 28 Dec 2026 00:00:00 +0000",
-      "published_iso": "2026-12-28T00:00:00+00:00",
-      "source": "Engadget",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 2.0,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [],
-        "categories": [
-          "earbuds"
-        ]
-      },
-      "_score": 173,
-      "display_title": "Your Apple AirPods can warn you when...",
-      "tags": [
-        "🎧 耳机音频"
-      ],
-      "impact_area": "品牌营销",
-      "importance": "高",
-      "business_note": "earbuds相关趋势仍有热度，建议结合北美用户场景判断机会。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
-      "title": "Garmin Edge 1060 Initial Review: Is It Time to Upgrade? - Slowtwitch News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9yc1hUbnQ4Yk1KbEJLTU9jUHh1T3NEdGZqdGRXQXFvS19rSjhpWUludEl3NWJjZHJ6WVNaS2lTRzA0eE5fajNTZk1qSnkyME9vQzJsMjVtZGJtRjJUbjlKMEZhdUxMLVY2S2oxRHE3Mmk?oc=5\" target=\"_blank\">Garmin Edge 1060 Initial Review: Is It Time to Upgrade?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Slo",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yc1hUbnQ4Yk1KbEJLTU9jUHh1T3NEdGZqdGRXQXFvS19rSjhpWUludEl3NWJjZHJ6WVNaS2lTRzA0eE5fajNTZk1qSnkyME9vQzJsMjVtZGJtRjJUbjlKMEZhdUxMLVY2S2oxRHE3Mmk?oc=5",
-      "published": "Wed, 23 Dec 2026 19:17:35 GMT",
-      "published_iso": "2026-12-23T19:17:35+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 102.7,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [
-          "Garmin"
-        ],
-        "channels": [],
-        "categories": []
-      },
-      "_score": 159,
-      "display_title": "Garmin Edge 1060 Initial Review: Is It...",
-      "tags": [
-        "🏃 运动穿戴"
-      ],
-      "impact_area": "品牌营销",
-      "importance": "高",
-      "business_note": "Garmin相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
-      "title": "Sony Interactive Entertainment and MIT CSAIL bring The Nexus of Games and AI back for a third year - Sony Interactive Entertainment",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUHhGelJKNjJ6LUlSN003NDBrcV9zQ0cxS1JWalJ0MGFMdmNBdjR5aEFnYVNESnduUlJuN2JWN3U1Y3dmMHF0R1FUMUdhVjAyaTRyOWR0MHQ5SEdlbzRGRlpXRFdqQjNjc1lvektadG9qYjNvSFdz?oc=5\" target=\"_blank\">Sony Interactive Entertainment and MIT CSAIL bring The Nexus of Games and AI back for a",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUHhGelJKNjJ6LUlSN003NDBrcV9zQ0cxS1JWalJ0MGFMdmNBdjR5aEFnYVNESnduUlJuN2JWN3U1Y3dmMHF0R1FUMUdhVjAyaTRyOWR0MHQ5SEdlbzRGRlpXRFdqQjNjc1lvektadG9qYjNvSFdz?oc=5",
-      "published": "Mon, 21 Dec 2026 16:50:56 GMT",
-      "published_iso": "2026-12-21T16:50:56+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 153.2,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [
-          "Sony"
-        ],
-        "channels": [],
-        "categories": []
-      },
-      "_score": 157,
-      "display_title": "Sony Interactive Entertainment and MIT...",
-      "tags": [
-        "📱 消费电子"
-      ],
-      "impact_area": "品牌营销",
-      "importance": "高",
-      "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
   "channel_news": [
@@ -998,7 +1013,7 @@
       "published_iso": "2026-12-23T15:24:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 106.6,
+      "hours_since_published": 107.4,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1028,7 +1043,7 @@
       "published_iso": "2026-12-22T12:53:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 133.1,
+      "hours_since_published": 134.0,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1057,7 +1072,7 @@
       "published_iso": "2026-12-25T09:12:01+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 64.8,
+      "hours_since_published": 65.6,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1086,7 +1101,7 @@
       "published_iso": "2026-12-21T11:00:00+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 159.0,
+      "hours_since_published": 159.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1115,7 +1130,7 @@
       "published_iso": "2026-12-23T20:00:38+00:00",
       "source": "Google News - Retail Platforms",
       "bucket": "channel_news",
-      "hours_since_published": 102.0,
+      "hours_since_published": 102.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1136,31 +1151,31 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "Amazon Opens Its Storefront to Outside AI Agents - PYMNTS.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5\" target=\"_blank\">Amaz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDdzNTR4SGYyTW9ZMEVIa1A2Rnk0UnlmaTRsYWZsM1FiUU1zeFFabTJRdUNrVGxBSklWc0UzUTlibmNWdy1SWkJCMkluQmdQYTVGNld1SzctU3d6alVVMzEwaTA4bmRYVXlvSEdwbDVtOVZGTlNIRlZCWmpRcUdNenowSnYtaVpuUDc4YnN4dWdOWGNWV3NwcWJQWXpLeW9aZWJTeWJXNGtaN0F4ZnBIeUdQY3A?oc=5",
-      "published": "Mon, 21 Dec 2026 21:37:33 GMT",
-      "published_iso": "2026-12-21T21:37:33+00:00",
-      "source": "Google News - Retail Platforms",
+      "title": "Lowe’s breaks into venture capital investing (again)",
+      "summary": "Lowe’s is joining big-box giants Walmart and Home Depot in deploying its own capital venture program, investing in areas like e-commerce, loyalty, customer experience, Pro tools, supply chain and store operations.",
+      "url": "https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "published": "Thu, 24 Dec 2026 05:00:00 +0000",
+      "published_iso": "2026-12-24T05:00:00+00:00",
+      "source": "Modern Retail",
       "bucket": "channel_news",
-      "hours_since_published": 148.4,
+      "hours_since_published": 93.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
         "channels": [
-          "Amazon"
+          "Walmart"
         ],
         "categories": []
       },
-      "_score": 250,
-      "display_title": "Amazon Opens Its Storefront to Outside...",
+      "_score": 238,
+      "display_title": "Lowe’s breaks into venture capital...",
       "tags": [
         "🛒 渠道零售",
         "🏬 平台电商"
       ],
       "impact_area": "电商",
       "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon相关信号，优先评估对电商的影响。",
+      "business_note": "北美渠道侧出现与Walmart相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     }
   ],
@@ -1173,7 +1188,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
       "source": "Google News - Audio Wearable Watch",
       "_score": 98,
-      "hours_since_published": 38.0,
+      "hours_since_published": 38.8,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
@@ -1206,7 +1221,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWVTeGZ1NFFVeTBtUTFZTnpfcTlURDlwM1ZOdU00TTQ5T2FxUkR0d09sM1EwUTl6THluUFZQY2NPY0RQanJFaFItYWx6a1RGMGpHRE1jQUhxNUFjRlZzal9Lb2FYZE9ycFlaNTBiWE15NlRuUXNjTVdGUDAzaWxIWndLTnl1b3FvQWh3Ry1PbTR2VUxBSnRucw?oc=5",
       "source": "Google News - Competitor Watch",
       "_score": 83,
-      "hours_since_published": 109.0,
+      "hours_since_published": 109.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -1231,36 +1246,6 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "name": "7 best open earbuds of 2026: Expert tested and selected - Mashable",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9FVGwxRkFwSy1GV3Nub0dFLUp4Y2NjTkpDU2N4VmZ6NEVjNDc5TUxXbTAyYU1DcDZBazBYQWJaRTEzbEp5N1BubVVsQUpFVm5rS0JtcE5aRUpNdWpLcG1NeFcxcFRGVU9fUHc?oc=5\" target=\"_blank\">7 best open earbuds of 2026: Expert tested a",
-      "date": "Fri, 25 Dec 2026 10:19:32",
-      "published_iso": "2026-12-25T10:19:32+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FVGwxRkFwSy1GV3Nub0dFLUp4Y2NjTkpDU2N4VmZ6NEVjNDc5TUxXbTAyYU1DcDZBazBYQWJaRTEzbEp5N1BubVVsQUpFVm5rS0JtcE5aRUpNdWpLcG1NeFcxcFRGVU9fUHc?oc=5",
-      "source": "Google News - Competitor Watch",
-      "_score": 56,
-      "hours_since_published": 63.7,
-      "freshness_label": "近3天",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [],
-        "categories": [
-          "open-ear",
-          "earbuds"
-        ]
-      },
-      "display_title": "7 best open earbuds of 2026: Expert...",
-      "display_summary": "<a href=\"https://news.google.com/rss/articles/",
-      "tags": [
-        "🎧 耳机音频"
-      ],
-      "impact_area": "品牌营销",
-      "judgement_label": "行业趋势",
-      "product_intro": "<a。",
-      "importance": "低",
-      "business_note": "open-ear / earbuds相关趋势仍有热度，建议结合北美用户场景判断机会。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
       "name": "How China’s EVs became an existential threat to the US",
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
       "date": "2026-12-27T07:00:00-05:00",
@@ -1268,7 +1253,7 @@
       "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
       "source": "The Verge",
       "_score": 45,
-      "hours_since_published": 14.0,
+      "hours_since_published": 14.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1295,7 +1280,7 @@
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 12.0,
+      "hours_since_published": 12.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1322,7 +1307,7 @@
       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "source": "The Verge",
       "_score": 36,
-      "hours_since_published": 38.0,
+      "hours_since_published": 38.8,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1340,9 +1325,169 @@
       "importance": "低",
       "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "name": "One company says Congress just gave it a green light for deep-sea mining",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for att",
+      "date": "2026-12-26T08:00:00-05:00",
+      "published_iso": "2026-12-26T13:00:00+00:00",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "_score": 28,
+      "hours_since_published": 37.8,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [],
+        "categories": []
+      },
+      "display_title": "One company says Congress just gave it...",
+      "display_summary": "The Trump administration just certified one co",
+      "tags": [
+        "🚀 新品"
+      ],
+      "impact_area": "品牌营销",
+      "judgement_label": "业务观察",
+      "product_intro": "The Trump administration just。",
+      "importance": "低",
+      "business_note": "该条内容与品牌营销相关，建议作为北美业务观察样本继续跟踪。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
   "monitored_entities": [
+    {
+      "name": "Best Buy",
+      "type": "渠道",
+      "count": 5,
+      "items": [
+        {
+          "title": "Best Buy vs. Walmart: Which Retail Stock Has Greater Upside Potential? - Yahoo Finance",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGVHSHVYQ3k1QktUYXN1RWVFV2gzMkMzTHZ4TEcya2ZtTHhkem5fZkNJdGpXMVI5WGVQemIzeXJ2MnYtVGM1N0dXcUZ1dkc2dnVrSkYtbE14RUdqRW9XLWJlVWRHbk9Wc3ZvSTVUakN2NTM3RndyclBqbkZjV1FRTUxZRVdZeGNkQXExZjJERWxfaWdzdVE?oc=5\" target=\"_blank\">Best Buy vs. Walmart: Which Retail Stock Has",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGVHSHVYQ3k1QktUYXN1RWVFV2gzMkMzTHZ4TEcya2ZtTHhkem5fZkNJdGpXMVI5WGVQemIzeXJ2MnYtVGM1N0dXcUZ1dkc2dnVrSkYtbE14RUdqRW9XLWJlVWRHbk9Wc3ZvSTVUakN2NTM3RndyclBqbkZjV1FRTUxZRVdZeGNkQXExZjJERWxfaWdzdVE?oc=5",
+          "published": "Tue, 22 Dec 2026 12:53:00 GMT",
+          "published_iso": "2026-12-22T12:53:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 134.0,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Best Buy",
+              "Walmart"
+            ],
+            "categories": []
+          },
+          "_score": 312,
+          "display_title": "Best Buy vs. Walmart: Which Retail...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "Best Buy launches experiential shopping spaces - Retail Customer Experience",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOT192UzAteHFoRXM2OXg5UVNzRDFoOEhUb2lzYWlrYnhueWU1YlVQTWxUY1E4aXZtZXRRSkJNTEc5cDIxRjVMcm5NaExHeWlCazIzb3BGdVp6aDBYaU5RaU9HQy1jYW5kd0JUR3QwYUtQdFdwZmpFb3dVVDJmZF9rQ0hvTlBqR2J6MXhUNGN1dGZUUEZxY3VLaA?oc=5\" target=\"_blank\">Best Buy launches experiential shopping s",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT192UzAteHFoRXM2OXg5UVNzRDFoOEhUb2lzYWlrYnhueWU1YlVQTWxUY1E4aXZtZXRRSkJNTEc5cDIxRjVMcm5NaExHeWlCazIzb3BGdVp6aDBYaU5RaU9HQy1jYW5kd0JUR3QwYUtQdFdwZmpFb3dVVDJmZF9rQ0hvTlBqR2J6MXhUNGN1dGZUUEZxY3VLaA?oc=5",
+          "published": "Mon, 21 Dec 2026 11:00:00 GMT",
+          "published_iso": "2026-12-21T11:00:00+00:00",
+          "source": "Google News - Retail Platforms",
+          "bucket": "channel_news",
+          "hours_since_published": 159.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Best Buy"
+            ],
+            "categories": []
+          },
+          "_score": 258,
+          "display_title": "Best Buy launches experiential shopping...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商",
+            "🚀 新品发布"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "earbuds",
+      "type": "品类",
+      "count": 5,
+      "items": [
+        {
+          "title": "Bose Sport Open Earbuds Review - Trusted Reviews",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trusted Reviews</font>",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
+          "published": "Sat, 26 Dec 2026 12:00:00 GMT",
+          "published_iso": "2026-12-26T12:00:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 38.8,
+          "freshness_label": "近3天",
+          "monitor_hits": {
+            "brands": [
+              "Bose"
+            ],
+            "channels": [],
+            "categories": [
+              "open-ear",
+              "earbuds"
+            ]
+          },
+          "_score": 278,
+          "display_title": "Bose Sport Open Earbuds Review...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
+          "title": "Best Buy Canada's Boxing Day sale is here: Score $430 earbuds for $100, $700 off a TV, plus more deals on Garmin smartwatches, HP laptops and more hot tech - Yahoo Lifestyle Canada",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQTnFYYUdGZU1TdGNSTnpVV1ZMQk12ckhvR01fMjlUNmpWZEFaYXplcVRmTUI5c0l1bG5HbTlBVi1QRW1KYjBYVThZai16VUR2Y21NOHRIMk1QRUZ5TzNjNmJGcV9fMWFYVnB5R1Mwb0h6dXRNaFU3ZXpJbWdKdlQzaHZZSUJXNXNFRjJwRTEtZmdEYlBZUG9zMmJHVUxjU3NEZW9RM21nd2ttUllDWXpGS0JnWVpXdDA5X19GbUFwVUdWak9wWmJiRl",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTnFYYUdGZU1TdGNSTnpVV1ZMQk12ckhvR01fMjlUNmpWZEFaYXplcVRmTUI5c0l1bG5HbTlBVi1QRW1KYjBYVThZai16VUR2Y21NOHRIMk1QRUZ5TzNjNmJGcV9fMWFYVnB5R1Mwb0h6dXRNaFU3ZXpJbWdKdlQzaHZZSUJXNXNFRjJwRTEtZmdEYlBZUG9zMmJHVUxjU3NEZW9RM21nd2ttUllDWXpGS0JnWVpXdDA5X19GbUFwVUdWak9wWmJiRlVFM1YwWmJjZlVaUV94Q0FvVGtsbHNGOTh4T2JOeEJrM3ZpWmNYSUtqVHcyc2dwbDJZYUUtQVAyaEpQX1pxV05waVVVZHVJR1czZ2ZGVndV?oc=5",
+          "published": "Thu, 24 Dec 2026 23:02:00 GMT",
+          "published_iso": "2026-12-24T23:02:00+00:00",
+          "source": "Google News - US Retail Audio",
+          "bucket": "channel_news",
+          "hours_since_published": 75.8,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Garmin"
+            ],
+            "channels": [
+              "Best Buy"
+            ],
+            "categories": [
+              "earbuds"
+            ]
+          },
+          "_score": 215,
+          "display_title": "Best Buy Canada's Boxing Day sale is...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "🛒 渠道零售"
+          ],
+          "impact_area": "电商"
+        }
+      ]
+    },
     {
       "name": "Target",
       "type": "渠道",
@@ -1356,7 +1501,7 @@
           "published_iso": "2026-12-23T15:24:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 106.6,
+          "hours_since_published": 107.4,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1386,7 +1531,7 @@
           "published_iso": "2026-12-24T05:00:00+00:00",
           "source": "Modern Retail",
           "bucket": "channel_news",
-          "hours_since_published": 93.0,
+          "hours_since_published": 93.8,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1418,7 +1563,7 @@
           "published_iso": "2026-12-23T15:24:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 106.6,
+          "hours_since_published": 107.4,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1448,7 +1593,7 @@
           "published_iso": "2026-12-22T12:53:00+00:00",
           "source": "Google News - Retail Platforms",
           "bucket": "channel_news",
-          "hours_since_published": 133.1,
+          "hours_since_published": 134.0,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [],
@@ -1472,67 +1617,68 @@
       ]
     },
     {
-      "name": "Best Buy",
-      "type": "渠道",
+      "name": "Bose",
+      "type": "品牌",
       "count": 4,
       "items": [
         {
-          "title": "Best Buy vs. Walmart: Which Retail Stock Has Greater Upside Potential? - Yahoo Finance",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGVHSHVYQ3k1QktUYXN1RWVFV2gzMkMzTHZ4TEcya2ZtTHhkem5fZkNJdGpXMVI5WGVQemIzeXJ2MnYtVGM1N0dXcUZ1dkc2dnVrSkYtbE14RUdqRW9XLWJlVWRHbk9Wc3ZvSTVUakN2NTM3RndyclBqbkZjV1FRTUxZRVdZeGNkQXExZjJERWxfaWdzdVE?oc=5\" target=\"_blank\">Best Buy vs. Walmart: Which Retail Stock Has",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGVHSHVYQ3k1QktUYXN1RWVFV2gzMkMzTHZ4TEcya2ZtTHhkem5fZkNJdGpXMVI5WGVQemIzeXJ2MnYtVGM1N0dXcUZ1dkc2dnVrSkYtbE14RUdqRW9XLWJlVWRHbk9Wc3ZvSTVUakN2NTM3RndyclBqbkZjV1FRTUxZRVdZeGNkQXExZjJERWxfaWdzdVE?oc=5",
-          "published": "Tue, 22 Dec 2026 12:53:00 GMT",
-          "published_iso": "2026-12-22T12:53:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 133.1,
-          "freshness_label": "近7天",
+          "title": "Bose Sport Open Earbuds Review - Trusted Reviews",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trusted Reviews</font>",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
+          "published": "Sat, 26 Dec 2026 12:00:00 GMT",
+          "published_iso": "2026-12-26T12:00:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 38.8,
+          "freshness_label": "近3天",
           "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy",
-              "Walmart"
+            "brands": [
+              "Bose"
             ],
-            "categories": []
+            "channels": [],
+            "categories": [
+              "open-ear",
+              "earbuds"
+            ]
           },
-          "_score": 312,
-          "display_title": "Best Buy vs. Walmart: Which Retail...",
+          "_score": 278,
+          "display_title": "Bose Sport Open Earbuds Review...",
           "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
+            "🎧 耳机音频",
+            "🏃 运动穿戴"
           ],
-          "impact_area": "电商",
+          "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         },
         {
-          "title": "Best Buy launches experiential shopping spaces - Retail Customer Experience",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOT192UzAteHFoRXM2OXg5UVNzRDFoOEhUb2lzYWlrYnhueWU1YlVQTWxUY1E4aXZtZXRRSkJNTEc5cDIxRjVMcm5NaExHeWlCazIzb3BGdVp6aDBYaU5RaU9HQy1jYW5kd0JUR3QwYUtQdFdwZmpFb3dVVDJmZF9rQ0hvTlBqR2J6MXhUNGN1dGZUUEZxY3VLaA?oc=5\" target=\"_blank\">Best Buy launches experiential shopping s",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT192UzAteHFoRXM2OXg5UVNzRDFoOEhUb2lzYWlrYnhueWU1YlVQTWxUY1E4aXZtZXRRSkJNTEc5cDIxRjVMcm5NaExHeWlCazIzb3BGdVp6aDBYaU5RaU9HQy1jYW5kd0JUR3QwYUtQdFdwZmpFb3dVVDJmZF9rQ0hvTlBqR2J6MXhUNGN1dGZUUEZxY3VLaA?oc=5",
-          "published": "Mon, 21 Dec 2026 11:00:00 GMT",
-          "published_iso": "2026-12-21T11:00:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 159.0,
+          "title": "Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C: My pick - SoundGuys",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5\" target=\"_blank\">Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5",
+          "published": "Tue, 22 Dec 2026 10:00:00 GMT",
+          "published_iso": "2026-12-22T10:00:00+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 136.8,
           "freshness_label": "近7天",
           "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Best Buy"
+            "brands": [
+              "Bose",
+              "Sony"
             ],
+            "channels": [],
             "categories": []
           },
-          "_score": 258,
-          "display_title": "Best Buy launches experiential shopping...",
+          "_score": 201,
+          "display_title": "Bose QuietComfort (2nd Gen) vs Sony...",
           "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商",
-            "🚀 新品发布"
+            "📱 消费电子"
           ],
-          "impact_area": "电商",
+          "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         }
       ]
     },
@@ -1542,6 +1688,36 @@
       "count": 4,
       "items": [
         {
+          "title": "Best Wireless Headphones 2027: Sony, Apple, Focal and more, tested by our experts - Trusted Reviews",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE56TUUtM2V2RWQ3WU1PUjNkdTEtcl92VTBidFhWbnpNbVNka3BoOEMwRnlBMDRXTGNRVHZlX0NJX0lmbGJxajg4RmFpdHNyQUJYUTRQanViSWdXWVpkM2NQRHc3VW9ETVoyWGU3Rjc3SlZndnJCM0E4?oc=5\" target=\"_blank\">Best Wireless Headphones 2027: Sony, Apple, Focal and more, tested by our experts</a>&n",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56TUUtM2V2RWQ3WU1PUjNkdTEtcl92VTBidFhWbnpNbVNka3BoOEMwRnlBMDRXTGNRVHZlX0NJX0lmbGJxajg4RmFpdHNyQUJYUTRQanViSWdXWVpkM2NQRHc3VW9ETVoyWGU3Rjc3SlZndnJCM0E4?oc=5",
+          "published": "Wed, 23 Dec 2026 12:23:01 GMT",
+          "published_iso": "2026-12-23T12:23:01+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 110.5,
+          "freshness_label": "近7天",
+          "monitor_hits": {
+            "brands": [
+              "Sony"
+            ],
+            "channels": [],
+            "categories": [
+              "headphone"
+            ]
+          },
+          "_score": 255,
+          "display_title": "Best Wireless Headphones 2027: Sony...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
           "title": "Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C: My pick - SoundGuys",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5\" target=\"_blank\">Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5",
@@ -1549,7 +1725,7 @@
           "published_iso": "2026-12-22T10:00:00+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 136.0,
+          "hours_since_published": 136.8,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1567,236 +1743,6 @@
           "impact_area": "品牌营销",
           "importance": "高",
           "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        },
-        {
-          "title": "Sony defeats consumer lawsuit that sought share of Trump tariff refunds - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
-          "published": "Mon, 21 Dec 2026 21:16:31 GMT",
-          "published_iso": "2026-12-21T21:16:31+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 148.7,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [
-              "Sony"
-            ],
-            "channels": [
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 189,
-          "display_title": "Sony defeats consumer lawsuit that...",
-          "tags": [
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "earbuds",
-      "type": "品类",
-      "count": 4,
-      "items": [
-        {
-          "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-          "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-          "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-          "published": "Mon, 28 Dec 2026 00:00:00 +0000",
-          "published_iso": "2026-12-28T00:00:00+00:00",
-          "source": "Engadget",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 2.0,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [],
-            "categories": [
-              "earbuds"
-            ]
-          },
-          "_score": 173,
-          "display_title": "Your Apple AirPods can warn you when...",
-          "tags": [
-            "🎧 耳机音频"
-          ],
-          "impact_area": "品牌营销",
-          "importance": "高",
-          "business_note": "earbuds相关趋势仍有热度，建议结合北美用户场景判断机会。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        },
-        {
-          "name": "Bose Sport Open Earbuds Review - Trusted Reviews",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nb",
-          "date": "Sat, 26 Dec 2026 12:00:00",
-          "published_iso": "2026-12-26T12:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
-          "source": "Google News - Audio Wearable Watch",
-          "_score": 98,
-          "hours_since_published": 38.0,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [
-              "Bose"
-            ],
-            "channels": [],
-            "categories": [
-              "open-ear",
-              "earbuds"
-            ]
-          },
-          "display_title": "Bose Sport Open Earbuds Review...",
-          "display_summary": "<a href=\"https://news.google.com/rss/articles/",
-          "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴"
-          ],
-          "impact_area": "品牌营销",
-          "judgement_label": "竞品观察",
-          "product_intro": "<a。",
-          "importance": "中",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        }
-      ]
-    },
-    {
-      "name": "Amazon",
-      "type": "渠道",
-      "count": 3,
-      "items": [
-        {
-          "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? - TradingView",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0R4S2RvcXhqRDBpODVBWmdUbW9VeGNHWGFIREZJbVVBbW9NeFFQY2l1MjQzRUVWYXRzbTlOUkNFbTFKM2NNZ0J3WnV2Ri10VEsyNDRCNEtqbUJfNDJ4cDhUbHE3bktiTGV6RVBQcEhGQWpOT1psQ2c4YTZ2VkFadlpuZndWeGJuMnJLZ3NCc0stZUNMNHc4YnRHYlROZUlEWkNzM0dQZ3p2VC1YN1lvd05fZzMxdG9XLUN2SjZR?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0R4S2RvcXhqRDBpODVBWmdUbW9VeGNHWGFIREZJbVVBbW9NeFFQY2l1MjQzRUVWYXRzbTlOUkNFbTFKM2NNZ0J3WnV2Ri10VEsyNDRCNEtqbUJfNDJ4cDhUbHE3bktiTGV6RVBQcEhGQWpOT1psQ2c4YTZ2VkFadlpuZndWeGJuMnJLZ3NCc0stZUNMNHc4YnRHYlROZUlEWkNzM0dQZ3p2VC1YN1lvd05fZzMxdG9XLUN2SjZR?oc=5",
-          "published": "Wed, 23 Dec 2026 15:24:00 GMT",
-          "published_iso": "2026-12-23T15:24:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 106.6,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 344,
-          "display_title": "Walmart vs. Amazon: Which Retail Stock...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 - Digiday",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5\"",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
-          "published": "Fri, 25 Dec 2026 09:12:01 GMT",
-          "published_iso": "2026-12-25T09:12:01+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 64.8,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Amazon",
-              "Walmart"
-            ],
-            "categories": []
-          },
-          "_score": 297,
-          "display_title": "As Amazon towers over retail media...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "Bose",
-      "type": "品牌",
-      "count": 3,
-      "items": [
-        {
-          "title": "Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C: My pick - SoundGuys",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5\" target=\"_blank\">Bose QuietComfort (2nd Gen) vs Sony WH-1000XM4C",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWozWU5KUTEzQTBMV3F0NnViY1JyWTV3cDhDb2prVjg1VVJ2QkhhRlVWMjVNdm94SVRrcmstN0J5N0lhZTR3eElfV0x0MWw5b3BsM2FzSjRwQUVrLW90YzBsNUVJeWk1WXlobGdVWFZjOUlrLXRDMXl5ZEMxQWRQSDdzMEttTWdPWkNwcERuMTZoSnJ0?oc=5",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT",
-          "published_iso": "2026-12-22T10:00:00+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 136.0,
-          "freshness_label": "近7天",
-          "monitor_hits": {
-            "brands": [
-              "Bose",
-              "Sony"
-            ],
-            "channels": [],
-            "categories": []
-          },
-          "_score": 201,
-          "display_title": "Bose QuietComfort (2nd Gen) vs Sony...",
-          "tags": [
-            "📱 消费电子"
-          ],
-          "impact_area": "品牌营销",
-          "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        },
-        {
-          "name": "Bose Sport Open Earbuds Review - Trusted Reviews",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nb",
-          "date": "Sat, 26 Dec 2026 12:00:00",
-          "published_iso": "2026-12-26T12:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
-          "source": "Google News - Audio Wearable Watch",
-          "_score": 98,
-          "hours_since_published": 38.0,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [
-              "Bose"
-            ],
-            "channels": [],
-            "categories": [
-              "open-ear",
-              "earbuds"
-            ]
-          },
-          "display_title": "Bose Sport Open Earbuds Review...",
-          "display_summary": "<a href=\"https://news.google.com/rss/articles/",
-          "tags": [
-            "🎧 耳机音频",
-            "🏃 运动穿戴"
-          ],
-          "impact_area": "品牌营销",
-          "judgement_label": "竞品观察",
-          "product_intro": "<a。",
-          "importance": "中",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         }
       ]
@@ -1807,6 +1753,37 @@
       "count": 3,
       "items": [
         {
+          "title": "Bose Sport Open Earbuds Review - Trusted Reviews",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trusted Reviews</font>",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
+          "published": "Sat, 26 Dec 2026 12:00:00 GMT",
+          "published_iso": "2026-12-26T12:00:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 38.8,
+          "freshness_label": "近3天",
+          "monitor_hits": {
+            "brands": [
+              "Bose"
+            ],
+            "channels": [],
+            "categories": [
+              "open-ear",
+              "earbuds"
+            ]
+          },
+          "_score": 278,
+          "display_title": "Bose Sport Open Earbuds Review...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
           "name": "Bose Sport Open Earbuds Review - Trusted Reviews",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5\" target=\"_blank\">Bose Sport Open Earbuds Review</a>&nb",
           "date": "Sat, 26 Dec 2026 12:00:00",
@@ -1814,7 +1791,7 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
           "source": "Google News - Audio Wearable Watch",
           "_score": 98,
-          "hours_since_published": 38.0,
+          "hours_since_published": 38.8,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
@@ -1838,37 +1815,74 @@
           "importance": "中",
           "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        },
+        }
+      ]
+    },
+    {
+      "name": "DJI",
+      "type": "品牌",
+      "count": 3,
+      "items": [
         {
-          "name": "I Ran Thousands of Miles in Bose’s Open-Ear Earbuds. The Second Gen Is Even Better - Runner's World",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWVTeGZ1NFFVeTBtUTFZTnpfcTlURDlwM1ZOdU00TTQ5T2FxUkR0d09sM1EwUTl6THluUFZQY2NPY0RQanJFaFItYWx6a1RGMGpHRE1jQUhxNUFjRlZzal9Lb2FYZE9ycFlaNTBiWE15NlRuUXNjTVdGUDAzaWxIWndLTnl1b3FvQWh3Ry1PbTR2VUxBSnRucw?oc=",
-          "date": "Wed, 23 Dec 2026 13:00:00",
-          "published_iso": "2026-12-23T13:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWVTeGZ1NFFVeTBtUTFZTnpfcTlURDlwM1ZOdU00TTQ5T2FxUkR0d09sM1EwUTl6THluUFZQY2NPY0RQanJFaFItYWx6a1RGMGpHRE1jQUhxNUFjRlZzal9Lb2FYZE9ycFlaNTBiWE15NlRuUXNjTVdGUDAzaWxIWndLTnl1b3FvQWh3Ry1PbTR2VUxBSnRucw?oc=5",
-          "source": "Google News - Competitor Watch",
-          "_score": 83,
-          "hours_since_published": 109.0,
-          "freshness_label": "近7天",
+          "title": "DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Name - DroneXL",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTBzdDJjQzFOYmRidEpXOV9wV05rTlV5Mkc0U1lXS05TT1pVcklQVkxFSlhERDRHdU9RVldTSV9Pb0xIU18xNVNfeWFiemFjYk5BNVRrV1RpNzRJR3BxeHVlTnk5R0xzVUVDdm1MNC1RelFPdExQWjVwQmVOQ1BPRGNMaktyUQ?oc=5\" target=\"_blank\">DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Na",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTBzdDJjQzFOYmRidEpXOV9wV05rTlV5Mkc0U1lXS05TT1pVcklQVkxFSlhERDRHdU9RVldTSV9Pb0xIU18xNVNfeWFiemFjYk5BNVRrV1RpNzRJR3BxeHVlTnk5R0xzVUVDdm1MNC1RelFPdExQWjVwQmVOQ1BPRGNMaktyUQ?oc=5",
+          "published": "Fri, 25 Dec 2026 18:27:00 GMT",
+          "published_iso": "2026-12-25T18:27:00+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 56.4,
+          "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
-              "Bose"
+              "DJI"
             ],
             "channels": [],
             "categories": [
-              "open-ear",
-              "earbuds"
+              "wearable"
             ]
           },
-          "display_title": "I Ran Thousands of Miles in Bose’s...",
-          "display_summary": "<a href=\"https://news.google.com/rss/articles/",
+          "_score": 242,
+          "display_title": "DJI Teases a Wearable Osmo With a 150°...",
           "tags": [
-            "🎧 耳机音频"
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "🚁 无人机影像"
           ],
           "impact_area": "品牌营销",
-          "judgement_label": "竞品观察",
-          "product_intro": "<a。",
-          "importance": "中",
-          "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "importance": "高",
+          "business_note": "DJI相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
+          "title": "DJI Teases Wearable Osmo Camera for January 7 Launch - TechnoSports Media Group",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFAwSHlfcGV1QVltbkR6dWR0VEVrTzh0Zzc3YjZDUnNIaVp5dURwVm5oaENmNkl5eWhOM1hycFNsOFdUYzRkZVhQSDFCWmxqc1h2emdGdHliREdITWpMVk11N3hVSjA5Mkx3VW4wTENJTlNBYkItY3FaQw?oc=5\" target=\"_blank\">DJI Teases Wearable Osmo Camera for January 7 Launch</a>&nbsp;&nbsp;<font color=\"#6f6",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwSHlfcGV1QVltbkR6dWR0VEVrTzh0Zzc3YjZDUnNIaVp5dURwVm5oaENmNkl5eWhOM1hycFNsOFdUYzRkZVhQSDFCWmxqc1h2emdGdHliREdITWpMVk11N3hVSjA5Mkx3VW4wTENJTlNBYkItY3FaQw?oc=5",
+          "published": "Sun, 27 Dec 2026 15:00:19 GMT",
+          "published_iso": "2026-12-27T15:00:19+00:00",
+          "source": "Google News - Audio Wearable Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 11.8,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "DJI"
+            ],
+            "channels": [],
+            "categories": [
+              "wearable"
+            ]
+          },
+          "_score": 237,
+          "display_title": "DJI Teases Wearable Osmo Camera for...",
+          "tags": [
+            "🎧 耳机音频",
+            "🏃 运动穿戴",
+            "🚁 无人机影像"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "DJI相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         }
       ]

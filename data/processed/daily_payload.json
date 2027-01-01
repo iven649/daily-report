@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 10:37:56 CST",
+  "generated_at": "2027-01-01 11:46:02 CST",
   "market_focus": "美国优先，中国次之",
   "openai_enabled": true,
   "festival_cards": [
@@ -702,65 +702,37 @@
     }
   ],
   "lead_story": {
-    "title": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more - NJ.com",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cU",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cUxNRHk3RHM3SWdLRnRCWUxpRXg3cUQxQ1JmUHpwVHA5b0xIX1NPaGRXRlQ5UEEzQUFqdW5HYjVVY2M1RUxXT2Z1eG80dkpYd2JucWxjbWlLcDdQaEZ4SUstc1RmcmNxU0FRMlBFWmNPZlR4bzNrakhmRmpXZ2pxZWk5SUViaXFodVg5bkJESmVITkMzeU1DWV9RZXM0UmQtYUtROTNqUU1QLTlCTzFDOGlVakdXTVJxTXJqVTAzMWlXcm44OXRhVjAxMTZPV0s2SHZqVUdR?oc=5",
-    "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-    "published_iso": "2026-12-31T11:00:00+00:00",
-    "source": "Google News - Retail Platforms",
-    "bucket": "channel_news",
-    "hours_since_published": 15.6,
+    "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5",
+    "published": "Fri, 01 Jan 2027 00:30:49 GMT",
+    "published_iso": "2027-01-01T00:30:49+00:00",
+    "source": "Google News - Competitor Watch",
+    "bucket": "consumer_electronics",
+    "hours_since_published": 3.3,
     "freshness_label": "24h内",
     "monitor_hits": {
-      "brands": [],
-      "channels": [
-        "Walmart",
-        "Target"
+      "brands": [
+        "Bose",
+        "Sony"
       ],
-      "categories": []
+      "channels": [],
+      "categories": [
+        "headphone"
+      ]
     },
-    "_score": 312,
-    "display_title": "Are stores open on New Year’s Day 2027?...",
+    "_score": 309,
+    "display_title": "The best headphones we tested in 2026...",
     "tags": [
-      "🛒 渠道零售",
-      "🏬 平台电商"
+      "🎧 耳机音频"
     ],
-    "impact_area": "电商",
+    "impact_area": "品牌营销",
     "importance": "高",
-    "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-    "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+    "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
   },
   "lead_summary": "北美平台与零售动态仍是今天最值得跟进的外部信号。",
   "headline_trio": [
-    {
-      "title": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more - NJ.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cU",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cUxNRHk3RHM3SWdLRnRCWUxpRXg3cUQxQ1JmUHpwVHA5b0xIX1NPaGRXRlQ5UEEzQUFqdW5HYjVVY2M1RUxXT2Z1eG80dkpYd2JucWxjbWlLcDdQaEZ4SUstc1RmcmNxU0FRMlBFWmNPZlR4bzNrakhmRmpXZ2pxZWk5SUViaXFodVg5bkJESmVITkMzeU1DWV9RZXM0UmQtYUtROTNqUU1QLTlCTzFDOGlVakdXTVJxTXJqVTAzMWlXcm44OXRhVjAxMTZPV0s2SHZqVUdR?oc=5",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "published_iso": "2026-12-31T11:00:00+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 15.6,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Walmart",
-          "Target"
-        ],
-        "categories": []
-      },
-      "_score": 312,
-      "display_title": "Are stores open on New Year’s Day 2027?...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
     {
       "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
@@ -769,7 +741,7 @@
       "published_iso": "2027-01-01T00:30:49+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 2.1,
+      "hours_since_published": 3.3,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -792,14 +764,48 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
-      "title": "New Year’s Day 2027 store hours: When do Walmart, Target, Home Depot, Whole Foods and more stores open? - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QW",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QWtrcDFPWWN6WDkzMU42VzA5dkNVRk1zc0Q0OW1fVS1wNWZz?oc=5",
-      "published": "Wed, 30 Dec 2026 11:55:03 GMT",
-      "published_iso": "2026-12-30T11:55:03+00:00",
-      "source": "Google News - Retail Platforms",
+      "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5",
+      "published": "Tue, 29 Dec 2026 23:01:00 GMT",
+      "published_iso": "2026-12-29T23:01:00+00:00",
+      "source": "Google News - US Retail Audio",
       "bucket": "channel_news",
-      "hours_since_published": 38.7,
+      "hours_since_published": 52.8,
+      "freshness_label": "近3天",
+      "monitor_hits": {
+        "brands": [
+          "Bose"
+        ],
+        "channels": [
+          "Amazon",
+          "Target"
+        ],
+        "categories": [
+          "earbuds"
+        ]
+      },
+      "_score": 297,
+      "display_title": "These Bose earbuds are just $79 with a...",
+      "tags": [
+        "🎧 耳机音频",
+        "🛒 渠道零售",
+        "🏬 平台电商"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
+      "title": "2026 was the year junk food got less junky",
+      "summary": "Better-for-you snacks and treats moved from niche retail to chains like Target and Walmart in 2026, as shoppers sought cleaner, lower-sugar options.",
+      "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "published": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "published_iso": "2026-12-29T05:00:00+00:00",
+      "source": "Modern Retail",
+      "bucket": "channel_news",
+      "hours_since_published": 70.8,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -809,8 +815,8 @@
         ],
         "categories": []
       },
-      "_score": 297,
-      "display_title": "New Year’s Day 2027 store hours: When...",
+      "_score": 277,
+      "display_title": "2026 was the year junk food got less junky",
       "tags": [
         "🛒 渠道零售",
         "🏬 平台电商"
@@ -830,7 +836,7 @@
       "published_iso": "2027-01-01T00:30:49+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 2.1,
+      "hours_since_published": 3.3,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -860,7 +866,7 @@
       "published_iso": "2026-12-30T15:00:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 35.6,
+      "hours_since_published": 36.8,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
@@ -884,6 +890,33 @@
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     },
     {
+      "title": "Bose Latest Launch Is One of the Surprise Hi-Fi Releases of the Year - Gear Patrol",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFctYkpNdl9RTWVQeGFNMHZXNTF4dkNOLXhKNFlmU284cEZ0MlNGSjEtaUhPMzVxd3Y0N2hmQ255b0RSb0N2STl2ZDZmUlVYVU5vTzhxS0ZVU3pfcHpVU09VX1VRdloxMUFYSkpFSTdWZFdZMWRlTDJIZDRZQk1ZWlROSUxOYnlfUkpSUlpudWlhaWxxbVE?oc=5\" target=\"_blank\">Bose Latest Launch Is One of the Surprise Hi",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFctYkpNdl9RTWVQeGFNMHZXNTF4dkNOLXhKNFlmU284cEZ0MlNGSjEtaUhPMzVxd3Y0N2hmQ255b0RSb0N2STl2ZDZmUlVYVU5vTzhxS0ZVU3pfcHpVU09VX1VRdloxMUFYSkpFSTdWZFdZMWRlTDJIZDRZQk1ZWlROSUxOYnlfUkpSUlpudWlhaWxxbVE?oc=5",
+      "published": "Thu, 31 Dec 2026 15:41:22 GMT",
+      "published_iso": "2026-12-31T15:41:22+00:00",
+      "source": "Google News - Competitor Watch",
+      "bucket": "consumer_electronics",
+      "hours_since_published": 12.1,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [
+          "Bose"
+        ],
+        "channels": [],
+        "categories": []
+      },
+      "_score": 229,
+      "display_title": "Bose Latest Launch Is One of the...",
+      "tags": [
+        "🚀 新品发布"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
       "title": "DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Name - DroneXL",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTBzdDJjQzFOYmRidEpXOV9wV05rTlV5Mkc0U1lXS05TT1pVcklQVkxFSlhERDRHdU9RVldTSV9Pb0xIU18xNVNfeWFiemFjYk5BNVRrV1RpNzRJR3BxeHVlTnk5R0xzVUVDdm1MNC1RelFPdExQWjVwQmVOQ1BPRGNMaktyUQ?oc=5\" target=\"_blank\">DJI Teases a Wearable Osmo With a 150° Lens but Leaves Out the Na",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTBzdDJjQzFOYmRidEpXOV9wV05rTlV5Mkc0U1lXS05TT1pVcklQVkxFSlhERDRHdU9RVldTSV9Pb0xIU18xNVNfeWFiemFjYk5BNVRrV1RpNzRJR3BxeHVlTnk5R0xzVUVDdm1MNC1RelFPdExQWjVwQmVOQ1BPRGNMaktyUQ?oc=5",
@@ -891,7 +924,7 @@
       "published_iso": "2026-12-25T18:27:00+00:00",
       "source": "Google News - Audio Wearable Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 152.2,
+      "hours_since_published": 153.3,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [
@@ -922,7 +955,7 @@
       "published_iso": "2026-12-31T17:00:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 9.6,
+      "hours_since_published": 10.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -951,7 +984,7 @@
       "published_iso": "2026-12-31T11:15:00+00:00",
       "source": "Google News - Competitor Watch",
       "bucket": "consumer_electronics",
-      "hours_since_published": 15.4,
+      "hours_since_published": 16.5,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [
@@ -971,96 +1004,9 @@
       "importance": "高",
       "business_note": "Sennheiser相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
       "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-    },
-    {
-      "title": "I ditched my AirPods for 2 weeks for the Bose Noise Cancelling Wired Earbuds — would I make the switch permanently? - Tom's Guide",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNGx4Nmd0ZmJ3SGVQaXV3T1lENHMwYU1CaW5Hejg1MHBQei1oZV9LQmxuZTd5bU5TeDJBaHdBNGFVa2ZrVlhnSElXblFXWW9HZWk3bTh2Zk5STzB3R1M0a0J2ekNvWHFyZzl2T0E5VEhSbC1Lak80dU5vcVlZUHhPX3dDdGZZQWZfVExodFRoZ1Nnb1pTVDRuRi1fRFBuZld0ODVDS3VpeDNvMHAzNzVMUjJDS2tJUVRDdDRsM0ZRQkstV2VsNnV6cW",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNGx4Nmd0ZmJ3SGVQaXV3T1lENHMwYU1CaW5Hejg1MHBQei1oZV9LQmxuZTd5bU5TeDJBaHdBNGFVa2ZrVlhnSElXblFXWW9HZWk3bTh2Zk5STzB3R1M0a0J2ekNvWHFyZzl2T0E5VEhSbC1Lak80dU5vcVlZUHhPX3dDdGZZQWZfVExodFRoZ1Nnb1pTVDRuRi1fRFBuZld0ODVDS3VpeDNvMHAzNzVMUjJDS2tJUVRDdDRsM0ZRQkstV2VsNnV6cWRzMXp0M29CQ1ZDVWtOM0M5N3ZlTm1zREp3Y0FfZkE?oc=5",
-      "published": "Sun, 27 Dec 2026 06:02:23 GMT",
-      "published_iso": "2026-12-27T06:02:23+00:00",
-      "source": "Google News - Competitor Watch",
-      "bucket": "consumer_electronics",
-      "hours_since_published": 116.6,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [
-          "Bose"
-        ],
-        "channels": [],
-        "categories": [
-          "earbuds"
-        ]
-      },
-      "_score": 197,
-      "display_title": "I ditched my AirPods for 2 weeks for...",
-      "tags": [
-        "🎧 耳机音频"
-      ],
-      "impact_area": "品牌营销",
-      "importance": "高",
-      "business_note": "Bose相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
     }
   ],
   "channel_news": [
-    {
-      "title": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more - NJ.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cU",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cUxNRHk3RHM3SWdLRnRCWUxpRXg3cUQxQ1JmUHpwVHA5b0xIX1NPaGRXRlQ5UEEzQUFqdW5HYjVVY2M1RUxXT2Z1eG80dkpYd2JucWxjbWlLcDdQaEZ4SUstc1RmcmNxU0FRMlBFWmNPZlR4bzNrakhmRmpXZ2pxZWk5SUViaXFodVg5bkJESmVITkMzeU1DWV9RZXM0UmQtYUtROTNqUU1QLTlCTzFDOGlVakdXTVJxTXJqVTAzMWlXcm44OXRhVjAxMTZPV0s2SHZqVUdR?oc=5",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "published_iso": "2026-12-31T11:00:00+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 15.6,
-      "freshness_label": "24h内",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Walmart",
-          "Target"
-        ],
-        "categories": []
-      },
-      "_score": 312,
-      "display_title": "Are stores open on New Year’s Day 2027?...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "New Year’s Day 2027 store hours: When do Walmart, Target, Home Depot, Whole Foods and more stores open? - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QW",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QWtrcDFPWWN6WDkzMU42VzA5dkNVRk1zc0Q0OW1fVS1wNWZz?oc=5",
-      "published": "Wed, 30 Dec 2026 11:55:03 GMT",
-      "published_iso": "2026-12-30T11:55:03+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 38.7,
-      "freshness_label": "近3天",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Walmart",
-          "Target"
-        ],
-        "categories": []
-      },
-      "_score": 297,
-      "display_title": "New Year’s Day 2027 store hours: When...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
     {
       "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5\" target=\"_blank\"",
@@ -1069,7 +1015,7 @@
       "published_iso": "2026-12-29T23:01:00+00:00",
       "source": "Google News - US Retail Audio",
       "bucket": "channel_news",
-      "hours_since_published": 51.6,
+      "hours_since_published": 52.8,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [
@@ -1096,64 +1042,6 @@
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
     },
     {
-      "title": "States look to fine Walmart, Amazon for low-wage workers on Medicaid - The Spokesman-Review",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNc3pPc1FZb3VqMHNTT2g0MVRneVJsRzA2Z2lHMGR2X1ZFbGFnUjk5WWlKSDNQeTNGU213aS1mb0g0WXNsemVoUGx3UmNFYUp4M284S1loUnF3NWJwV1JSU0w1Q0ozUFNoUnZJdGZvX04zQXhiNy1keTdyOEFMT3NfRXBsNnhwakRHbWhRSWFPZXpmYVpfNFRrWmduQ0d1UQ?oc=5\" target=\"_blank\">States look to fine Walmart, Amaz",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3pPc1FZb3VqMHNTT2g0MVRneVJsRzA2Z2lHMGR2X1ZFbGFnUjk5WWlKSDNQeTNGU213aS1mb0g0WXNsemVoUGx3UmNFYUp4M284S1loUnF3NWJwV1JSU0w1Q0ozUFNoUnZJdGZvX04zQXhiNy1keTdyOEFMT3NfRXBsNnhwakRHbWhRSWFPZXpmYVpfNFRrWmduQ0d1UQ?oc=5",
-      "published": "Wed, 30 Dec 2026 09:30:00 GMT",
-      "published_iso": "2026-12-30T09:30:00+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 41.1,
-      "freshness_label": "近3天",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon",
-          "Walmart"
-        ],
-        "categories": []
-      },
-      "_score": 289,
-      "display_title": "States look to fine Walmart, Amazon for...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
-      "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 - Digiday",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5\"",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
-      "published": "Fri, 25 Dec 2026 09:12:01 GMT",
-      "published_iso": "2026-12-25T09:12:01+00:00",
-      "source": "Google News - Retail Platforms",
-      "bucket": "channel_news",
-      "hours_since_published": 161.4,
-      "freshness_label": "近7天",
-      "monitor_hits": {
-        "brands": [],
-        "channels": [
-          "Amazon",
-          "Walmart"
-        ],
-        "categories": []
-      },
-      "_score": 282,
-      "display_title": "As Amazon towers over retail media...",
-      "tags": [
-        "🛒 渠道零售",
-        "🏬 平台电商"
-      ],
-      "impact_area": "电商",
-      "importance": "高",
-      "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
-      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-    },
-    {
       "title": "2026 was the year junk food got less junky",
       "summary": "Better-for-you snacks and treats moved from niche retail to chains like Target and Walmart in 2026, as shoppers sought cleaner, lower-sugar options.",
       "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
@@ -1161,7 +1049,7 @@
       "published_iso": "2026-12-29T05:00:00+00:00",
       "source": "Modern Retail",
       "bucket": "channel_news",
-      "hours_since_published": 69.6,
+      "hours_since_published": 70.8,
       "freshness_label": "近3天",
       "monitor_hits": {
         "brands": [],
@@ -1181,6 +1069,124 @@
       "importance": "高",
       "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
       "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
+      "title": "Costco Is Taking $140 Off Bose Noise-Canceling Headphones Through Sunday - bestlifeonline.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBwM1EzVk16TmVWaU85RDZKczlidE8xMUdGV3NYYWJBWHVXUlNFSnVNMGdNZVNEZklkaXhORGJJVzZpX0FmcEdqRlVOTnNvQlNPRWVZYWtrQXMyYmF0bzR4U19UYlIzSmRmdjdIMG01Z3FIOXdQRkZ3?oc=5\" target=\"_blank\">Costco Is Taking $140 Off Bose Noise-Canceling Headphones Through Sunday</a>&nbsp;&nbsp",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwM1EzVk16TmVWaU85RDZKczlidE8xMUdGV3NYYWJBWHVXUlNFSnVNMGdNZVNEZklkaXhORGJJVzZpX0FmcEdqRlVOTnNvQlNPRWVZYWtrQXMyYmF0bzR4U19UYlIzSmRmdjdIMG01Z3FIOXdQRkZ3?oc=5",
+      "published": "Thu, 31 Dec 2026 12:00:40 GMT",
+      "published_iso": "2026-12-31T12:00:40+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news",
+      "hours_since_published": 15.8,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [
+          "Bose"
+        ],
+        "channels": [
+          "Costco"
+        ],
+        "categories": [
+          "headphone"
+        ]
+      },
+      "_score": 272,
+      "display_title": "Costco Is Taking $140 Off Bose...",
+      "tags": [
+        "🎧 耳机音频",
+        "🛒 渠道零售",
+        "🏬 平台电商"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Costco相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
+      "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5",
+      "published": "Fri, 01 Jan 2027 00:30:49 GMT",
+      "published_iso": "2027-01-01T00:30:49+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news",
+      "hours_since_published": 3.3,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [
+          "Bose",
+          "Sony"
+        ],
+        "channels": [],
+        "categories": [
+          "headphone"
+        ]
+      },
+      "_score": 217,
+      "display_title": "The best headphones we tested in 2026...",
+      "tags": [
+        "🎧 耳机音频",
+        "🛒 渠道零售"
+      ],
+      "impact_area": "品牌营销",
+      "importance": "高",
+      "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+      "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+    },
+    {
+      "title": "Spend your holiday gift cards on these Best Buy Year-End Sale deals - NBC News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5xWVFaUGh1NGN2eDhTaXZ2aW9zQVZfc2VvUVJnd1hFbU9qSDl3MWtHQ0VYU0htQkE1enVEaFJEU2djcjdlcDZjNGUxWVEyNVQzcU5Kb090cDV6WUN2MlpJYUJCMnoySGtieEZwSUpSam1JRUl1bkNoeDNCUWlkUQ?oc=5\" target=\"_blank\">Spend your holiday gift cards on these Best Buy Year-End Sale deals</a>&nbsp;",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xWVFaUGh1NGN2eDhTaXZ2aW9zQVZfc2VvUVJnd1hFbU9qSDl3MWtHQ0VYU0htQkE1enVEaFJEU2djcjdlcDZjNGUxWVEyNVQzcU5Kb090cDV6WUN2MlpJYUJCMnoySGtieEZwSUpSam1JRUl1bkNoeDNCUWlkUQ?oc=5",
+      "published": "Mon, 28 Dec 2026 19:31:36 GMT",
+      "published_iso": "2026-12-28T19:31:36+00:00",
+      "source": "Google News - US Retail Audio",
+      "bucket": "channel_news",
+      "hours_since_published": 80.2,
+      "freshness_label": "近7天",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [
+          "Best Buy"
+        ],
+        "categories": []
+      },
+      "_score": 202,
+      "display_title": "Spend your holiday gift cards on these...",
+      "tags": [
+        "🎧 耳机音频",
+        "🛒 渠道零售",
+        "🏬 平台电商"
+      ],
+      "impact_area": "电商",
+      "importance": "高",
+      "business_note": "北美渠道侧出现与Best Buy相关信号，优先评估对电商的影响。",
+      "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+    },
+    {
+      "title": "Retail executives’ industry wishlists for 2027: What needs to change?",
+      "summary": "Ahead of 2027, Modern Retail asked seven retail founders and executives about the industry changes they'd like to see in the year ahead. Moving beyond viral algorithms, tired channel debates and transactional automation, these leaders hope to see a greater focus on deeper human connection, authenticity and consumer tru",
+      "url": "https://www.modernretail.co/operations/retail-executives-industry-wishlists-for-2027-what-needs-to-change/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "published": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "published_iso": "2026-12-31T05:00:00+00:00",
+      "source": "Modern Retail",
+      "bucket": "channel_news",
+      "hours_since_published": 22.8,
+      "freshness_label": "24h内",
+      "monitor_hits": {
+        "brands": [],
+        "channels": [],
+        "categories": []
+      },
+      "_score": 191,
+      "display_title": "Retail executives’ industry wishlists...",
+      "tags": [
+        "🛒 渠道零售"
+      ],
+      "impact_area": "渠道销售",
+      "importance": "高",
+      "business_note": "该条内容与渠道销售相关，建议作为北美业务观察样本继续跟踪。",
+      "suggested_action": "跟进渠道伙伴与零售侧变化，评估是否影响铺货与合作沟通。"
     }
   ],
   "products": [
@@ -1192,7 +1198,7 @@
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 14.6,
+      "hours_since_published": 15.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1219,7 +1225,7 @@
       "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "source": "The Verge",
       "_score": 43,
-      "hours_since_published": 14.6,
+      "hours_since_published": 15.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1246,7 +1252,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FVGwxRkFwSy1GV3Nub0dFLUp4Y2NjTkpDU2N4VmZ6NEVjNDc5TUxXbTAyYU1DcDZBazBYQWJaRTEzbEp5N1BubVVsQUpFVm5rS0JtcE5aRUpNdWpLcG1NeFcxcFRGVU9fUHc?oc=5",
       "source": "Google News - Audio Wearable Watch",
       "_score": 41,
-      "hours_since_published": 160.6,
+      "hours_since_published": 161.8,
       "freshness_label": "近7天",
       "monitor_hits": {
         "brands": [],
@@ -1277,7 +1283,7 @@
       "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "source": "The Verge",
       "_score": 35,
-      "hours_since_published": 7.2,
+      "hours_since_published": 8.4,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1304,7 +1310,7 @@
       "url": "https://www.theverge.com/tech/1063368/art-2026-best",
       "source": "The Verge",
       "_score": 35,
-      "hours_since_published": 13.6,
+      "hours_since_published": 14.8,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1331,7 +1337,7 @@
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "source": "TechCrunch",
       "_score": 35,
-      "hours_since_published": 2.2,
+      "hours_since_published": 3.3,
       "freshness_label": "24h内",
       "monitor_hits": {
         "brands": [],
@@ -1353,66 +1359,142 @@
   ],
   "monitored_entities": [
     {
-      "name": "Walmart",
-      "type": "渠道",
-      "count": 6,
+      "name": "Bose",
+      "type": "品牌",
+      "count": 7,
       "items": [
         {
-          "title": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more - NJ.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cU",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cUxNRHk3RHM3SWdLRnRCWUxpRXg3cUQxQ1JmUHpwVHA5b0xIX1NPaGRXRlQ5UEEzQUFqdW5HYjVVY2M1RUxXT2Z1eG80dkpYd2JucWxjbWlLcDdQaEZ4SUstc1RmcmNxU0FRMlBFWmNPZlR4bzNrakhmRmpXZ2pxZWk5SUViaXFodVg5bkJESmVITkMzeU1DWV9RZXM0UmQtYUtROTNqUU1QLTlCTzFDOGlVakdXTVJxTXJqVTAzMWlXcm44OXRhVjAxMTZPV0s2SHZqVUdR?oc=5",
-          "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-          "published_iso": "2026-12-31T11:00:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 15.6,
+          "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5",
+          "published": "Fri, 01 Jan 2027 00:30:49 GMT",
+          "published_iso": "2027-01-01T00:30:49+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 3.3,
           "freshness_label": "24h内",
           "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Walmart",
-              "Target"
+            "brands": [
+              "Bose",
+              "Sony"
             ],
-            "categories": []
+            "channels": [],
+            "categories": [
+              "headphone"
+            ]
           },
-          "_score": 312,
-          "display_title": "Are stores open on New Year’s Day 2027?...",
+          "_score": 309,
+          "display_title": "The best headphones we tested in 2026...",
           "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
+            "🎧 耳机音频"
           ],
-          "impact_area": "电商",
+          "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         },
         {
-          "title": "New Year’s Day 2027 store hours: When do Walmart, Target, Home Depot, Whole Foods and more stores open? - Yahoo",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QW",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QWtrcDFPWWN6WDkzMU42VzA5dkNVRk1zc0Q0OW1fVS1wNWZz?oc=5",
-          "published": "Wed, 30 Dec 2026 11:55:03 GMT",
-          "published_iso": "2026-12-30T11:55:03+00:00",
-          "source": "Google News - Retail Platforms",
+          "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5\" target=\"_blank\"",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5",
+          "published": "Tue, 29 Dec 2026 23:01:00 GMT",
+          "published_iso": "2026-12-29T23:01:00+00:00",
+          "source": "Google News - US Retail Audio",
           "bucket": "channel_news",
-          "hours_since_published": 38.7,
+          "hours_since_published": 52.8,
           "freshness_label": "近3天",
           "monitor_hits": {
-            "brands": [],
+            "brands": [
+              "Bose"
+            ],
             "channels": [
-              "Walmart",
+              "Amazon",
               "Target"
             ],
-            "categories": []
+            "categories": [
+              "earbuds"
+            ]
           },
           "_score": 297,
-          "display_title": "New Year’s Day 2027 store hours: When...",
+          "display_title": "These Bose earbuds are just $79 with a...",
           "tags": [
+            "🎧 耳机音频",
             "🛒 渠道零售",
             "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        }
+      ]
+    },
+    {
+      "name": "headphone",
+      "type": "品类",
+      "count": 7,
+      "items": [
+        {
+          "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5",
+          "published": "Fri, 01 Jan 2027 00:30:49 GMT",
+          "published_iso": "2027-01-01T00:30:49+00:00",
+          "source": "Google News - Competitor Watch",
+          "bucket": "consumer_electronics",
+          "hours_since_published": 3.3,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "Bose",
+              "Sony"
+            ],
+            "channels": [],
+            "categories": [
+              "headphone"
+            ]
+          },
+          "_score": 309,
+          "display_title": "The best headphones we tested in 2026...",
+          "tags": [
+            "🎧 耳机音频"
+          ],
+          "impact_area": "品牌营销",
+          "importance": "高",
+          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
+        },
+        {
+          "title": "Costco Is Taking $140 Off Bose Noise-Canceling Headphones Through Sunday - bestlifeonline.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBwM1EzVk16TmVWaU85RDZKczlidE8xMUdGV3NYYWJBWHVXUlNFSnVNMGdNZVNEZklkaXhORGJJVzZpX0FmcEdqRlVOTnNvQlNPRWVZYWtrQXMyYmF0bzR4U19UYlIzSmRmdjdIMG01Z3FIOXdQRkZ3?oc=5\" target=\"_blank\">Costco Is Taking $140 Off Bose Noise-Canceling Headphones Through Sunday</a>&nbsp;&nbsp",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwM1EzVk16TmVWaU85RDZKczlidE8xMUdGV3NYYWJBWHVXUlNFSnVNMGdNZVNEZklkaXhORGJJVzZpX0FmcEdqRlVOTnNvQlNPRWVZYWtrQXMyYmF0bzR4U19UYlIzSmRmdjdIMG01Z3FIOXdQRkZ3?oc=5",
+          "published": "Thu, 31 Dec 2026 12:00:40 GMT",
+          "published_iso": "2026-12-31T12:00:40+00:00",
+          "source": "Google News - US Retail Audio",
+          "bucket": "channel_news",
+          "hours_since_published": 15.8,
+          "freshness_label": "24h内",
+          "monitor_hits": {
+            "brands": [
+              "Bose"
+            ],
+            "channels": [
+              "Costco"
+            ],
+            "categories": [
+              "headphone"
+            ]
+          },
+          "_score": 272,
+          "display_title": "Costco Is Taking $140 Off Bose...",
+          "tags": [
+            "🎧 耳机音频",
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Costco相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         }
       ]
@@ -1420,7 +1502,7 @@
     {
       "name": "earbuds",
       "type": "品类",
-      "count": 6,
+      "count": 7,
       "items": [
         {
           "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
@@ -1430,7 +1512,7 @@
           "published_iso": "2026-12-29T23:01:00+00:00",
           "source": "Google News - US Retail Audio",
           "bucket": "channel_news",
-          "hours_since_published": 51.6,
+          "hours_since_published": 52.8,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
@@ -1464,7 +1546,7 @@
           "published_iso": "2026-12-31T17:00:00+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 9.6,
+          "hours_since_published": 10.8,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1488,74 +1570,9 @@
       ]
     },
     {
-      "name": "Target",
-      "type": "渠道",
-      "count": 5,
-      "items": [
-        {
-          "title": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more - NJ.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cU",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cUxNRHk3RHM3SWdLRnRCWUxpRXg3cUQxQ1JmUHpwVHA5b0xIX1NPaGRXRlQ5UEEzQUFqdW5HYjVVY2M1RUxXT2Z1eG80dkpYd2JucWxjbWlLcDdQaEZ4SUstc1RmcmNxU0FRMlBFWmNPZlR4bzNrakhmRmpXZ2pxZWk5SUViaXFodVg5bkJESmVITkMzeU1DWV9RZXM0UmQtYUtROTNqUU1QLTlCTzFDOGlVakdXTVJxTXJqVTAzMWlXcm44OXRhVjAxMTZPV0s2SHZqVUdR?oc=5",
-          "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-          "published_iso": "2026-12-31T11:00:00+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 15.6,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 312,
-          "display_title": "Are stores open on New Year’s Day 2027?...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        },
-        {
-          "title": "New Year’s Day 2027 store hours: When do Walmart, Target, Home Depot, Whole Foods and more stores open? - Yahoo",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QW",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QWtrcDFPWWN6WDkzMU42VzA5dkNVRk1zc0Q0OW1fVS1wNWZz?oc=5",
-          "published": "Wed, 30 Dec 2026 11:55:03 GMT",
-          "published_iso": "2026-12-30T11:55:03+00:00",
-          "source": "Google News - Retail Platforms",
-          "bucket": "channel_news",
-          "hours_since_published": 38.7,
-          "freshness_label": "近3天",
-          "monitor_hits": {
-            "brands": [],
-            "channels": [
-              "Walmart",
-              "Target"
-            ],
-            "categories": []
-          },
-          "_score": 297,
-          "display_title": "New Year’s Day 2027 store hours: When...",
-          "tags": [
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商",
-          "importance": "高",
-          "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "Bose",
+      "name": "Sony",
       "type": "品牌",
-      "count": 5,
+      "count": 3,
       "items": [
         {
           "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
@@ -1565,7 +1582,7 @@
           "published_iso": "2027-01-01T00:30:49+00:00",
           "source": "Google News - Competitor Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 2.1,
+          "hours_since_published": 3.3,
           "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
@@ -1588,45 +1605,42 @@
           "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         },
         {
-          "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5\" target=\"_blank\"",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5",
-          "published": "Tue, 29 Dec 2026 23:01:00 GMT",
-          "published_iso": "2026-12-29T23:01:00+00:00",
+          "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5",
+          "published": "Fri, 01 Jan 2027 00:30:49 GMT",
+          "published_iso": "2027-01-01T00:30:49+00:00",
           "source": "Google News - US Retail Audio",
           "bucket": "channel_news",
-          "hours_since_published": 51.6,
-          "freshness_label": "近3天",
+          "hours_since_published": 3.3,
+          "freshness_label": "24h内",
           "monitor_hits": {
             "brands": [
-              "Bose"
+              "Bose",
+              "Sony"
             ],
-            "channels": [
-              "Amazon",
-              "Target"
-            ],
+            "channels": [],
             "categories": [
-              "earbuds"
+              "headphone"
             ]
           },
-          "_score": 297,
-          "display_title": "These Bose earbuds are just $79 with a...",
+          "_score": 217,
+          "display_title": "The best headphones we tested in 2026...",
           "tags": [
             "🎧 耳机音频",
-            "🛒 渠道零售",
-            "🏬 平台电商"
+            "🛒 渠道零售"
           ],
-          "impact_area": "电商",
+          "impact_area": "品牌营销",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。",
-          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
         }
       ]
     },
     {
       "name": "Amazon",
       "type": "渠道",
-      "count": 4,
+      "count": 2,
       "items": [
         {
           "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
@@ -1636,7 +1650,7 @@
           "published_iso": "2026-12-29T23:01:00+00:00",
           "source": "Google News - US Retail Audio",
           "bucket": "channel_news",
-          "hours_since_published": 51.6,
+          "hours_since_published": 52.8,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
@@ -1663,100 +1677,99 @@
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
         },
         {
-          "title": "States look to fine Walmart, Amazon for low-wage workers on Medicaid - The Spokesman-Review",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNc3pPc1FZb3VqMHNTT2g0MVRneVJsRzA2Z2lHMGR2X1ZFbGFnUjk5WWlKSDNQeTNGU213aS1mb0g0WXNsemVoUGx3UmNFYUp4M284S1loUnF3NWJwV1JSU0w1Q0ozUFNoUnZJdGZvX04zQXhiNy1keTdyOEFMT3NfRXBsNnhwakRHbWhRSWFPZXpmYVpfNFRrWmduQ0d1UQ?oc=5\" target=\"_blank\">States look to fine Walmart, Amaz",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3pPc1FZb3VqMHNTT2g0MVRneVJsRzA2Z2lHMGR2X1ZFbGFnUjk5WWlKSDNQeTNGU213aS1mb0g0WXNsemVoUGx3UmNFYUp4M284S1loUnF3NWJwV1JSU0w1Q0ozUFNoUnZJdGZvX04zQXhiNy1keTdyOEFMT3NfRXBsNnhwakRHbWhRSWFPZXpmYVpfNFRrWmduQ0d1UQ?oc=5",
-          "published": "Wed, 30 Dec 2026 09:30:00 GMT",
-          "published_iso": "2026-12-30T09:30:00+00:00",
-          "source": "Google News - Retail Platforms",
+          "title": "Amazon finds an outside shopping bot it can live with",
+          "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/vMEx6FCB_8J5IbmsTOpB9VQ8bdMQ0nrwJ-Si8NjLAtM/g:nowe:36:14/c:1938:1095/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saWZlc3R5bGUtMDEuanBn.webp\" /></div></figure><p>In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, t",
+          "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+          "published": "Tue, 22 Dec 2026 12:08:00 -0500",
+          "published_iso": "2026-12-22T17:08:00+00:00",
+          "source": "Retail Dive",
           "bucket": "channel_news",
-          "hours_since_published": 41.1,
+          "hours_since_published": 226.6,
+          "freshness_label": "较早内容",
+          "monitor_hits": {
+            "brands": [],
+            "channels": [
+              "Amazon"
+            ],
+            "categories": []
+          },
+          "_score": 182,
+          "display_title": "Amazon finds an outside shopping bot it...",
+          "tags": [
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商"
+        }
+      ]
+    },
+    {
+      "name": "Target",
+      "type": "渠道",
+      "count": 2,
+      "items": [
+        {
+          "title": "These Bose earbuds are just $79 with a special Amazon discount - USA Today",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5\" target=\"_blank\"",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXdNUHBNQzZjeWVfNHNvQkVMZWdveUdpVndBSnNEWno4Q0FzVlFkNWFqeUlYaVIzR2FVWGtsT1p6OGpjOGdPMUlsWDR3VFVFWTVnalJFZzV2TnJmTG5KVXd1WFR5S3RRaHRlaHJKTDIzQUVOTG5fVkFZWkQwbGhjODlzRTdCVWlmeUxKVC1xNGd0SFY1WUxzN2liMGJhSkRLZFE2c2l4bVJEY0FtMGxvdk1XNFVFUHZz?oc=5",
+          "published": "Tue, 29 Dec 2026 23:01:00 GMT",
+          "published_iso": "2026-12-29T23:01:00+00:00",
+          "source": "Google News - US Retail Audio",
+          "bucket": "channel_news",
+          "hours_since_published": 52.8,
+          "freshness_label": "近3天",
+          "monitor_hits": {
+            "brands": [
+              "Bose"
+            ],
+            "channels": [
+              "Amazon",
+              "Target"
+            ],
+            "categories": [
+              "earbuds"
+            ]
+          },
+          "_score": 297,
+          "display_title": "These Bose earbuds are just $79 with a...",
+          "tags": [
+            "🎧 耳机音频",
+            "🛒 渠道零售",
+            "🏬 平台电商"
+          ],
+          "impact_area": "电商",
+          "importance": "高",
+          "business_note": "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。",
+          "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
+        },
+        {
+          "title": "2026 was the year junk food got less junky",
+          "summary": "Better-for-you snacks and treats moved from niche retail to chains like Target and Walmart in 2026, as shoppers sought cleaner, lower-sugar options.",
+          "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+          "published": "Tue, 29 Dec 2026 05:00:00 +0000",
+          "published_iso": "2026-12-29T05:00:00+00:00",
+          "source": "Modern Retail",
+          "bucket": "channel_news",
+          "hours_since_published": 70.8,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [],
             "channels": [
-              "Amazon",
-              "Walmart"
+              "Walmart",
+              "Target"
             ],
             "categories": []
           },
-          "_score": 289,
-          "display_title": "States look to fine Walmart, Amazon for...",
+          "_score": 277,
+          "display_title": "2026 was the year junk food got less junky",
           "tags": [
             "🛒 渠道零售",
             "🏬 平台电商"
           ],
           "impact_area": "电商",
           "importance": "高",
-          "business_note": "北美渠道侧出现与Amazon / Walmart相关信号，优先评估对电商的影响。",
+          "business_note": "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
           "suggested_action": "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。"
-        }
-      ]
-    },
-    {
-      "name": "headphone",
-      "type": "品类",
-      "count": 4,
-      "items": [
-        {
-          "title": "The best headphones we tested in 2026 aren’t from Sony or Bose - ZDNET",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5\" target=\"_blank\">The best headphones we tested in 2026 aren’t from Sony or Bose</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET</",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44cjRyZ1FWNENGNGlPZk02UkFWQ1dPRXdmZnplS0NlVU1OcE0tRVZRb19tem9ZNDFlOGpKNF8tWGRVOU15aFhuRG5jOXdoSHU2Rlk2dkUyVkVMTl9ESTdOeml6QU5oeVZp?oc=5",
-          "published": "Fri, 01 Jan 2027 00:30:49 GMT",
-          "published_iso": "2027-01-01T00:30:49+00:00",
-          "source": "Google News - Competitor Watch",
-          "bucket": "consumer_electronics",
-          "hours_since_published": 2.1,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [
-              "Bose",
-              "Sony"
-            ],
-            "channels": [],
-            "categories": [
-              "headphone"
-            ]
-          },
-          "_score": 309,
-          "display_title": "The best headphones we tested in 2026...",
-          "tags": [
-            "🎧 耳机音频"
-          ],
-          "impact_area": "品牌营销",
-          "importance": "高",
-          "business_note": "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
-          "suggested_action": "关注品牌话题和竞品动作，必要时补充传播与产品卖点分析。"
-        },
-        {
-          "title": "Costco Is Taking $140 Off Bose Noise-Canceling Headphones Through Sunday - bestlifeonline.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBwM1EzVk16TmVWaU85RDZKczlidE8xMUdGV3NYYWJBWHVXUlNFSnVNMGdNZVNEZklkaXhORGJJVzZpX0FmcEdqRlVOTnNvQlNPRWVZYWtrQXMyYmF0bzR4U19UYlIzSmRmdjdIMG01Z3FIOXdQRkZ3?oc=5\" target=\"_blank\">Costco Is Taking $140 Off Bose Noise-Canceling Headphones Through Sunday</a>&nbsp;&nbsp",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwM1EzVk16TmVWaU85RDZKczlidE8xMUdGV3NYYWJBWHVXUlNFSnVNMGdNZVNEZklkaXhORGJJVzZpX0FmcEdqRlVOTnNvQlNPRWVZYWtrQXMyYmF0bzR4U19UYlIzSmRmdjdIMG01Z3FIOXdQRkZ3?oc=5",
-          "published": "Thu, 31 Dec 2026 12:00:40 GMT",
-          "published_iso": "2026-12-31T12:00:40+00:00",
-          "source": "Google News - US Retail Audio",
-          "bucket": "channel_news",
-          "hours_since_published": 14.6,
-          "freshness_label": "24h内",
-          "monitor_hits": {
-            "brands": [
-              "Bose"
-            ],
-            "channels": [
-              "Costco"
-            ],
-            "categories": [
-              "headphone"
-            ]
-          },
-          "_score": 272,
-          "display_title": "Costco Is Taking $140 Off Bose...",
-          "tags": [
-            "🎧 耳机音频",
-            "🛒 渠道零售",
-            "🏬 平台电商"
-          ],
-          "impact_area": "电商"
         }
       ]
     },
@@ -1773,7 +1786,7 @@
           "published_iso": "2026-12-30T15:00:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 35.6,
+          "hours_since_published": 36.8,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
@@ -1804,7 +1817,7 @@
           "published_iso": "2026-12-25T18:27:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 152.2,
+          "hours_since_published": 153.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1842,7 +1855,7 @@
           "published_iso": "2026-12-30T15:00:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 35.6,
+          "hours_since_published": 36.8,
           "freshness_label": "近3天",
           "monitor_hits": {
             "brands": [
@@ -1873,7 +1886,7 @@
           "published_iso": "2026-12-25T18:27:00+00:00",
           "source": "Google News - Audio Wearable Watch",
           "bucket": "consumer_electronics",
-          "hours_since_published": 152.2,
+          "hours_since_published": 153.3,
           "freshness_label": "近7天",
           "monitor_hits": {
             "brands": [
@@ -1905,8 +1918,8 @@
     "新品与渠道信息更适合结合价格、铺货和传播动作一起看。"
   ],
   "opportunity_signals": [
-    "北美渠道侧出现与Walmart / Target相关信号，优先评估对电商的影响。",
-    "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。"
+    "Bose / Sony相关动态值得纳入北美竞品观察，关注品牌动作与市场声量。",
+    "北美渠道侧出现与Amazon / Target相关信号，优先评估对电商的影响。"
   ],
   "risk_signals": [
     "关注平台价格、流量和活动节奏，必要时补充竞品页面巡检。",
